@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T15:01:26Z",
-  "generated_ts": 1797692486,
-  "next_check": "2026-12-19T18:00:00Z",
+  "generated_at": "2026-12-19T18:00:55Z",
+  "generated_ts": 1797703255,
+  "next_check": "2026-12-19T21:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,7 +21,7 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 56.0,
+  "credits": 60.0,
   "searches_24h": 38,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
@@ -88,6 +88,17 @@
     "latest_price": 116218,
     "min_seen": 116218,
     "checked": "2026-12-19 03:48 UTC",
+    "change": 0.0,
+    "target": null
+   },
+   {
+    "origin": "HYD",
+    "date": "2026-12-27",
+    "watch_id": "pw_20b5879dc6361daa",
+    "first_reading": 77833,
+    "latest_price": 77833,
+    "min_seen": 77833,
+    "checked": "2026-12-19 03:47 UTC",
     "change": 0.0,
     "target": null
    }
@@ -159,6 +170,14 @@
     "origin": "CCU",
     "date": "2026-12-29",
     "note": "fresh search ok"
+   },
+   {
+    "at": "2026-12-19T18:00:48Z",
+    "origin": "HYD",
+    "date": "2026-12-27",
+    "price": 77833,
+    "change": 0.0,
+    "note": "baseline"
    }
   ]
  },
@@ -20136,6 +20155,13 @@
    "cheapest_price": 78762,
    "watch": "DEL to RDU 2026-12-31, one way",
    "watch_price": 116218
+  },
+  {
+   "at": "2026-12-19T18:00:55Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "HYD to RDU 2026-12-27, one way",
+   "watch_price": 77833
   }
  ],
  "counts": {
