@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T03:57:31Z",
-  "generated_ts": 1797652651,
+  "generated_at": "2026-12-19T04:35:42Z",
+  "generated_ts": 1797654942,
   "next_check": "2026-12-19T06:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
@@ -21,8 +21,8 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 54.3,
-  "searches_24h": 35,
+  "credits": 52.0,
+  "searches_24h": 36,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
    {
@@ -66,6 +66,11 @@
     "price": 79018,
     "change": 0.0,
     "note": "baseline"
+   },
+   {
+    "at": "2026-12-19T04:35:42Z",
+    "note": "manual DEL 27 refresh + enrichment after Claude comparison",
+    "credits": 52.0
    }
   ]
  },
@@ -716,10 +721,10 @@
  },
  "best_by_origin": {
   "DEL": {
-   "id": "wo_830bd5d52c62|DEL|2026-12-27",
-   "offer_id": "wo_830bd5d52c62",
-   "search_id": "ws_7028640a29d94524",
-   "price": 88265,
+   "id": "wo_8ef1de2f6a7a|DEL|2026-12-27",
+   "offer_id": "wo_8ef1de2f6a7a",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 79901,
    "origin": "DEL",
    "origin_city": "Delhi",
    "date": "2026-12-27",
@@ -742,7 +747,7 @@
     "UA2792"
    ],
    "fare": "ECONOMY",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_830bd5d52c62&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_8ef1de2f6a7a&cur=INR&via=mcp",
    "first_us_port": "EWR",
    "first_us_layover_min": 929,
    "us_connection_ok": true,
@@ -773,17 +778,17 @@
     },
     {
      "flight": "UA2792",
-     "flights": 21,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +50m on average, arrives +48m, 0% cancelled. Delayed 15m+ (or worse) on 9 of its last 21 flights.",
+     "flights": 22,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +48m on average, arrives +47m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 22 flights.",
      "cancel_pct": 0,
-     "delayed": 9,
-     "delayed_of": 21,
-     "avg_delay": "+48",
+     "delayed": 10,
+     "delayed_of": 22,
+     "avg_delay": "+47",
      "late": true,
      "disruption": true
     }
    ],
-   "on_time_summary": "departs about 13 min late, arrives about 29 min late, 14% cancelled",
+   "on_time_summary": "departs about 13 min late, arrives about 30 min late, 14% cancelled",
    "flags": [
     {
      "level": "warn",
@@ -795,13 +800,13 @@
     },
     {
      "level": "warn",
-     "text": "Reliability: UA83 late 15m+ on 8/14 recent flights (+30m avg arrival) · UA2792 late 15m+ on 9/21 recent flights (+48m avg arrival)"
+     "text": "Reliability: UA83 late 15m+ on 8/14 recent flights (+30m avg arrival) · UA2792 late 15m+ on 10/22 recent flights (+47m avg arrival)"
     }
    ],
-   "checked_at": "2026-12-18T19:17:20Z",
-   "search_price": 88265,
-   "page_price": 88265,
-   "score": 108265,
+   "checked_at": "2026-12-19T04:35:00Z",
+   "search_price": 79901,
+   "page_price": 79901,
+   "score": 99901,
    "score_reasons": [
     "+11,000 estimated second checked bag",
     "+long-layover penalty for 15h 29m stop"
@@ -1347,6 +1352,188 @@
  },
  "offers": [
   {
+   "id": "wo_d7f6e88cfb3a|DEL|2026-12-27",
+   "offer_id": "wo_d7f6e88cfb3a",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 90169,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "Qatar Airways",
+   "duration_min": 2193,
+   "duration": "36h 33m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 565
+    },
+    {
+     "code": "JFK",
+     "layover_min": 330
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T21:40:00",
+   "arrive": "2026-12-28T23:43:00",
+   "depart_txt": "27 Dec, 21:40",
+   "arrive_txt": "28 Dec, 23:43",
+   "flights": [
+    "QR4771",
+    "QR701",
+    "QR7953"
+   ],
+   "fare": "ECLASSIC",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_d7f6e88cfb3a&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 330,
+   "us_connection_ok": true,
+   "max_layover_min": 565,
+   "bags_included": 2,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [
+    "DEL",
+    "DOH",
+    "JFK",
+    "RDU"
+   ],
+   "page_verified": true,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "QR701",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +34m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
+     "cancel_pct": 0,
+     "delayed": 10,
+     "delayed_of": 14,
+     "avg_delay": "+34",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 3 min late, arrives about 2 min late, none cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "36h 33m — over 35h"
+    },
+    {
+     "level": "good",
+     "text": "2 checked bags included"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 9h 25m"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+34m avg arrival)"
+    }
+   ],
+   "checked_at": "2026-12-19T04:35:12Z",
+   "search_price": 90169,
+   "page_price": 90169,
+   "score": 97619,
+   "score_reasons": [
+    "+2,325 for 1.6h beyond 35h",
+    "+long-layover penalty for 9h 25m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": true
+  },
+  {
+   "id": "wo_67bfcc3bf67d|DEL|2026-12-27",
+   "offer_id": "wo_67bfcc3bf67d",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 80646,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "United Airlines",
+   "duration_min": 1682,
+   "duration": "28h 02m",
+   "stops": [
+    {
+     "code": "EWR",
+     "layover_min": 150
+    },
+    {
+     "code": "ORD",
+     "layover_min": 212
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T23:55:00",
+   "arrive": "2026-12-28T17:27:00",
+   "depart_txt": "27 Dec, 23:55",
+   "arrive_txt": "28 Dec, 17:27",
+   "flights": [
+    "UA83",
+    "UA2290",
+    "UA2091"
+   ],
+   "fare": "ECONOMY",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_67bfcc3bf67d&cur=INR&via=mcp",
+   "first_us_port": "EWR",
+   "first_us_layover_min": 150,
+   "us_connection_ok": false,
+   "max_layover_min": 212,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [
+    "DEL",
+    "EWR",
+    "ORD",
+    "RDU"
+   ],
+   "page_verified": true,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "UA83",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +13m on average, arrives +30m, 14% cancelled. Delayed 15m+ (or worse) on 8 of its last 14 flights.",
+     "cancel_pct": 14,
+     "delayed": 8,
+     "delayed_of": 14,
+     "avg_delay": "+30",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 13 min late, arrives about 30 min late, 14% cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Borderline US entry connection at EWR (2h 30m)"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: UA83 late 15m+ on 8/14 recent flights (+30m avg arrival)"
+    }
+   ],
+   "checked_at": "2026-12-19T04:35:06Z",
+   "search_price": 80646,
+   "page_price": 80646,
+   "score": 97646,
+   "score_reasons": [
+    "+11,000 estimated second checked bag",
+    "+3,000 borderline US entry connection"
+   ],
+   "eligible_best": false,
+   "eligible_soft": true
+  },
+  {
    "id": "wo_b0303185ab6a|HYD|2026-12-27",
    "offer_id": "wo_b0303185ab6a",
    "search_id": "ws_d41ad51cb28a4504",
@@ -1523,6 +1710,100 @@
     "+4,000 other-city preference penalty"
    ],
    "eligible_best": true,
+   "eligible_soft": true
+  },
+  {
+   "id": "wo_8ef1de2f6a7a|DEL|2026-12-27",
+   "offer_id": "wo_8ef1de2f6a7a",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 79901,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "United Airlines",
+   "duration_min": 2062,
+   "duration": "34h 22m",
+   "stops": [
+    {
+     "code": "EWR",
+     "layover_min": 929
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2026-12-27T23:55:00",
+   "arrive": "2026-12-28T23:47:00",
+   "depart_txt": "27 Dec, 23:55",
+   "arrive_txt": "28 Dec, 23:47",
+   "flights": [
+    "UA83",
+    "UA2792"
+   ],
+   "fare": "ECONOMY",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_8ef1de2f6a7a&cur=INR&via=mcp",
+   "first_us_port": "EWR",
+   "first_us_layover_min": 929,
+   "us_connection_ok": true,
+   "max_layover_min": 929,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [
+    "DEL",
+    "EWR",
+    "RDU"
+   ],
+   "page_verified": true,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "UA83",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +13m on average, arrives +30m, 14% cancelled. Delayed 15m+ (or worse) on 8 of its last 14 flights.",
+     "cancel_pct": 14,
+     "delayed": 8,
+     "delayed_of": 14,
+     "avg_delay": "+30",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "UA2792",
+     "flights": 22,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +48m on average, arrives +47m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 22 flights.",
+     "cancel_pct": 0,
+     "delayed": 10,
+     "delayed_of": 22,
+     "avg_delay": "+47",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 13 min late, arrives about 30 min late, 14% cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 15h 29m"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: UA83 late 15m+ on 8/14 recent flights (+30m avg arrival) · UA2792 late 15m+ on 10/22 recent flights (+47m avg arrival)"
+    }
+   ],
+   "checked_at": "2026-12-19T04:35:00Z",
+   "search_price": 79901,
+   "page_price": 79901,
+   "score": 99901,
+   "score_reasons": [
+    "+11,000 estimated second checked bag",
+    "+long-layover penalty for 15h 29m stop"
+   ],
+   "eligible_best": false,
    "eligible_soft": true
   },
   {
@@ -2535,10 +2816,10 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_417d3fc93e1e|DEL|2026-12-27",
-   "offer_id": "wo_417d3fc93e1e",
-   "search_id": "ws_7028640a29d94524",
-   "price": 90436,
+   "id": "wo_b51ff259d1f8|DEL|2026-12-27",
+   "offer_id": "wo_b51ff259d1f8",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 90317,
    "origin": "DEL",
    "origin_city": "Delhi",
    "date": "2026-12-27",
@@ -2566,7 +2847,7 @@
     "B6783"
    ],
    "fare": "Ecofly",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_417d3fc93e1e&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_b51ff259d1f8&cur=INR&via=mcp",
    "first_us_port": "BOS",
    "first_us_layover_min": 210,
    "us_connection_ok": true,
@@ -2588,11 +2869,11 @@
     {
      "flight": "TK81",
      "flights": 16,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +15m on average, arrives +33m, 0% cancelled. Delayed 15m+ (or worse) on 11 of its last 16 flights.",
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +15m on average, arrives +34m, 0% cancelled. Delayed 15m+ (or worse) on 11 of its last 16 flights.",
      "cancel_pct": 0,
      "delayed": 11,
      "delayed_of": 16,
-     "avg_delay": "+33",
+     "avg_delay": "+34",
      "late": true,
      "disruption": true
     }
@@ -2605,13 +2886,13 @@
     },
     {
      "level": "warn",
-     "text": "Reliability: TK81 late 15m+ on 11/16 recent flights (+33m avg arrival)"
+     "text": "Reliability: TK81 late 15m+ on 11/16 recent flights (+34m avg arrival)"
     }
    ],
-   "checked_at": "2026-12-18T19:18:03Z",
-   "search_price": 90436,
-   "page_price": 90436,
-   "score": 104436,
+   "checked_at": "2026-12-19T04:35:18Z",
+   "search_price": 90317,
+   "page_price": 90317,
+   "score": 104317,
    "score_reasons": [
     "+11,000 estimated second checked bag"
    ],
@@ -2934,71 +3215,6 @@
    "search_price": 104209,
    "page_price": null,
    "score": 105209,
-   "score_reasons": [],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_308118a32e79|CCU|2026-12-27",
-   "offer_id": "wo_308118a32e79",
-   "search_id": "ws_975271cfae014c35",
-   "price": 102237,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1780,
-   "duration": "29h 40m",
-   "stops": [
-    {
-     "code": "BLR",
-     "layover_min": 275
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T21:05:00",
-   "arrive": "2026-12-28T16:15:00",
-   "depart_txt": "27 Dec, 21:05",
-   "arrive_txt": "28 Dec, 16:15",
-   "flights": [
-    "KL4381",
-    "KL2289",
-    "KL2396"
-   ],
-   "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_308118a32e79&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 275,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,237"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102237,
-   "page_price": null,
-   "score": 105237,
    "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
@@ -3364,237 +3580,6 @@
    "score": 106078,
    "score_reasons": [
     "+long-layover penalty for 8h 10m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_f13ff880d1a2|DEL|2026-12-27",
-   "offer_id": "wo_f13ff880d1a2",
-   "search_id": "ws_7028640a29d94524",
-   "price": 98693,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 2193,
-   "duration": "36h 33m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 565
-    },
-    {
-     "code": "JFK",
-     "layover_min": 330
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T21:40:00",
-   "arrive": "2026-12-28T23:43:00",
-   "depart_txt": "27 Dec, 21:40",
-   "arrive_txt": "28 Dec, 23:43",
-   "flights": [
-    "QR4771",
-    "QR701",
-    "QR7953"
-   ],
-   "fare": "ECLASSIC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_f13ff880d1a2&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 330,
-   "us_connection_ok": true,
-   "max_layover_min": 565,
-   "bags_included": 2,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "DEL",
-    "DOH",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR701",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +33m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 10,
-     "delayed_of": 14,
-     "avg_delay": "+33",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 3 min late, arrives about 2 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "36h 33m — over 35h"
-    },
-    {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 9h 25m"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+33m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:37:42Z",
-   "search_price": 98693,
-   "page_price": 98693,
-   "score": 106143,
-   "score_reasons": [
-    "+2,325 for 1.6h beyond 35h",
-    "+long-layover penalty for 9h 25m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": true
-  },
-  {
-   "id": "wo_edcba7ef0218|BLR|2026-12-28",
-   "offer_id": "wo_edcba7ef0218",
-   "search_id": "ws_39c1af1ae6414775",
-   "price": 102158,
-   "origin": "BLR",
-   "origin_city": "Bengaluru",
-   "date": "2026-12-28",
-   "airline": "Delta Air Lines",
-   "duration_min": 1654,
-   "duration": "27h 34m",
-   "stops": [
-    {
-     "code": "CDG",
-     "layover_min": 165
-    },
-    {
-     "code": "ATL",
-     "layover_min": 165
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T04:45:00",
-   "arrive": "2026-12-28T21:49:00",
-   "depart_txt": "28 Dec, 04:45",
-   "arrive_txt": "28 Dec, 21:49",
-   "flights": [
-    "DL8471",
-    "DL8715",
-    "DL1154"
-   ],
-   "fare": "MAINBASIC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_39c1af1ae6414775&offer=wo_edcba7ef0218&cur=INR&via=mcp",
-   "first_us_port": "ATL",
-   "first_us_layover_min": 165,
-   "us_connection_ok": false,
-   "max_layover_min": 165,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,158"
-    },
-    {
-     "level": "warn",
-     "text": "Borderline US entry connection at ATL (2h 45m)"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102158,
-   "page_price": null,
-   "score": 106158,
-   "score_reasons": [
-    "+3,000 borderline US entry connection"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_06b774222461|AMD|2026-12-29",
-   "offer_id": "wo_06b774222461",
-   "search_id": "ws_7ba9c8cc75cb4c1f",
-   "price": 102192,
-   "origin": "AMD",
-   "origin_city": "Ahmedabad",
-   "date": "2026-12-29",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1730,
-   "duration": "28h 50m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 335
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T21:55:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 21:55",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "KL4363",
-    "KL2465",
-    "KL2396"
-   ],
-   "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7ba9c8cc75cb4c1f&offer=wo_06b774222461&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 335,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,192"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102192,
-   "page_price": null,
-   "score": 106192,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -4462,6 +4447,100 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_5ad0956a7231|DEL|2026-12-27",
+   "offer_id": "wo_5ad0956a7231",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 93058,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "Lufthansa",
+   "duration_min": 1699,
+   "duration": "28h 19m",
+   "stops": [
+    {
+     "code": "FCO",
+     "layover_min": 90
+    },
+    {
+     "code": "ORD",
+     "layover_min": 315
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T03:45:00",
+   "arrive": "2026-12-27T21:34:00",
+   "depart_txt": "27 Dec, 03:45",
+   "arrive_txt": "27 Dec, 21:34",
+   "flights": [
+    "LH5227",
+    "LH7766",
+    "UA1989"
+   ],
+   "fare": "Economy Comfort",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_5ad0956a7231&cur=INR&via=mcp",
+   "first_us_port": "ORD",
+   "first_us_layover_min": 315,
+   "us_connection_ok": true,
+   "max_layover_min": 315,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "LH7766",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +25m on average, arrives +24m, 7% cancelled. Delayed 15m+ (or worse) on 7 of its last 14 flights.",
+     "cancel_pct": 7,
+     "delayed": 7,
+     "delayed_of": 14,
+     "avg_delay": "+24",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "UA1989",
+     "flights": 28,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +23m on average, arrives +18m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 28 flights.",
+     "cancel_pct": 0,
+     "delayed": 7,
+     "delayed_of": 28,
+     "avg_delay": "+18",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 9 min late, arrives about 7 min late, none cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: LH7766 late 15m+ on 7/14 recent flights (+24m avg arrival) · UA1989 late 15m+ on 7/28 recent flights (+18m avg arrival)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": "2026-12-19T04:32:55Z",
+   "search_price": 93058,
+   "page_price": null,
+   "score": 107058,
+   "score_reasons": [
+    "+11,000 estimated second checked bag"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_b1193641dd4b|COK|2026-12-27",
    "offer_id": "wo_b1193641dd4b",
    "search_id": "ws_739be875cbca49b5",
@@ -4556,235 +4635,6 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_95940e5b91de|DEL|2026-12-27",
-   "offer_id": "wo_95940e5b91de",
-   "search_id": "ws_7028640a29d94524",
-   "price": 93169,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-27",
-   "airline": "Lufthansa",
-   "duration_min": 1699,
-   "duration": "28h 19m",
-   "stops": [
-    {
-     "code": "FCO",
-     "layover_min": 90
-    },
-    {
-     "code": "ORD",
-     "layover_min": 315
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T03:45:00",
-   "arrive": "2026-12-27T21:34:00",
-   "depart_txt": "27 Dec, 03:45",
-   "arrive_txt": "27 Dec, 21:34",
-   "flights": [
-    "LH5227",
-    "LH7766",
-    "UA1989"
-   ],
-   "fare": "Economy Comfort",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_95940e5b91de&cur=INR&via=mcp",
-   "first_us_port": "ORD",
-   "first_us_layover_min": 315,
-   "us_connection_ok": true,
-   "max_layover_min": 315,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "DEL",
-    "FCO",
-    "ORD",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "LH7766",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +25m on average, arrives +24m, 7% cancelled. Delayed 15m+ (or worse) on 7 of its last 14 flights.",
-     "cancel_pct": 7,
-     "delayed": 7,
-     "delayed_of": 14,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "UA1989",
-     "flights": 27,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +23m on average, arrives +17m, 0% cancelled. Delayed 15m+ (or worse) on 6 of its last 27 flights.",
-     "cancel_pct": 0,
-     "delayed": 6,
-     "delayed_of": 27,
-     "avg_delay": "+17",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 8 min late, arrives about 8 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: LH7766 late 15m+ on 7/14 recent flights (+24m avg arrival) · UA1989 late 15m+ on 6/27 recent flights (+17m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:19:05Z",
-   "search_price": 93169,
-   "page_price": 93169,
-   "score": 107169,
-   "score_reasons": [
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": true
-  },
-  {
-   "id": "wo_9558298ee83e|MAA|2026-12-28",
-   "offer_id": "wo_9558298ee83e",
-   "search_id": "ws_ae07f51b72bc4bc7",
-   "price": 102221,
-   "origin": "MAA",
-   "origin_city": "Chennai",
-   "date": "2026-12-28",
-   "airline": "American Airlines",
-   "duration_min": 1934,
-   "duration": "32h 14m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 405
-    },
-    {
-     "code": "JFK",
-     "layover_min": 206
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T14:15:00",
-   "arrive": "2026-12-29T11:59:00",
-   "depart_txt": "28 Dec, 14:15",
-   "arrive_txt": "29 Dec, 11:59",
-   "flights": [
-    "AA9197",
-    "AA293",
-    "AA4378"
-   ],
-   "fare": "Main Cabin",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_ae07f51b72bc4bc7&offer=wo_9558298ee83e&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 206,
-   "us_connection_ok": true,
-   "max_layover_min": 405,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,221"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102221,
-   "page_price": null,
-   "score": 107221,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_79c5bc6a4aa8|MAA|2026-12-28",
-   "offer_id": "wo_79c5bc6a4aa8",
-   "search_id": "ws_ae07f51b72bc4bc7",
-   "price": 102221,
-   "origin": "MAA",
-   "origin_city": "Chennai",
-   "date": "2026-12-28",
-   "airline": "American Airlines",
-   "duration_min": 1995,
-   "duration": "33h 15m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 270
-    },
-    {
-     "code": "JFK",
-     "layover_min": 421
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T16:30:00",
-   "arrive": "2026-12-29T15:15:00",
-   "depart_txt": "28 Dec, 16:30",
-   "arrive_txt": "29 Dec, 15:15",
-   "flights": [
-    "AA9181",
-    "AA293",
-    "AA4497"
-   ],
-   "fare": "Main Cabin",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_ae07f51b72bc4bc7&offer=wo_79c5bc6a4aa8&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 421,
-   "us_connection_ok": true,
-   "max_layover_min": 421,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,221"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102221,
-   "page_price": null,
-   "score": 107221,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
    "id": "wo_c1d74e3816a2|BOM|2026-12-28",
    "offer_id": "wo_c1d74e3816a2",
    "search_id": "ws_24806b84b28c492c",
@@ -4821,27 +4671,47 @@
    "first_us_layover_min": 330,
    "us_connection_ok": true,
    "max_layover_min": 330,
-   "bags_included": null,
-   "bags_confirmed": false,
+   "bags_included": 2,
+   "bags_confirmed": true,
    "airport_changes": [],
    "airport_change": false,
    "airport_sequence": [],
    "page_verified": false,
-   "details_verified": false,
+   "details_verified": true,
    "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
+   "reliability": [
+    {
+     "flight": "QR701",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +34m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
+     "cancel_pct": 0,
+     "delayed": 10,
+     "delayed_of": 14,
+     "avg_delay": "+34",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 14 min late, arrives about 8 min late, none cancelled",
    "flags": [
     {
      "level": "warn",
      "text": "Over ₹1L by ₹2,254"
     },
     {
+     "level": "good",
+     "text": "2 checked bags included"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+34m avg arrival)"
+    },
+    {
      "level": "info",
      "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": null,
+   "checked_at": "2026-12-19T04:34:44Z",
    "search_price": 102254,
    "page_price": null,
    "score": 107254,
@@ -5864,172 +5734,6 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_c3f92e9f393e|MAA|2026-12-28",
-   "offer_id": "wo_c3f92e9f393e",
-   "search_id": "ws_ae07f51b72bc4bc7",
-   "price": 102221,
-   "origin": "MAA",
-   "origin_city": "Chennai",
-   "date": "2026-12-28",
-   "airline": "American Airlines",
-   "duration_min": 2130,
-   "duration": "35h 30m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 405
-    },
-    {
-     "code": "JFK",
-     "layover_min": 421
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T14:15:00",
-   "arrive": "2026-12-29T15:15:00",
-   "depart_txt": "28 Dec, 14:15",
-   "arrive_txt": "29 Dec, 15:15",
-   "flights": [
-    "AA9197",
-    "AA293",
-    "AA4497"
-   ],
-   "fare": "Main Cabin",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_ae07f51b72bc4bc7&offer=wo_c3f92e9f393e&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 421,
-   "us_connection_ok": true,
-   "max_layover_min": 421,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,221"
-    },
-    {
-     "level": "warn",
-     "text": "35h 30m — over 35h"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102221,
-   "page_price": null,
-   "score": 107971,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+750 for 0.5h beyond 35h"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_830bd5d52c62|DEL|2026-12-27",
-   "offer_id": "wo_830bd5d52c62",
-   "search_id": "ws_7028640a29d94524",
-   "price": 88265,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-27",
-   "airline": "United Airlines",
-   "duration_min": 2062,
-   "duration": "34h 22m",
-   "stops": [
-    {
-     "code": "EWR",
-     "layover_min": 929
-    }
-   ],
-   "n_stops": 1,
-   "depart": "2026-12-27T23:55:00",
-   "arrive": "2026-12-28T23:47:00",
-   "depart_txt": "27 Dec, 23:55",
-   "arrive_txt": "28 Dec, 23:47",
-   "flights": [
-    "UA83",
-    "UA2792"
-   ],
-   "fare": "ECONOMY",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_830bd5d52c62&cur=INR&via=mcp",
-   "first_us_port": "EWR",
-   "first_us_layover_min": 929,
-   "us_connection_ok": true,
-   "max_layover_min": 929,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "DEL",
-    "EWR",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "UA83",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +13m on average, arrives +30m, 14% cancelled. Delayed 15m+ (or worse) on 8 of its last 14 flights.",
-     "cancel_pct": 14,
-     "delayed": 8,
-     "delayed_of": 14,
-     "avg_delay": "+30",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "UA2792",
-     "flights": 21,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +50m on average, arrives +48m, 0% cancelled. Delayed 15m+ (or worse) on 9 of its last 21 flights.",
-     "cancel_pct": 0,
-     "delayed": 9,
-     "delayed_of": 21,
-     "avg_delay": "+48",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 13 min late, arrives about 29 min late, 14% cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 15h 29m"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: UA83 late 15m+ on 8/14 recent flights (+30m avg arrival) · UA2792 late 15m+ on 9/21 recent flights (+48m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:17:20Z",
-   "search_price": 88265,
-   "page_price": 88265,
-   "score": 108265,
-   "score_reasons": [
-    "+11,000 estimated second checked bag",
-    "+long-layover penalty for 15h 29m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": true
-  },
-  {
    "id": "wo_13cd511dcf0e|HYD|2026-12-28",
    "offer_id": "wo_13cd511dcf0e",
    "search_id": "ws_6fec30d6c042465f",
@@ -6575,27 +6279,31 @@
    "first_us_layover_min": 449,
    "us_connection_ok": true,
    "max_layover_min": 449,
-   "bags_included": null,
-   "bags_confirmed": false,
+   "bags_included": 2,
+   "bags_confirmed": true,
    "airport_changes": [],
    "airport_change": false,
    "airport_sequence": [],
    "page_verified": false,
-   "details_verified": false,
+   "details_verified": true,
    "self_transfer": false,
    "reliability": [],
-   "on_time_summary": null,
+   "on_time_summary": "departs about 5 min early, arrives about 5 min early, none cancelled",
    "flags": [
     {
      "level": "warn",
      "text": "Over ₹1L by ₹2,227"
     },
     {
+     "level": "good",
+     "text": "2 checked bags included"
+    },
+    {
      "level": "info",
      "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": null,
+   "checked_at": "2026-12-19T04:34:31Z",
    "search_price": 102227,
    "page_price": null,
    "score": 109227,
@@ -7341,6 +7049,98 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_1eeb21fa88a3|DEL|2026-12-27",
+   "offer_id": "wo_1eeb21fa88a3",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 90435,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "Qatar Airways",
+   "duration_min": 2513,
+   "duration": "41h 53m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 895
+    },
+    {
+     "code": "JFK",
+     "layover_min": 330
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T16:20:00",
+   "arrive": "2026-12-28T23:43:00",
+   "depart_txt": "27 Dec, 16:20",
+   "arrive_txt": "28 Dec, 23:43",
+   "flights": [
+    "QR4781",
+    "QR701",
+    "QR7953"
+   ],
+   "fare": "ECLASSIC",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_1eeb21fa88a3&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 330,
+   "us_connection_ok": true,
+   "max_layover_min": 895,
+   "bags_included": 2,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "QR701",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +34m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
+     "cancel_pct": 0,
+     "delayed": 10,
+     "delayed_of": 14,
+     "avg_delay": "+34",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 16 min late, arrives about 19 min late, none cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "41h 53m — over 35h"
+    },
+    {
+     "level": "good",
+     "text": "2 checked bags included"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 14h 55m"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+34m avg arrival)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": "2026-12-19T04:32:49Z",
+   "search_price": 90435,
+   "page_price": null,
+   "score": 109760,
+   "score_reasons": [
+    "+10,325 for 6.9h beyond 35h",
+    "+long-layover penalty for 14h 55m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_86f134103dd4|BOM|2026-12-27",
    "offer_id": "wo_86f134103dd4",
    "search_id": "ws_71391c0541b74381",
@@ -7398,99 +7198,6 @@
    "score": 109871,
    "score_reasons": [
     "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_1375a6621bcf|DEL|2026-12-27",
-   "offer_id": "wo_1375a6621bcf",
-   "search_id": "ws_7028640a29d94524",
-   "price": 90583,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 2513,
-   "duration": "41h 53m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 895
-    },
-    {
-     "code": "JFK",
-     "layover_min": 330
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T16:20:00",
-   "arrive": "2026-12-28T23:43:00",
-   "depart_txt": "27 Dec, 16:20",
-   "arrive_txt": "28 Dec, 23:43",
-   "flights": [
-    "QR4781",
-    "QR701",
-    "QR7953"
-   ],
-   "fare": "ECLASSIC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_1375a6621bcf&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 330,
-   "us_connection_ok": true,
-   "max_layover_min": 895,
-   "bags_included": 2,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "DEL",
-    "DOH",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR701",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +32m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 10,
-     "delayed_of": 14,
-     "avg_delay": "+32",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 16 min late, arrives about 19 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "41h 53m — over 35h"
-    },
-    {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 14h 55m"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+32m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:18:09Z",
-   "search_price": 90583,
-   "page_price": 90583,
-   "score": 109908,
-   "score_reasons": [
-    "+10,325 for 6.9h beyond 35h",
-    "+long-layover penalty for 14h 55m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -9600,6 +9307,184 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_0df48f86571d|DEL|2026-12-27",
+   "offer_id": "wo_0df48f86571d",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 99670,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "Air France",
+   "duration_min": 1295,
+   "duration": "21h 35m",
+   "stops": [
+    {
+     "code": "CDG",
+     "layover_min": 170
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2026-12-27T05:10:00",
+   "arrive": "2026-12-27T16:15:00",
+   "depart_txt": "27 Dec, 05:10",
+   "arrive_txt": "27 Dec, 16:15",
+   "flights": [
+    "AF215",
+    "AF74"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_0df48f86571d&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 170,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "AF215",
+     "flights": 13,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +48m on average, arrives +54m, 0% cancelled. Delayed 15m+ (or worse) on 3 of its last 13 flights.",
+     "cancel_pct": 0,
+     "delayed": 3,
+     "delayed_of": 13,
+     "avg_delay": "+54",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "AF74",
+     "flights": 12,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
+     "cancel_pct": 0,
+     "delayed": 7,
+     "delayed_of": 12,
+     "avg_delay": "+24",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 48 min late, arrives about 54 min late, none cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: AF215 late 15m+ on 3/13 recent flights (+54m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": "2026-12-19T04:33:04Z",
+   "search_price": 99670,
+   "page_price": null,
+   "score": 113670,
+   "score_reasons": [
+    "+11,000 estimated second checked bag"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_b23403ce8034|DEL|2026-12-27",
+   "offer_id": "wo_b23403ce8034",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 99670,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "Air France",
+   "duration_min": 1520,
+   "duration": "25h 20m",
+   "stops": [
+    {
+     "code": "CDG",
+     "layover_min": 390
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2026-12-27T01:25:00",
+   "arrive": "2026-12-27T16:15:00",
+   "depart_txt": "27 Dec, 01:25",
+   "arrive_txt": "27 Dec, 16:15",
+   "flights": [
+    "AF225",
+    "AF74"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_b23403ce8034&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 390,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "AF225",
+     "flights": 6,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +34m on average, arrives +16m, 0% cancelled. Delayed 15m+ (or worse) on 3 of its last 6 flights.",
+     "cancel_pct": 0,
+     "delayed": 3,
+     "delayed_of": 6,
+     "avg_delay": "+16",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "AF74",
+     "flights": 12,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
+     "cancel_pct": 0,
+     "delayed": 7,
+     "delayed_of": 12,
+     "avg_delay": "+24",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 34 min late, arrives about 16 min late, none cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: AF225 late 15m+ on 3/6 recent flights (+16m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": "2026-12-19T04:33:10Z",
+   "search_price": 99670,
+   "page_price": null,
+   "score": 113670,
+   "score_reasons": [
+    "+11,000 estimated second checked bag"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_3d95de7c8d44|GOI|2026-12-27",
    "offer_id": "wo_3d95de7c8d44",
    "search_id": "ws_4e27d6c696d64b08",
@@ -9665,184 +9550,6 @@
    ],
    "eligible_best": false,
    "eligible_soft": false
-  },
-  {
-   "id": "wo_0da4b04ae8a7|DEL|2026-12-27",
-   "offer_id": "wo_0da4b04ae8a7",
-   "search_id": "ws_7028640a29d94524",
-   "price": 99861,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-27",
-   "airline": "Air France",
-   "duration_min": 1295,
-   "duration": "21h 35m",
-   "stops": [
-    {
-     "code": "CDG",
-     "layover_min": 170
-    }
-   ],
-   "n_stops": 1,
-   "depart": "2026-12-27T05:10:00",
-   "arrive": "2026-12-27T16:15:00",
-   "depart_txt": "27 Dec, 05:10",
-   "arrive_txt": "27 Dec, 16:15",
-   "flights": [
-    "AF215",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_0da4b04ae8a7&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 170,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "DEL",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "AF215",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +44m on average, arrives +50m, 0% cancelled. Delayed 15m+ (or worse) on 3 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 3,
-     "delayed_of": 13,
-     "avg_delay": "+50",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "AF74",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 44 min late, arrives about 50 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: AF215 late 15m+ on 3/13 recent flights (+50m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:38:50Z",
-   "search_price": 99861,
-   "page_price": 99861,
-   "score": 113861,
-   "score_reasons": [
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": true
-  },
-  {
-   "id": "wo_f2dcb2ec226d|DEL|2026-12-27",
-   "offer_id": "wo_f2dcb2ec226d",
-   "search_id": "ws_7028640a29d94524",
-   "price": 99861,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-27",
-   "airline": "Air France",
-   "duration_min": 1520,
-   "duration": "25h 20m",
-   "stops": [
-    {
-     "code": "CDG",
-     "layover_min": 390
-    }
-   ],
-   "n_stops": 1,
-   "depart": "2026-12-27T01:25:00",
-   "arrive": "2026-12-27T16:15:00",
-   "depart_txt": "27 Dec, 01:25",
-   "arrive_txt": "27 Dec, 16:15",
-   "flights": [
-    "AF225",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_f2dcb2ec226d&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 390,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "DEL",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "AF225",
-     "flights": 6,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +34m on average, arrives +16m, 0% cancelled. Delayed 15m+ (or worse) on 3 of its last 6 flights.",
-     "cancel_pct": 0,
-     "delayed": 3,
-     "delayed_of": 6,
-     "avg_delay": "+16",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "AF74",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 34 min late, arrives about 16 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: AF225 late 15m+ on 3/6 recent flights (+16m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:38:57Z",
-   "search_price": 99861,
-   "page_price": 99861,
-   "score": 113861,
-   "score_reasons": [
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": true
   },
   {
    "id": "wo_f9a69cfbf188|MAA|2026-12-28",
@@ -10110,6 +9817,104 @@
    "eligible_soft": true
   },
   {
+   "id": "wo_4e413b560547|DEL|2026-12-27",
+   "offer_id": "wo_4e413b560547",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 100571,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "Air France",
+   "duration_min": 1591,
+   "duration": "26h 31m",
+   "stops": [
+    {
+     "code": "CDG",
+     "layover_min": 120
+    },
+    {
+     "code": "EWR",
+     "layover_min": 280
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T05:10:00",
+   "arrive": "2026-12-27T21:11:00",
+   "depart_txt": "27 Dec, 05:10",
+   "arrive_txt": "27 Dec, 21:11",
+   "flights": [
+    "AF215",
+    "AF70",
+    "DL1717"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_4e413b560547&cur=INR&via=mcp",
+   "first_us_port": "EWR",
+   "first_us_layover_min": 280,
+   "us_connection_ok": true,
+   "max_layover_min": 280,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "AF215",
+     "flights": 13,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +48m on average, arrives +54m, 0% cancelled. Delayed 15m+ (or worse) on 3 of its last 13 flights.",
+     "cancel_pct": 0,
+     "delayed": 3,
+     "delayed_of": 13,
+     "avg_delay": "+54",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "AF70",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +14m on average, arrives +11m, 7% cancelled. Delayed 15m+ (or worse) on 6 of its last 14 flights.",
+     "cancel_pct": 7,
+     "delayed": 6,
+     "delayed_of": 14,
+     "avg_delay": "+11",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 48 min late, arrives about 54 min late, none cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹571"
+    },
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: AF215 late 15m+ on 3/13 recent flights (+54m avg arrival) · AF70 late 15m+ on 6/14 recent flights (+11m avg arrival)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": "2026-12-19T04:33:46Z",
+   "search_price": 100571,
+   "page_price": null,
+   "score": 114571,
+   "score_reasons": [
+    "+11,000 estimated second checked bag"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_c657bf40b4b5|HYD|2026-12-31",
    "offer_id": "wo_c657bf40b4b5",
    "search_id": "ws_220a5fc2174a430f",
@@ -10271,10 +10076,10 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_effe84d75ef6|DEL|2026-12-27",
-   "offer_id": "wo_effe84d75ef6",
-   "search_id": "ws_7028640a29d94524",
-   "price": 100904,
+   "id": "wo_d7609bce5d23|DEL|2026-12-27",
+   "offer_id": "wo_d7609bce5d23",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 100830,
    "origin": "DEL",
    "origin_city": "Delhi",
    "date": "2026-12-27",
@@ -10297,7 +10102,7 @@
     "KL2396"
    ],
    "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_effe84d75ef6&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_d7609bce5d23&cur=INR&via=mcp",
    "first_us_port": null,
    "first_us_layover_min": null,
    "us_connection_ok": true,
@@ -10314,11 +10119,11 @@
     {
      "flight": "KL3606",
      "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +44m on average, arrives +50m, 0% cancelled. Delayed 15m+ (or worse) on 3 of its last 13 flights.",
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +48m on average, arrives +54m, 0% cancelled. Delayed 15m+ (or worse) on 3 of its last 13 flights.",
      "cancel_pct": 0,
      "delayed": 3,
      "delayed_of": 13,
-     "avg_delay": "+50",
+     "avg_delay": "+54",
      "late": true,
      "disruption": true
     },
@@ -10338,7 +10143,7 @@
    "flags": [
     {
      "level": "warn",
-     "text": "Over ₹1L by ₹904"
+     "text": "Over ₹1L by ₹830"
     },
     {
      "level": "warn",
@@ -10346,25 +10151,472 @@
     },
     {
      "level": "warn",
-     "text": "Reliability: KL3606 late 15m+ on 3/13 recent flights (+50m avg arrival) · KL2396 late 15m+ on 7/12 recent flights (+24m avg arrival)"
+     "text": "Reliability: KL3606 late 15m+ on 3/13 recent flights (+54m avg arrival) · KL2396 late 15m+ on 7/12 recent flights (+24m avg arrival)"
     },
     {
      "level": "info",
      "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": "2026-12-18T19:50:06Z",
-   "search_price": 100904,
+   "checked_at": "2026-12-19T04:33:52Z",
+   "search_price": 100830,
    "page_price": null,
-   "score": 114904,
+   "score": 114830,
    "score_reasons": [
     "+11,000 estimated second checked bag"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_6ed8162546ea|LKO|2026-12-28",
+   "offer_id": "wo_6ed8162546ea",
+   "search_id": "ws_4cbd47fd94934b38",
+   "price": 103595,
+   "origin": "LKO",
+   "origin_city": "Lucknow",
+   "date": "2026-12-28",
+   "airline": "American Airlines",
+   "duration_min": 2159,
+   "duration": "35h 59m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 265
+    },
+    {
+     "code": "JFK",
+     "layover_min": 675
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T18:10:00",
+   "arrive": "2026-12-29T19:39:00",
+   "depart_txt": "28 Dec, 18:10",
+   "arrive_txt": "29 Dec, 19:39",
+   "flights": [
+    "AA9202",
+    "AA293",
+    "AA4573"
+   ],
+   "fare": "3",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_4cbd47fd94934b38&offer=wo_6ed8162546ea&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 675,
+   "us_connection_ok": true,
+   "max_layover_min": 675,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹3,595"
+    },
+    {
+     "level": "warn",
+     "text": "35h 59m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 11h 15m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 103595,
+   "page_price": null,
+   "score": 114945,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+1,475 for 1.0h beyond 35h",
+    "+long-layover penalty for 11h 15m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_0ed5bfa24bc9|MAA|2026-12-29",
+   "offer_id": "wo_0ed5bfa24bc9",
+   "search_id": "ws_de1e3ad597f54c04",
+   "price": 100092,
+   "origin": "MAA",
+   "origin_city": "Chennai",
+   "date": "2026-12-29",
+   "airline": "Air France",
+   "duration_min": 1650,
+   "duration": "27h 30m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 235
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T23:15:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 23:15",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "AF3791",
+    "AF207",
+    "AF74"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_de1e3ad597f54c04&offer=wo_0ed5bfa24bc9&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 235,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [
+    "MAA",
+    "BOM",
+    "CDG",
+    "RDU"
+   ],
+   "page_verified": true,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "AF207",
+     "flights": 13,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
+     "cancel_pct": 0,
+     "delayed": 7,
+     "delayed_of": 13,
+     "avg_delay": "+29",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "AF74",
+     "flights": 12,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
+     "cancel_pct": 0,
+     "delayed": 7,
+     "delayed_of": 12,
+     "avg_delay": "+24",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 6 min late, arrives about 16 min late, none cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹92"
+    },
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: AF207 late 15m+ on 7/13 recent flights (+29m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
+    }
+   ],
+   "checked_at": "2026-12-18T19:39:28Z",
+   "search_price": 100092,
+   "page_price": 100092,
+   "score": 115092,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+11,000 estimated second checked bag"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_e2e7c1214768|MAA|2026-12-29",
+   "offer_id": "wo_e2e7c1214768",
+   "search_id": "ws_de1e3ad597f54c04",
+   "price": 100092,
+   "origin": "MAA",
+   "origin_city": "Chennai",
+   "date": "2026-12-29",
+   "airline": "Air France",
+   "duration_min": 1725,
+   "duration": "28h 45m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 305
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T22:00:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 22:00",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "AF6480",
+    "AF207",
+    "AF74"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_de1e3ad597f54c04&offer=wo_e2e7c1214768&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 305,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [
+    "MAA",
+    "BOM",
+    "CDG",
+    "RDU"
+   ],
+   "page_verified": true,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "AF207",
+     "flights": 13,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
+     "cancel_pct": 0,
+     "delayed": 7,
+     "delayed_of": 13,
+     "avg_delay": "+29",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "AF74",
+     "flights": 12,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
+     "cancel_pct": 0,
+     "delayed": 7,
+     "delayed_of": 12,
+     "avg_delay": "+24",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹92"
+    },
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: AF207 late 15m+ on 7/13 recent flights (+29m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
+    }
+   ],
+   "checked_at": "2026-12-18T19:39:34Z",
+   "search_price": 100092,
+   "page_price": 100092,
+   "score": 115092,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+11,000 estimated second checked bag"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_43f9de5b95cb|CCU|2026-12-30",
+   "offer_id": "wo_43f9de5b95cb",
+   "search_id": "ws_7b83a08684a84a89",
+   "price": 110577,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-30",
+   "airline": "American Airlines",
+   "duration_min": 2118,
+   "duration": "35h 18m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 185
+    },
+    {
+     "code": "JFK",
+     "layover_min": 645
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-30T18:20:00",
+   "arrive": "2026-12-31T19:08:00",
+   "depart_txt": "30 Dec, 18:20",
+   "arrive_txt": "31 Dec, 19:08",
+   "flights": [
+    "AA9172",
+    "AA293",
+    "AA4502"
+   ],
+   "fare": "MAIN",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_7b83a08684a84a89&offer=wo_43f9de5b95cb&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 645,
+   "us_connection_ok": true,
+   "max_layover_min": 645,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹10,577"
+    },
+    {
+     "level": "warn",
+     "text": "35h 18m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 10h 45m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 110577,
+   "page_price": null,
+   "score": 115152,
+   "score_reasons": [
+    "+450 for 0.3h beyond 35h",
+    "+long-layover penalty for 10h 45m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
   }
  ],
  "matrix": {
+  "DEL|2026-12-27": {
+   "id": "wo_8ef1de2f6a7a|DEL|2026-12-27",
+   "offer_id": "wo_8ef1de2f6a7a",
+   "search_id": "ws_bdc6d472dd0b4d44",
+   "price": 79901,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-27",
+   "airline": "United Airlines",
+   "duration_min": 2062,
+   "duration": "34h 22m",
+   "stops": [
+    {
+     "code": "EWR",
+     "layover_min": 929
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2026-12-27T23:55:00",
+   "arrive": "2026-12-28T23:47:00",
+   "depart_txt": "27 Dec, 23:55",
+   "arrive_txt": "28 Dec, 23:47",
+   "flights": [
+    "UA83",
+    "UA2792"
+   ],
+   "fare": "ECONOMY",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bdc6d472dd0b4d44&offer=wo_8ef1de2f6a7a&cur=INR&via=mcp",
+   "first_us_port": "EWR",
+   "first_us_layover_min": 929,
+   "us_connection_ok": true,
+   "max_layover_min": 929,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [
+    "DEL",
+    "EWR",
+    "RDU"
+   ],
+   "page_verified": true,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "UA83",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +13m on average, arrives +30m, 14% cancelled. Delayed 15m+ (or worse) on 8 of its last 14 flights.",
+     "cancel_pct": 14,
+     "delayed": 8,
+     "delayed_of": 14,
+     "avg_delay": "+30",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "UA2792",
+     "flights": 22,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +48m on average, arrives +47m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 22 flights.",
+     "cancel_pct": 0,
+     "delayed": 10,
+     "delayed_of": 22,
+     "avg_delay": "+47",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 13 min late, arrives about 30 min late, 14% cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 15h 29m"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: UA83 late 15m+ on 8/14 recent flights (+30m avg arrival) · UA2792 late 15m+ on 10/22 recent flights (+47m avg arrival)"
+    }
+   ],
+   "checked_at": "2026-12-19T04:35:00Z",
+   "search_price": 79901,
+   "page_price": 79901,
+   "score": 99901,
+   "score_reasons": [
+    "+11,000 estimated second checked bag",
+    "+long-layover penalty for 15h 29m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": true
+  },
   "HYD|2026-12-27": {
    "id": "wo_b20197ff8f40|HYD|2026-12-27",
    "offer_id": "wo_b20197ff8f40",
@@ -11203,100 +11455,6 @@
    "eligible_best": false,
    "eligible_soft": false
   },
-  "DEL|2026-12-27": {
-   "id": "wo_830bd5d52c62|DEL|2026-12-27",
-   "offer_id": "wo_830bd5d52c62",
-   "search_id": "ws_7028640a29d94524",
-   "price": 88265,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-27",
-   "airline": "United Airlines",
-   "duration_min": 2062,
-   "duration": "34h 22m",
-   "stops": [
-    {
-     "code": "EWR",
-     "layover_min": 929
-    }
-   ],
-   "n_stops": 1,
-   "depart": "2026-12-27T23:55:00",
-   "arrive": "2026-12-28T23:47:00",
-   "depart_txt": "27 Dec, 23:55",
-   "arrive_txt": "28 Dec, 23:47",
-   "flights": [
-    "UA83",
-    "UA2792"
-   ],
-   "fare": "ECONOMY",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7028640a29d94524&offer=wo_830bd5d52c62&cur=INR&via=mcp",
-   "first_us_port": "EWR",
-   "first_us_layover_min": 929,
-   "us_connection_ok": true,
-   "max_layover_min": 929,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "DEL",
-    "EWR",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "UA83",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +13m on average, arrives +30m, 14% cancelled. Delayed 15m+ (or worse) on 8 of its last 14 flights.",
-     "cancel_pct": 14,
-     "delayed": 8,
-     "delayed_of": 14,
-     "avg_delay": "+30",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "UA2792",
-     "flights": 21,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +50m on average, arrives +48m, 0% cancelled. Delayed 15m+ (or worse) on 9 of its last 21 flights.",
-     "cancel_pct": 0,
-     "delayed": 9,
-     "delayed_of": 21,
-     "avg_delay": "+48",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 13 min late, arrives about 29 min late, 14% cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 15h 29m"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: UA83 late 15m+ on 8/14 recent flights (+30m avg arrival) · UA2792 late 15m+ on 9/21 recent flights (+48m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:17:20Z",
-   "search_price": 88265,
-   "page_price": 88265,
-   "score": 108265,
-   "score_reasons": [
-    "+11,000 estimated second checked bag",
-    "+long-layover penalty for 15h 29m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": true
-  },
   "DEL|2026-12-30": {
    "id": "wo_caf6bb28e78a|DEL|2026-12-30",
    "offer_id": "wo_caf6bb28e78a",
@@ -11537,105 +11695,6 @@
    "eligible_best": false,
    "eligible_soft": false
   },
-  "AMD|2026-12-29": {
-   "id": "wo_2f25220d6339|AMD|2026-12-29",
-   "offer_id": "wo_2f25220d6339",
-   "search_id": "ws_7ba9c8cc75cb4c1f",
-   "price": 100889,
-   "origin": "AMD",
-   "origin_city": "Ahmedabad",
-   "date": "2026-12-29",
-   "airline": "Air France",
-   "duration_min": 1770,
-   "duration": "29h 30m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 375
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T21:15:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 21:15",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "AF3799",
-    "AF207",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7ba9c8cc75cb4c1f&offer=wo_2f25220d6339&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 375,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "AF3799",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +41m on average, arrives +37m, 0% cancelled. Delayed 15m+ (or worse) on 12 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 12,
-     "delayed_of": 14,
-     "avg_delay": "+37",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "AF207",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 13,
-     "avg_delay": "+29",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 41 min late, arrives about 37 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹889"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: AF3799 late 15m+ on 12/14 recent flights (+37m avg arrival) · AF207 late 15m+ on 7/13 recent flights (+29m avg arrival)"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": "2026-12-18T19:49:59Z",
-   "search_price": 100889,
-   "page_price": null,
-   "score": 115889,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
   "BOM|2026-12-28": {
    "id": "wo_918423d00b37|BOM|2026-12-28",
    "offer_id": "wo_918423d00b37",
@@ -11825,6 +11884,105 @@
    "search_price": 100684,
    "page_price": 100684,
    "score": 115684,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+11,000 estimated second checked bag"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  "AMD|2026-12-29": {
+   "id": "wo_2f25220d6339|AMD|2026-12-29",
+   "offer_id": "wo_2f25220d6339",
+   "search_id": "ws_7ba9c8cc75cb4c1f",
+   "price": 100889,
+   "origin": "AMD",
+   "origin_city": "Ahmedabad",
+   "date": "2026-12-29",
+   "airline": "Air France",
+   "duration_min": 1770,
+   "duration": "29h 30m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 375
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T21:15:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 21:15",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "AF3799",
+    "AF207",
+    "AF74"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_7ba9c8cc75cb4c1f&offer=wo_2f25220d6339&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 375,
+   "bags_included": 1,
+   "bags_confirmed": true,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": true,
+   "self_transfer": false,
+   "reliability": [
+    {
+     "flight": "AF3799",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +41m on average, arrives +37m, 0% cancelled. Delayed 15m+ (or worse) on 12 of its last 14 flights.",
+     "cancel_pct": 0,
+     "delayed": 12,
+     "delayed_of": 14,
+     "avg_delay": "+37",
+     "late": true,
+     "disruption": true
+    },
+    {
+     "flight": "AF207",
+     "flights": 13,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
+     "cancel_pct": 0,
+     "delayed": 7,
+     "delayed_of": 13,
+     "avg_delay": "+29",
+     "late": true,
+     "disruption": true
+    }
+   ],
+   "on_time_summary": "departs about 41 min late, arrives about 37 min late, none cancelled",
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹889"
+    },
+    {
+     "level": "warn",
+     "text": "Only 1 checked bag included"
+    },
+    {
+     "level": "warn",
+     "text": "Reliability: AF3799 late 15m+ on 12/14 recent flights (+37m avg arrival) · AF207 late 15m+ on 7/13 recent flights (+29m avg arrival)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": "2026-12-18T19:49:59Z",
+   "search_price": 100889,
+   "page_price": null,
+   "score": 115889,
    "score_reasons": [
     "+4,000 other-city preference penalty",
     "+11,000 estimated second checked bag"
@@ -12406,27 +12564,31 @@
    "first_us_layover_min": 449,
    "us_connection_ok": true,
    "max_layover_min": 449,
-   "bags_included": null,
-   "bags_confirmed": false,
+   "bags_included": 2,
+   "bags_confirmed": true,
    "airport_changes": [],
    "airport_change": false,
    "airport_sequence": [],
    "page_verified": false,
-   "details_verified": false,
+   "details_verified": true,
    "self_transfer": false,
    "reliability": [],
-   "on_time_summary": null,
+   "on_time_summary": "departs about 5 min early, arrives about 5 min early, none cancelled",
    "flags": [
     {
      "level": "warn",
      "text": "Over ₹1L by ₹2,227"
     },
     {
+     "level": "good",
+     "text": "2 checked bags included"
+    },
+    {
      "level": "info",
      "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": null,
+   "checked_at": "2026-12-19T04:34:31Z",
    "search_price": 102227,
    "page_price": null,
    "score": 109227,
@@ -14089,7 +14251,7 @@
  ],
  "counts": {
   "offers": 705,
-  "under_budget": 64,
+  "under_budget": 68,
   "best_eligible": 6
  }
 }
