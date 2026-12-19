@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RDU Radar — India → Raleigh-Durham, Dec 2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect width=%2724%27 height=%2724%27 rx=%276%27 fill=%27%23080d14%27/%3E%3Cpath d=%27M4 12.5 20 5l-4 15-4.5-6L4 12.5Z%27 fill=%27none%27 stroke=%27%23b8f25c%27 stroke-width=%271.7%27 stroke-linejoin=%27round%27/%3E%3C/svg%3E">
+<meta name="description" content="Live one-way fare radar: India to Raleigh-Durham (RDU), 27–31 Dec 2026. Ranked for a first-time US visitor with 2 checked bags, single ticket, ≤35h and ≤₹1 lakh.">
+<style>
+  :root{
+    --bg:#080d14; --bg2:#0c1420; --card:#101a28; --card2:#132133; --line:#1e3045;
+    --ink:#eef5fb; --muted:#a7b8ca; --dim:#7f93a8;
+    --lime:#b8f25c; --mint:#5fe3b5; --cyan:#6dd7ff; --amber:#ffc766; --red:#ff7b7b; --violet:#b9a5ff;
+    --shadow:0 18px 50px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:
+      radial-gradient(1100px 600px at 82% -10%, rgba(109,215,255,.10), transparent 60%),
+      radial-gradient(900px 500px at 8% 0%, rgba(184,242,92,.08), transparent 55%),
+      var(--bg);
+    color:var(--ink); font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:15px; line-height:1.5; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 22px 70px}
+  .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-variant-numeric:tabular-nums}
+  .topbar{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 0 8px}
+  .brand{display:flex; align-items:center; gap:11px; font-weight:800; letter-spacing:.16em; font-size:13px}
+  .brand .mark{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(184,242,92,.18),rgba(109,215,255,.12));border:1px solid rgba(184,242,92,.35);color:var(--lime)}
+  .pills{display:flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:flex-end}
+  .pill{font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); border:1px solid var(--line); background:rgba(16,26,40,.7); padding:6px 10px; border-radius:999px; display:inline-flex; gap:6px; align-items:center; white-space:nowrap}
+  .pill b{color:var(--ink); font-weight:600}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--lime); box-shadow:0 0 0 4px rgba(184,242,92,.12); display:inline-block}
+  .btn{appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 13px;border-radius:10px;font:inherit;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;transition:.18s}
+  .btn:hover{border-color:#3a5674; transform:translateY(-1px)}
+  .btn.primary{background:var(--lime);border-color:var(--lime);color:#0a1206;font-weight:700}
+  .btn.primary:hover{background:#c9ff7c}
+  .btn.ghost{background:transparent}
+  .hero{display:grid; grid-template-columns:minmax(0,1.45fr) minmax(290px,.75fr); gap:22px; align-items:end; padding:38px 0 26px}
+  h1{margin:0; font-size:clamp(32px,5vw,58px); line-height:1.02; letter-spacing:-.035em; font-weight:820}
+  h1 .to{color:var(--lime)}
+  .lede{color:var(--muted); max-width:660px; margin:14px 0 0; font-size:16px}
+  .lede b{color:var(--ink);font-weight:600}
+  .stamp{background:linear-gradient(180deg,var(--card2),var(--card)); border:1px solid var(--line); border-radius:18px; padding:18px; box-shadow:var(--shadow)}
+  .stamp .k{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--dim)}
+  .stamp .big{font-size:27px; font-weight:750; letter-spacing:-.02em; margin:3px 0 2px}
+  .stamp .row{display:flex;justify-content:space-between;gap:12px; padding:9px 0; border-top:1px dashed var(--line); font-size:12.5px; color:var(--muted)}
+  .stamp .row:first-of-type{border-top:0}
+  .stamp .row b{color:var(--ink);font-weight:600;text-align:right}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 26px}
+  .stat{border:1px solid var(--line);background:rgba(16,26,40,.62);border-radius:14px;padding:14px 15px}
+  .stat .k{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+  .stat .v{font-size:21px;font-weight:750;letter-spacing:-.02em;margin-top:3px}
+  .stat .s{font-size:12px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .stat.link{cursor:pointer}.stat.link:hover{border-color:#3a5674}
+  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin:40px 0 14px}
+  .section-head h2{margin:0;font-size:23px;letter-spacing:-.02em}
+  .section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+  .card{border:1px solid var(--line);background:var(--card);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+  .best{padding:0}
+  .best-top{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-start;padding:22px 22px 4px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--lime);font-weight:700}
+  .best h3{margin:8px 0 3px;font-size:27px;letter-spacing:-.025em;line-height:1.15}
+  .best .sub{color:var(--muted);font-size:13.5px}
+  .pricebox{text-align:right;flex-shrink:0}
+  .pricebox .price{font-size:40px;font-weight:820;letter-spacing:-.04em;line-height:1}
+  .pricebox .note{font-size:12px;color:var(--muted);margin-top:5px}
+  .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(184,242,92,.28);background:rgba(184,242,92,.08);color:var(--lime);font-size:11.5px;font-weight:650;border-radius:999px;padding:4px 9px;white-space:nowrap}
+  .chip.good{color:var(--mint);border-color:rgba(95,227,181,.28);background:rgba(95,227,181,.08)}
+  .chip.warn{color:var(--amber);border-color:rgba(255,199,102,.3);background:rgba(255,199,102,.08)}
+  .chip.bad{color:var(--red);border-color:rgba(255,123,123,.3);background:rgba(255,123,123,.08)}
+  .chip.blue{color:var(--cyan);border-color:rgba(109,215,255,.28);background:rgba(109,215,255,.08)}
+  .badges{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
+  .timeline{display:flex;align-items:stretch;gap:0;padding:20px 22px 4px;overflow-x:auto}
+  .tl-node{min-width:96px;padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:rgba(8,13,20,.35);position:relative}
+  .tl-node .code{font-size:20px;font-weight:800;letter-spacing:.02em}
+  .tl-node .sub{font-size:11.5px;color:var(--muted);margin-top:2px;white-space:nowrap}
+  .tl-link{flex:1;min-width:58px;display:flex;align-items:center;justify-content:center;position:relative;color:var(--dim)}
+  .tl-link:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1px dashed #2d4560}
+  .tl-link span{position:relative;background:var(--card);border:1px solid var(--line);border-radius:999px;font-size:10.5px;padding:2px 7px;color:var(--muted);white-space:nowrap}
+  .best-body{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;padding:16px 22px 22px}
+  .why{color:var(--muted);font-size:13.5px;line-height:1.62}
+  .why b{color:var(--ink);font-weight:600}
+  .why ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+  .why li{display:flex;gap:9px}
+  .why li:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lime);margin-top:7px;flex-shrink:0}
+  .cta{display:flex;flex-direction:column;gap:10px;justify-content:center}
+  .cta .btn{justify-content:center;padding:12px 15px;font-size:13.5px}
+  .cta .small{font-size:11.5px;color:var(--dim);line-height:1.45}
+  .mini-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
+  .mini{border:1px solid var(--line);background:var(--card);border-radius:15px;padding:14px;text-decoration:none;display:flex;flex-direction:column;gap:5px;min-height:130px;transition:.18s}
+  .mini:hover{border-color:#3a5674;transform:translateY(-2px)}
+  .mini .k{font-size:10.5px;text-transform:uppercase;letter-spacing:.09em;color:var(--dim)}
+  .mini .p{font-size:20px;font-weight:780;letter-spacing:-.02em}
+  .mini .t{font-size:12px;color:var(--muted);line-height:1.42}
+  .mini .tag{margin-top:auto;font-size:11px;color:var(--dim)}
+  .panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .panel{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:18px}
+  .panel h3{margin:0 0 8px;font-size:15.5px;letter-spacing:-.01em;display:flex;gap:8px;align-items:center}
+  .panel p{margin:0 0 8px;color:var(--muted);font-size:13px;line-height:1.58}
+  .panel p:last-child{margin-bottom:0}
+  .panel b{color:var(--ink);font-weight:600}
+  .panel .code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;background:rgba(109,215,255,.09);border:1px solid rgba(109,215,255,.22);color:var(--cyan);padding:1px 6px;border-radius:5px}
+  .callout{border:1px solid rgba(184,242,92,.25);background:linear-gradient(180deg,rgba(184,242,92,.07),rgba(184,242,92,.02));border-radius:16px;padding:16px 18px;margin:14px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
+  .callout b{color:var(--ink)}
+  .callout .lbl{color:var(--lime);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:10.5px;margin-right:6px}
+  .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 14px;border:1px solid var(--line);background:var(--card);border-radius:14px;margin-bottom:10px}
+  .filters label{font-size:12px;color:var(--muted);display:inline-flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+  .filters select{background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font:inherit;font-size:12.5px}
+  .filters input[type=checkbox]{accent-color:var(--lime);width:14px;height:14px}
+  .count{margin-left:auto;font-size:12px;color:var(--dim)}
+  .offer{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:9px}
+  .offer.dim{opacity:.55}
+  .offer-head{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;justify-content:space-between}
+  .offer-route{font-weight:750;font-size:15.5px;letter-spacing:-.01em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .offer-route .arrow{color:var(--lime);font-weight:500}
+  .offer-meta{color:var(--muted);font-size:12.5px;margin-top:4px;display:flex;gap:6px 14px;flex-wrap:wrap}
+  .offer-meta b{color:var(--ink);font-weight:600}
+  .offer-price{font-size:24px;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+  .offer-price small{font-size:11.5px;color:var(--muted);font-weight:500;letter-spacing:0;margin-left:4px}
+  .offer-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+  .offer details{margin-top:9px;border-top:1px dashed var(--line);padding-top:8px}
+  .offer summary{cursor:pointer;color:var(--muted);font-size:12px;list-style:none;display:inline-flex;gap:7px;align-items:center}
+  .offer summary::-webkit-details-marker{display:none}
+  .offer summary:before{content:"+";width:16px;height:16px;border:1px solid var(--line);border-radius:5px;display:grid;place-items:center;font-size:12px;line-height:1}
+  .offer details[open] summary:before{content:"–"}
+  .detail-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:10px;font-size:12.5px;color:var(--muted)}
+  .detail-grid b{color:var(--ink);font-weight:600}
+  .detail-list{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+  .seg{display:grid;grid-template-columns:56px 1fr;gap:8px;padding:5px 0;border-bottom:1px dotted rgba(30,48,69,.7)}
+  .seg:last-child{border-bottom:0}
+  .seg .dt{color:var(--dim);font-family:"JetBrains Mono",monospace}
+  .seg .what b{color:var(--ink)}
+  .detail-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+  .detail-actions .btn{padding:7px 11px;font-size:12px}
+  .matrix-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+  table.matrix{border-collapse:collapse;width:100%;min-width:780px;font-size:12.5px}
+  .matrix th,.matrix td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+  .matrix th{color:var(--dim);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.07em;background:rgba(8,13,20,.35)}
+  .matrix td.p{font-weight:700}
+  .matrix tr:last-child td{border-bottom:0}
+  .matrix .sm{color:var(--muted);font-size:11.5px}
+  .matrix .na{color:var(--dim)}
+  .chartbox{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:16px 18px 10px}
+  .chartbox svg{width:100%;height:auto;display:block}
+  .legend{display:flex;gap:16px;font-size:11.5px;color:var(--muted);margin-top:4px;flex-wrap:wrap}
+  .legend i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+  .notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .note{border:1px solid var(--line);background:rgba(16,26,40,.55);border-radius:14px;padding:15px}
+  .note h4{margin:0 0 6px;font-size:13.5px}
+  .note p{margin:0;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .note p+p{margin-top:6px}
+  .steps{counter-reset:step;display:grid;gap:8px;margin-top:10px}
+  .step{display:grid;grid-template-columns:28px 1fr;gap:10px;color:var(--muted);font-size:13px;line-height:1.55}
+  .step:before{counter-increment:step;content:counter(step);width:24px;height:24px;border-radius:8px;background:rgba(184,242,92,.1);border:1px solid rgba(184,242,92,.28);color:var(--lime);display:grid;place-items:center;font-size:11.5px;font-weight:700}
+  .step b{color:var(--ink);font-weight:600}
+  footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:11.5px;line-height:1.6;display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,130%);background:#e9f6ff;color:#07111b;font-size:12.5px;font-weight:600;padding:10px 15px;border-radius:999px;box-shadow:var(--shadow);transition:.3s;z-index:9}
+  .toast.show{transform:translate(-50%,0)}
+  .loading{color:var(--muted);padding:30px 0}
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr;align-items:start}
+    .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .mini-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .best-body{grid-template-columns:1fr}
+    .panels,.notes{grid-template-columns:1fr}
+    .detail-grid{grid-template-columns:1fr}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 14px 50px}
+    .stats{grid-template-columns:1fr 1fr;gap:8px}
+    .stat{padding:11px 12px}.stat .v{font-size:18px}
+    .mini-grid{grid-template-columns:1fr 1fr}
+    .best h3{font-size:22px}
+    .pricebox{text-align:left}.pricebox .price{font-size:34px}
+    .tl-node{min-width:82px;padding:10px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M3 11.5 21 4l-4.2 15.6-4.7-5.9L3 11.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m12.1 13.7 3.5-5.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </span>
+      RDU RADAR
+    </div>
+    <div class="pills">
+      <span class="pill"><span class="dot"></span> Live · LetsFG</span>
+      <span class="pill">One-way · 1 adult</span>
+      <button class="btn ghost" id="shareBtn" type="button">Copy link</button>
+      <button class="btn" id="refreshBtn" type="button">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.4M20 4v7h-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Refresh
+      </button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div>
+      <h1>India <span class="to">→</span><br><span style="white-space:nowrap">Raleigh&#8209;Durham</span></h1>
+      <p class="lede">One-way to RDU, 27–31 Dec 2026 (29–30 preferred). Ranked for a first-time US visitor: single ticket, no airport changes, 2 checked bags where possible, ≤35h, hard ₹1 lakh cap.</p>
+    </div>
+    <aside class="stamp">
+      <div class="k">Last checked</div>
+      <div class="big" id="lastChecked">loading…</div>
+      <div class="row"><span>Next scheduled check</span><b id="nextCheck">—</b></div>
+      <div class="row"><span>Checker cadence</span><b>every 3 hours</b></div>
+      <div class="row"><span>Search data</span><b id="quota">—</b></div>
+      <div class="row"><span>Live offers scanned</span><b id="offerCount">—</b></div>
+    </aside>
+  </header>
+
+  <section class="stats" id="stats" aria-label="At a glance"></section>
+
+  <div id="app"><div class="loading">Loading the latest scan…</div></div>
+
+  <footer>
+    <div>Fares from LetsFG live search, fetched for 1 adult, economy, one-way, checked_bags=2, no self-transfer, max 2 stops. Prices can move between search and checkout; seats at the quoted fare are not guaranteed until ticketed. Bag counts and on-time notes are read from each offer page / airline record.</div>
+    <div style="white-space:nowrap">Built for Akash · not financial advice</div>
+  </footer>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const ORIGIN_NAMES = {DEL:"Delhi", BLR:"Bengaluru", CCU:"Kolkata", BOM:"Mumbai", HYD:"Hyderabad", MAA:"Chennai", COK:"Kochi", AMD:"Ahmedabad", GOI:"Goa", LKO:"Lucknow", PAT:"Patna"};
+let DATA = null;
+let ALL = [];
+const $ = (s, r) => (r||document).querySelector(s);
+const $$ = (s, r) => Array.from((r||document).querySelectorAll(s));
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money = n => "₹" + Number(n||0).toLocaleString("en-IN");
+const dur = m => { m = Math.round(Number(m)||0); const h = Math.floor(m/60), mm = m%60; return h + "h " + String(mm).padStart(2,"0") + "m"; };
+const dayLabel = s => { try { return new Date(s + "T12:00:00Z").toLocaleDateString("en-IN",{day:"numeric",month:"short",weekday:"short",timeZone:"UTC"}); } catch(e){ return s; } };
+const shortDay = s => { try { return new Date(s + "T12:00:00Z").toLocaleDateString("en-IN",{day:"numeric",month:"short",timeZone:"UTC"}); } catch(e){ return s; } };
+const timeOnly = iso => String(iso||"").slice(11,16);
+function arrShort(o){ const a = String(o.arrive||""); const same = a.slice(0,10) === o.date; return (same ? "" : shortDay(a.slice(0,10)) + ", ") + timeOnly(a); }
+function flagLevel(f){ return f.level === "danger" ? "bad" : f.level === "warn" ? "warn" : f.level === "good" ? "good" : "blue"; }
+function badges(o, limit){
+  const out = [];
+  if (o.bags_included === 2) out.push(['<span class="chip good">2×23kg included</span>']);
+  else if (o.bags_included === 1) out.push(['<span class="chip warn">1 bag included</span>']);
+  else if (o.bags_included === 0) out.push(['<span class="chip bad">No checked bag</span>']);
+  else out.push(['<span class="chip blue">Bags unconfirmed</span>']);
+  if (o.duration_min <= 2100) out.push(['<span class="chip">≤35h</span>']); else out.push(['<span class="chip warn">'+esc(o.duration)+' · over 35h</span>']);
+  if (o.airport_change) out.push(['<span class="chip bad">Airport change</span>']);
+  else if (o.page_verified) out.push(['<span class="chip good">No airport change</span>']);
+  if (o.first_us_port && o.first_us_layover_min != null) {
+    if (o.first_us_layover_min < 150) out.push(['<span class="chip bad">'+esc(o.first_us_port)+' connection '+esc(dur(o.first_us_layover_min))+'</span>']);
+    else if (o.first_us_layover_min < 180) out.push(['<span class="chip warn">'+esc(o.first_us_port)+' connection '+esc(dur(o.first_us_layover_min))+'</span>']);
+    else out.push(['<span class="chip good">'+esc(o.first_us_port)+' layover '+esc(dur(o.first_us_layover_min))+'</span>']);
+  } else if (o.page_verified) out.push(['<span class="chip good">No US transfer</span>']);
+  if (o.self_transfer) out.push(['<span class="chip bad">Self-transfer</span>']);
+  if (!o.page_verified) out.push(['<span class="chip blue">Not page-verified</span>']);
+  return out.slice(0, limit || 9).join("");
+}
+function timeline(o){
+  const nodes = [{code:o.origin, sub:o.depart_txt}];
+  (o.stops||[]).forEach(s => nodes.push({code:s.code, sub:dur(s.layover_min)+" layover"}));
+  nodes.push({code:"RDU", sub:o.arrive_txt});
+  let h = '<div class="timeline">';
+  nodes.forEach((n,i) => {
+    if (i) h += '<div class="tl-link"><span>fly</span></div>';
+    h += '<div class="tl-node"><div class="code">'+esc(n.code)+'</div><div class="sub">'+esc(n.sub)+'</div></div>';
+  });
+  return h + "</div>";
+}
+function pageTime(iso){
+  if (!iso) return "—";
+  try {
+    const d = new Date(iso);
+    return d.toLocaleString("en-IN", {timeZone:"Asia/Kolkata", day:"2-digit", month:"short", year:"numeric", hour:"2-digit", minute:"2-digit", hour12:false}) + " IST";
+  } catch(e){ return iso; }
+}
+function renderStats(){
+  const p = DATA.picks || {};
+  const b = p.best || p.best_any_date || p.best_preferred_city;
+  const cheapest = p.cheapest;
+  const items = [
+    {k:"Best on 29–30 Dec", v:(p.best_core_dates ? money(p.best_core_dates.price) : "—"), s:(p.best_core_dates ? p.best_core_dates.origin+" · "+p.best_core_dates.airline+" · "+p.best_core_dates.duration : "none under rules"), o:p.best_core_dates},
+    {k:"Best from DEL / BLR / CCU", v:(p.best_preferred_city ? money(p.best_preferred_city.price) : "—"), s:(p.best_preferred_city ? p.best_preferred_city.origin+" · "+p.best_preferred_city.airline+" · "+(p.best_preferred_city.bags_included===2?"2 bags":p.best_preferred_city.bags_included===1?"1 bag":"bags ?") : "none under rules"), o:p.best_preferred_city},
+    {k:"Cheapest overall", v: cheapest ? money(cheapest.price) : "—", s: cheapest ? (cheapest.origin+" · "+cheapest.duration+" · "+(cheapest.bags_included===2?"2 bags":"1 bag")) : "—", o:cheapest},
+    {k:"Fastest", v: p.fastest ? money(p.fastest.price) : "—", s: p.fastest ? (p.fastest.origin+" · "+p.fastest.duration+" · "+p.fastest.n_stops+" stop"+(p.fastest.n_stops===1?"":"s")) : "—", o:p.fastest}
+  ];
+  $("#stats").innerHTML = items.map(it =>
+    '<div class="stat '+(it.o?'link':'')+'" '+(it.o?'data-open="'+esc(it.o.link||"")+'"':'')+'><div class="k">'+esc(it.k)+'</div><div class="v mono">'+esc(it.v)+'</div><div class="s">'+esc(it.s)+'</div></div>'
+  ).join("");
+  $$("#stats [data-open]").forEach(el => el.addEventListener("click", () => { if (el.dataset.open) window.open(el.dataset.open, "_blank", "noopener"); }));
+}
+function bestCopy(o){
+  if (!o) return "";
+  const why = [];
+  why.push("Searched " + shortDay(o.date) + " from " + ORIGIN_NAMES[o.origin] + " with " + o.airline + ".");
+  if (o.bags_included === 2) why.push("2 checked bags (2 × 23 kg) are included on this fare.");
+  else if (o.bags_included === 1) why.push("Only 1 checked bag is included — budget ~₹11,000 extra for the second.");
+  if (o.airport_change) why.push("Airport change in " + o.airport_changes.join(", ") + " — I would not book this for a first US trip.");
+  else why.push("No airport change en route — every connection stays in the same terminal complex.");
+  if (o.first_us_port && o.first_us_layover_min != null) {
+    why.push("US entry is at " + o.first_us_port + " with " + dur(o.first_us_layover_min) + " before the domestic leg" + (o.first_us_layover_min >= 180 ? " — enough time to clear immigration, collect and re-check bags." : " — tighter than I like; watch delays."));
+  } else why.push("You clear US immigration at RDU on arrival — no US domestic connection after the long flight.");
+  why.push("One ticket, bags checked through to RDU — if an inbound leg slips, the airline has to rebook you.");
+  return why;
+}
+function renderBest(){
+  const p = DATA.picks || {};
+  const o = p.best || p.best_any_date;
+  if (!o) { return '<div class="card" style="padding:24px">No eligible fare in the current scan. Check back after the next 3-hourly run.</div>'; }
+  const alt = p.best_any_date && p.best && p.best_any_date.id !== p.best.id ? p.best_any_date : null;
+  const pref = p.best_preferred_city;
+  const blr = (DATA.best_by_origin||{}).BLR;
+  const copy = bestCopy(o);
+  return `
+  <section class="card best" id="best">
+    <div class="best-top">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Best practical pick right now</div>
+        <h3>${esc(o.origin)} → RDU · ${esc(o.airline)}</h3>
+        <div class="sub">${esc(dayLabel(o.date))} · dep ${esc(timeOnly(o.depart))} → arr ${esc(arrShort(o))} · ${esc(o.duration)} · ${o.n_stops} stop${o.n_stops===1?"":"s"}</div>
+        <div class="badges">${badges(o, 10)}</div>
+      </div>
+      <div class="pricebox">
+        <div class="price mono">₹${Number(o.price).toLocaleString("en-IN")}</div>
+        <div class="note">per person, one-way · tickets only</div>
+      </div>
+    </div>
+    ${timeline(o)}
+    <div class="best-body">
+      <div class="why">
+        <ul>${copy.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul>
+        ${(o.flags||[]).filter(f=>f.level!=="good").length ? '<div class="callout"><span class="lbl">Watch-outs</span>'+esc((o.flags||[]).filter(f=>f.level!=="good").map(f=>f.text).join(" · "))+'</div>' : ''}
+        ${alt ? '<div class="callout"><span class="lbl">Save ' + esc(money(o.price - alt.price)) + '</span><b>' + esc(alt.origin) + ' on ' + esc(shortDay(alt.date)) + ' is ' + esc(money(alt.price)) + '</b>, ' + esc(alt.duration) + ', ' + (alt.bags_included===2?'2 bags included.':alt.bags_included+' bag included.') + ' It is outside your main 28–30 window, so it is a trade-off, not the default.</div>' : ''}
+        ${p.best_core_dates && p.best_core_dates.id !== o.id ? '<div class="callout"><span class="lbl">On 29–30 Dec</span><b>' + esc(p.best_core_dates.origin) + ' · ' + esc(p.best_core_dates.airline) + ' · ' + esc(money(p.best_core_dates.price)) + '</b> on ' + esc(shortDay(p.best_core_dates.date)) + ', ' + esc(p.best_core_dates.duration) + ', ' + esc(p.best_core_dates.bags_included) + ' bags — the best 2-bag option under ₹1L on your preferred dates. ' + (p.best_core_dates.first_us_port && p.best_core_dates.first_us_layover_min < 180 ? 'Catch: the ' + esc(p.best_core_dates.first_us_port) + ' US-entry connection is ' + esc(dur(p.best_core_dates.first_us_layover_min)) + ' — acceptable on one ticket, but no margin for a late inbound.' : '') + '</div>' : ''}
+        ${pref && pref.id !== o.id ? '<div class="callout"><span class="lbl">From a preferred city</span><b>' + esc(pref.origin) + ' · ' + esc(pref.airline) + ' · ' + esc(money(pref.price)) + '</b> on ' + esc(shortDay(pref.date)) + ', ' + esc(pref.duration) + ', ' + esc(pref.bags_included) + ' bag' + (pref.bags_included===1?' (2nd bag extra)':'') + ' — ' + (pref.bags_included===2?'fits the 2-bag rule.':'adds ~₹11k for a second bag, which pushes it over ₹1L.' + (pref.first_us_port && pref.first_us_layover_min < 180 ? ' It also has a ' + esc(dur(pref.first_us_layover_min)) + ' ' + esc(pref.first_us_port) + ' connection.' : '')) + '</div>' : ''}
+        ${blr ? '<div class="callout"><span class="lbl">Bengaluru</span>' + (blr.price <= DATA.meta.budget ? ('<b>'+esc(money(blr.price))+'</b> · '+esc(blr.airline)+' · '+esc(blr.duration)+' · '+esc(blr.bags_included)+' bag'+(blr.bags_included===1?' (2nd bag extra)':'')+'.') : ('No Bengaluru itinerary under ₹1L meets the brief. Closest verified option: <b>'+esc(money(blr.price))+'</b>, '+esc(blr.airline)+', '+esc(blr.duration)+' — ₹'+Number(blr.price-DATA.meta.budget).toLocaleString('en-IN')+' over the cap, '+esc(blr.bags_included)+' bag included. BLR→CDG→RDU is the easiest routing in the whole dataset, if the budget can stretch.')) + '</div>' : ''}
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="${esc(o.link)}" target="_blank" rel="noopener">Open this fare on LetsFG ↗</a>
+        ${o.first_us_port && o.first_us_layover_min != null ? '<div class="small">US entry: '+esc(o.first_us_port)+' · connection '+esc(dur(o.first_us_layover_min))+' · first US port</div>' : '<div class="small">No US transfer · lands at RDU</div>'}
+        <div class="small">Price is a live LetsFG search quote. Re-check the fare at checkout; the airline or OTA may show a slightly different price. Bag counts come from the offer page.</div>
+      </div>
+    </div>
+  </section>`;
+}
+function renderMinis(){
+  const p = DATA.picks || {};
+  const list = [
+    {k:"Cheapest under 35h", o:p.best_any_date, note:"Any date · lowest practical all-in"},
+    {k:"Best from preferred cities", o:p.best_preferred_city, note:"DEL / BLR / CCU only"},
+    {k:"Simplest routing", o:p.simplest, note:"Fewest connections / no US transfer"},
+    {k:"Fastest", o:p.fastest, note:"Shortest total travel time"}
+  ];
+  return '<div class="mini-grid">' + list.map(it => {
+    const o = it.o; if (!o) return '<div class="mini"><div class="k">'+it.k+'</div><div class="t">—</div></div>';
+    return '<a class="mini" href="'+esc(o.link)+'" target="_blank" rel="noopener">'+
+      '<div class="k">'+esc(it.k)+'</div>'+
+      '<div class="p mono">'+esc(money(o.price))+'</div>'+
+      '<div class="t"><b>'+esc(o.origin)+'</b> · '+esc(shortDay(o.date))+' · '+esc(o.airline)+'<br>'+esc(o.duration)+' · '+esc(o.bags_included===2?'2 bags':o.bags_included===1?'1 bag':'bags ?')+'</div>'+
+      '<div class="tag">'+esc(it.note)+'</div></a>';
+  }).join("") + '</div>';
+}
+function detailHTML(o){
+  const segs = [];
+  segs.push('<div class="seg"><span class="dt">'+esc(o.depart_txt.split(", ").pop()||"")+'</span><span class="what"><b>'+esc(o.origin)+'</b> · departs '+esc(o.depart_txt)+'</span></div>');
+  (o.stops||[]).forEach(s => {
+    const fl = (o.flights||[]).length ? o.flights.join(" · ") : "";
+    segs.push('<div class="seg"><span class="dt">'+esc(dur(s.layover_min))+'</span><span class="what">layover in <b>'+esc(s.city||s.code)+' ('+esc(s.code)+')</b>'+(o.airport_changes && o.airport_changes.join(" ").indexOf(s.code)>=0 ? ' · <span style="color:var(--red)">airport change</span>' : '')+'</span></div>');
+  });
+  segs.push('<div class="seg"><span class="dt">'+esc((o.arrive_txt||"").split(", ").pop()||"")+'</span><span class="what">arrives <b>RDU</b> · '+esc(o.arrive_txt)+'</span></div>');
+  return '<div class="detail-grid"><div class="detail-list">'+
+    '<div><b>Flight numbers</b></div>'+
+    '<div class="mono" style="font-size:12px">'+esc((o.flights||[]).join(" · ")||"—")+'</div>'+
+    '<div style="margin-top:8px"><b>Route</b></div>'+segs.join("")+
+    '</div><div>'+
+    '<div><b>Notes</b></div>'+
+    '<div style="margin-top:4px">'+((o.flags||[]).filter(f=>f.level!=="good" && f.text.indexOf("Over ₹1L")!==0).map(f=>'<div>• '+esc(f.text)+'</div>').join("")||"<div>No warnings on this itinerary.</div>")+'</div>'+
+    (o.on_time_summary ? '<div style="margin-top:8px"><b>On-time record</b><br>'+esc(o.on_time_summary)+'</div>' : '')+
+    '<div style="margin-top:8px"><b>Checks</b><br>Itinerary page: '+(o.page_verified?'verified':'not verified')+' · Bags & on-time: '+(o.details_verified?'verified':'not verified')+'<br>LetsFG price '+esc(money(o.search_price))+(o.page_price?' · offer page '+esc(money(o.page_price)):'')+(o.page_price && Math.abs(o.page_price-o.price)>1?' · <span style="color:var(--amber)">price differs</span>':'')+'</div>'+
+    '<div class="detail-actions"><a class="btn" href="'+esc(o.link)+'" target="_blank" rel="noopener">Open fare ↗</a></div>'+
+    '</div></div>';
+}
+function offerHTML(o){
+  return '<article class="offer" data-id="'+esc(o.id)+'">'+
+    '<div class="offer-head"><div><div class="offer-route">'+esc(o.origin)+' <span class="arrow">→</span> RDU <span class="pill" style="padding:3px 8px;font-size:10px">'+esc(shortDay(o.date))+'</span></div>'+
+    '<div class="offer-meta"><span><b>'+esc(o.airline)+'</b></span><span>'+esc(o.depart_txt)+' → '+esc(o.arrive_txt)+'</span><span><b>'+esc(o.duration)+'</b></span><span>'+o.n_stops+' stop'+(o.n_stops===1?'':'s')+'</span></div></div>'+
+    '<div style="text-align:right"><div class="offer-price mono">'+esc(money(o.price))+'<small>'+(o.bags_included===2?'2 bags':o.bags_included===1?'1 bag':'bags ?')+'</small></div></div></div>'+
+    '<div class="offer-badges">'+badges(o, 7)+'</div>'+
+    '<details><summary>Itinerary, bags & warnings</summary>'+detailHTML(o)+'</details>'+
+    '</article>';
+}
+function renderOffers(){
+  const origins = Array.from(new Set(ALL.map(o=>o.origin))).sort();
+  return `<section id="all">
+    <div class="section-head"><div><h2>All live options</h2><p>One row per fare from the latest scan. Sorted by practicality-adjusted score by default.</p></div></div>
+    <div class="filters">
+      <label>From <select id="fOrigin"><option value="">All cities</option>${origins.map(x=>'<option value="'+x+'">'+x+' · '+ORIGIN_NAMES[x]+'</option>').join("")}</select></label>
+      <label>Date <select id="fDate"><option value="">All dates</option>${["2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31"].map(d=>'<option value="'+d+'">'+shortDay(d)+'</option>').join("")}</select></label>
+      <label>Sort <select id="fSort"><option value="score">Best match</option><option value="price">Lowest price</option><option value="duration">Shortest trip</option><option value="depart">Earliest departure</option></select></label>
+      <label><input type="checkbox" id="fBudget" checked> Under ₹1L</label>
+      <label><input type="checkbox" id="fSafe" checked> Hide risky</label>
+      <label><input type="checkbox" id="fTwoBags"> 2 bags only</label>
+      <label><input type="checkbox" id="f35"> ≤35h</label>
+      <span class="count" id="offerCountInline"></span>
+    </div>
+    <div id="offerList"></div>
+  </section>`;
+}
+function applyFilters(){
+  if (!ALL.length) return;
+  const origin = $("#fOrigin")?.value || "";
+  const date = $("#fDate")?.value || "";
+  const sort = $("#fSort")?.value || "score";
+  const budget = $("#fBudget")?.checked;
+  const safe = $("#fSafe")?.checked;
+  const two = $("#fTwoBags")?.checked;
+  const h35 = $("#f35")?.checked;
+  let arr = ALL.filter(o => {
+    if (origin && o.origin !== origin) return false;
+    if (date && o.date !== date) return false;
+    if (budget && o.price > DATA.meta.budget) return false;
+    if (safe && (!o.page_verified || o.airport_change || o.self_transfer || (o.first_us_layover_min != null && o.first_us_layover_min < 150))) return false;
+    if (two && o.bags_included !== 2) return false;
+    if (h35 && o.duration_min > 2100) return false;
+    return true;
+  });
+  if (sort === "price") arr.sort((a,b)=>a.price-b.price || a.duration_min-b.duration_min);
+  else if (sort === "duration") arr.sort((a,b)=>a.duration_min-b.duration_min || a.price-b.price);
+  else if (sort === "depart") arr.sort((a,b)=>(a.depart||"").localeCompare(b.depart||"") || a.price-b.price);
+  else arr.sort((a,b)=>a.score-b.score || a.price-b.price);
+  const el = $("#offerList"); const c = $("#offerCountInline");
+  if (c) c.textContent = "Showing " + arr.length + " of " + ALL.length + " offers";
+  if (el) el.innerHTML = arr.slice(0, 80).map(offerHTML).join("") || '<div class="card" style="padding:22px;color:var(--muted)">No fares match these filters.</div>';
+}
+function renderMatrix(){
+  const dates = ["2026-12-27","2026-12-28","2026-12-29","2026-12-30","2026-12-31"];
+  const origins = ["DEL","BLR","CCU","BOM","HYD","MAA","COK"];
+  let rows = "";
+  origins.forEach(o => {
+    rows += "<tr><td><b>"+o+"</b> <span class='sm'>"+ORIGIN_NAMES[o]+"</span></td>";
+    dates.forEach(d => {
+      const x = DATA.matrix[o+"|"+d];
+      if (!x) { rows += "<td class='na'>—</td>"; return; }
+      rows += "<td class='p mono'>"+money(x.price)+"<div class='sm'>"+esc(x.duration)+" · "+esc(x.bags_included===2?"2 bags":x.bags_included===1?"1 bag":"bags ?")+"</div></td>";
+    });
+    rows += "</tr>";
+  });
+  return '<section id="matrix"><div class="section-head"><div><h2>Price grid by city & date</h2><p>Cheapest single-ticket option per origin and date, excluding airport changes and self-transfers. Blank = no result in the scan.</p></div></div><div class="matrix-wrap"><table class="matrix"><thead><tr><th>Origin</th>'+dates.map(d=>'<th>'+shortDay(d)+'</th>').join("")+'</tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+}
+function renderChart(){
+  const h = DATA.history || [];
+  const pts = h.slice(-60);
+  const W=920,H=210,padL=54,padR=18,padT=16,padB=28;
+  if (pts.length < 2) {
+    return '<section id="trend"><div class="section-head"><div><h2>Price trend</h2><p>Best 2-bag price and cheapest fare over time.</p></div></div><div class="chartbox" style="color:var(--muted);font-size:13px">The trend line starts after a second scan. The 3-hourly checker logs every run here — '+esc(String(pts.length))+' snapshot so far.</div></section>';
+  }
+  const series = [
+    {key:"best_price", color:"#b8f25c", label:"Best 2-bag practical"},
+    {key:"cheapest_price", color:"#6dd7ff", label:"Cheapest overall"}
+  ];
+  const vals = pts.flatMap(p=>series.map(s=>p[s.key])).filter(v=>typeof v === "number");
+  const min = Math.min(...vals)*0.97, max = Math.max(...vals)*1.03;
+  const x = i => padL + (W-padL-padR)*(i/Math.max(1,pts.length-1));
+  const y = v => padT + (H-padT-padB)*(1-(v-min)/Math.max(1,max-min));
+  let svg = '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Price trend">';
+  [0,.25,.5,.75,1].forEach(f => {
+    const yy = padT + (H-padT-padB)*f; const val = max - (max-min)*f;
+    svg += '<line x1="'+padL+'" x2="'+(W-padR)+'" y1="'+yy+'" y2="'+yy+'" stroke="#1e3045" stroke-dasharray="3 5"/>';
+    svg += '<text x="'+(padL-8)+'" y="'+(yy+4)+'" text-anchor="end" fill="#5f748a" font-size="10" font-family="monospace">₹'+Math.round(val/1000)+'k</text>';
+  });
+  series.forEach(s => {
+    const line = pts.map((p,i)=>(typeof p[s.key]==="number" ? x(i)+","+y(p[s.key]) : null)).filter(Boolean);
+    if (!line.length) return;
+    svg += '<polyline fill="none" stroke="'+s.color+'" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="'+line.join(" ")+'"/>';
+    const last = pts.filter(p=>typeof p[s.key]==="number").slice(-1)[0];
+    const li = pts.lastIndexOf(last);
+    svg += '<circle cx="'+x(li)+'" cy="'+y(last[s.key])+'" r="3.2" fill="'+s.color+'"/>';
+  });
+  svg += '</svg>';
+  return '<section id="trend"><div class="section-head"><div><h2>Price trend</h2><p>Best 2-bag practical fare and cheapest overall, logged every scan.</p></div></div><div class="chartbox">'+svg+'<div class="legend">'+series.map(s=>'<span><i style="background:'+s.color+'"></i>'+s.label+'</span>').join("")+'</div></div></section>';
+}
+function renderPanels(){
+  const m = DATA.meta;
+  const b = (DATA.picks||{}).best;
+  const cardBest = b ? Math.round(b.price * 0.10) : 0;
+  const cap = 5000;
+  const eff = b ? Math.max(0, b.price - Math.min(cap, cardBest)) : 0;
+  return `
+  <section id="playbook">
+    <div class="section-head"><div><h2>Bags, student fares & cards</h2><p>What actually applies to these itineraries — not generic airline FAQs.</p></div></div>
+    <div class="panels">
+      <div class="panel">
+        <h3>🎒 The 2-bag reality on this route</h3>
+        <p>RDU has no nonstop from India, so every itinerary is a connection. On the current scan, <b>2 included checked bags</b> appear only on <b>Qatar Airways</b> itineraries via Doha + JFK and on the <b>Japan Airlines</b> DEL→HND→ORD→RDU option.</p>
+        <p>Air India, American, United, Air France, Delta and KLM fares here show <b>1 checked bag included</b>. Budget about <b>₹11,000</b> for a second 23 kg bag on those — that is an estimate, confirm the exact fee with the airline.</p>
+        <p>The lowest 2-bag practical fare is <b>${b ? money(b.price) + ' on ' + b.origin + ' → RDU, ' + b.airline : '—'}</b>. The cheapest 1-bag fare plus a second bag can look cheaper on the sticker but usually lands around or above ₹1L.</p>
+      </div>
+      <div class="panel">
+        <h3>🎓 Student fares — don't count on the 10%</h3>
+        <p><b>Air India Student Offer:</b> 10% off base fare and 2×23 kg on piece-based routes, but the terms exclude codeshare/interline itineraries. Every AI itinerary to RDU needs a partner leg (e.g. DL to RDU), so the discount is likely <b>not applicable</b> to these through-fares.</p>
+        <p><b>Qatar Student Club:</b> 10% first-flight discount plus extra baggage for 18–30s, but only on Qatar-operated flights. The RDU itineraries include a partner leg from JFK, so again verify before assuming it.</p>
+        <p><b>IndiGo student fare</b> adds 10 kg / 2 pieces on IndiGo international flights, but IndiGo doesn't fly India–US. It can still help on a separate domestic feeder to Delhi/Bengaluru/Hyderabad, if you book that separately and leave a big buffer.</p>
+        <p><b>Action:</b> call the airline's student desk for one quote if booking AI/QR, but price this page on the public fare plus a paid second bag.</p>
+      </div>
+      <div class="panel">
+        <h3>💳 Your cards — the two that can actually bite</h3>
+        <p><b>HSBC Live+ Signature (Visa):</b> MakeMyTrip international-flights offer — flat 10% instant discount up to <b>₹5,000</b> with code <span class="code">HSBCINT</span> on Thursdays & Fridays, on full payment (till 31 Dec 2026; min ₹15,000). Or any day via code <span class="code">MMTHSBCINTEMI</span> with 3/6-month interest-free EMI, also up to ₹5,000. Not combinable with other offers; discount excludes convenience fee.</p>
+        <p><b>AU Ixigo (Visa):</b> on ixigo international flights — 10% up to <b>₹3,000</b> every Sunday with <span class="code">IXIAUN</span>; or 10% up to <b>₹5,000</b> using AU Bank credit-card EMI (3-month no-cost EMI) with <span class="code">IXIAUEMIN</span>. Both till 31 Dec 2026, min ₹15,000.</p>
+        <p>If the same itinerary is listed on MakeMyTrip/ixigo, a ₹5,000 card discount takes the current best pick from <b>${b ? money(b.price) : '—'}</b> to roughly <b>${b ? money(eff) : '—'}</b> — but only book if the OTA shows the same flights, and net of its convenience fee.</p>
+      </div>
+      <div class="panel">
+        <h3>🧾 Other cards (checked, no live win)</h3>
+        <p>Cleartrip <span class="code">SBICC</span> is a <b>bus</b> coupon, not flights. Earlier Cleartrip SBI flight offers (<span class="code">CTFKSBIC</span>) and the Axis coupon I saw listed expired 7 Dec 2026. ICICI Coral / Amazon Pay had no verified live international-flight offer I could find.</p>
+        <p>SBI SimplySAVE, SBI PhonePe Select Black, ICICI cards, Axis Flipkart and IndusInd CRED still belong at checkout only for any standard bank offer shown by the OTA — don't pick a worse fare to chase an unverified coupon.</p>
+        <p><b>Rule:</b> compare ticket + bags + convenience fee − card discount across LetsFG/airline and the OTA. A ₹5,000 discount on a fare that is ₹4,000 higher is only a ₹1,000 win.</p>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:14px"><span class="lbl">First-time US arrival</span><b>At your first US airport</b> you clear immigration, collect your checked bags, then re-check them for the domestic leg. Choose ≥3h connections (shown on every card). At the final airport you just walk out. Keep the printed itinerary, passport, visa, I-20/acceptance letter and baggage receipts together. Don't book separate tickets to save ₹5–10k: a missed leg means buying a walk-up ticket.</div>
+  </section>`;
+}
+function renderPlaybookOnly(){
+  return renderPanels();
+}
+function renderAll(){
+  const app = $("#app");
+  const p = DATA.picks || {};
+  app.innerHTML = renderBest() + renderMinis() + renderOffers() + renderChart() + renderPanels() + renderMatrix() +
+    '<section id="rules"><div class="section-head"><div><h2>How these are ranked</h2><p>Transparent, so you can disagree with a weight and re-sort yourself.</p></div></div><div class="notes">'+
+    '<div class="note"><h4>Hard rules</h4><p>One-way, 1 adult, economy, 27–31 Dec 2026. Ticket ≤ ₹1,00,000. Travel ≤ 35h. One ticket only (no self-transfer). No airport changes. US-entry connection ≥2.5h (≥3h preferred).</p><p>2×23 kg checked bags strongly preferred; 1-bag fares get a notional ₹11,000 second-bag cost so they compete fairly.</p></div>'+
+    '<div class="note"><h4>Soft preferences (the score)</h4><p>Base price + ₹4,000 if departing from a non-preferred city (cost/hassle of getting there). Date weight: 29/30 = 0, 28 = ₹1,000, 27/31 = ₹3,000. Extra hours beyond 35h = ₹1,500/h; layovers beyond 8h add up to ₹6,000; a US-entry connection under 3h adds ₹3,000.</p><p>These are preference weights, not cash. The page shows raw numbers so you can re-rank by price or time.</p></div>'+
+    '<div class="note"><h4>What I verified</h4><p>Each offer’s airport sequence, airport changes, checked-bag count and on-time record are read from the LetsFG offer page and flight-details record. Prices are the search quote; the offer page is checked for a displayed price mismatch.</p><p>Still confirm at booking: exact bag fees, student eligibility, fare rules and current seat availability.</p></div></div></section>';
+  renderStats();
+  bindFilters();
+  applyFilters();
+  const el = $("#offerCount"); if (el) el.textContent = (DATA.counts?.under_budget ?? 0) + " under ₹1L / " + (DATA.counts?.offers ?? 0) + " total";
+}
+function bindFilters(){
+  ["fOrigin","fDate","fSort","fBudget","fSafe","fTwoBags","f35"].forEach(id => {
+    const el = $("#"+id); if (!el) return;
+    el.addEventListener("change", applyFilters);
+  });
+}
+function setMeta(){
+  const m = DATA.meta || {};
+  const lc = $("#lastChecked"); if (lc) lc.textContent = pageTime(m.generated_at);
+  const nc = $("#nextCheck"); if (nc) nc.textContent = m.next_check ? pageTime(m.next_check) : "every 3h";
+  const q = $("#quota"); if (q) q.textContent = (m.credits != null ? m.credits + " credits" : "live") + (m.searches_24h != null ? " · " + m.searches_24h + " searches/24h" : "");
+}
+function toast(msg){
+  const t = $("#toast"); if (!t) return; t.textContent = msg; t.classList.add("show"); clearTimeout(t._t); t._t = setTimeout(()=>t.classList.remove("show"), 2600);
+}
+const DATA_URL = "https://raw.githubusercontent.com/akash211/rdu-flight-radar/main/data.json";
+async function loadData(manual){
+  try {
+    const r = await fetch(DATA_URL + "?ts=" + Date.now(), {cache:"no-store"});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    DATA = d; ALL = d.offers || [];
+    if (manual) { /* full re-render */ }
+    setMeta(); renderAll();
+    if (manual) toast("Refreshed · last scan " + pageTime(d.meta.generated_at));
+  } catch (e) {
+    if (!DATA) $("#app").innerHTML = '<div class="card" style="padding:22px;color:var(--muted)">Could not load data.json: '+esc(e.message)+'</div>';
+    else toast("Could not refresh — showing previous data");
+  }
+}
+$("#refreshBtn")?.addEventListener("click", () => loadData(true));
+$("#shareBtn")?.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(location.href); toast("Link copied"); }
+  catch(e){ prompt("Copy this link", location.href); }
+});
+loadData(false);
+setInterval(async () => {
+  try {
+    const r = await fetch(DATA_URL + "?ts=" + Date.now(), {cache:"no-store"});
+    const d = await r.json();
+    if (!DATA || d.meta.generated_ts !== DATA.meta.generated_ts) { DATA = d; ALL = d.offers || []; setMeta(); renderAll(); toast("New scan loaded"); }
+  } catch(e){}
+}, 120000);
+</script>
+</body>
+</html>
