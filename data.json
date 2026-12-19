@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-18T19:56:53Z",
-  "generated_ts": 1797623813,
-  "next_check": null,
+  "generated_at": "2026-12-19T03:49:12Z",
+  "generated_ts": 1797652152,
+  "next_check": "2026-12-19T06:49:08Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,13 +21,34 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": null,
-  "searches_24h": null,
-  "scan_note": null,
-  "watches": [],
+  "credits": 54.1,
+  "searches_24h": 35,
+  "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
+  "watches": [
+   {
+    "origin": "BLR",
+    "date": "2026-12-28",
+    "watch_id": "pw_f64831f4e5e7209d",
+    "first_reading": 99040,
+    "latest_price": 99040,
+    "min_seen": 99040,
+    "checked": "2026-12-19 03:47 UTC",
+    "change": 0.0,
+    "target": null
+   }
+  ],
   "bag_estimate": 11000,
   "deals_alerted": [],
-  "last_scan_events": []
+  "last_scan_events": [
+   {
+    "at": "2026-12-19T03:49:08Z",
+    "origin": "BLR",
+    "date": "2026-12-28",
+    "price": 99040,
+    "change": 0.0,
+    "note": "baseline"
+   }
+  ]
  },
  "picks": {
   "best": {
@@ -14031,7 +14052,15 @@
    "eligible_soft": false
   }
  },
- "history": [],
+ "history": [
+  {
+   "at": "2026-12-19T03:49:12Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "BLR to RDU 2026-12-28, one way",
+   "watch_price": 99040
+  }
+ ],
  "counts": {
   "offers": 705,
   "under_budget": 64,
