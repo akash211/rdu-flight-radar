@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T05:19:48Z",
-  "generated_ts": 1797657588,
-  "next_check": "2026-12-19T06:00:00Z",
+  "generated_at": "2026-12-19T06:01:30Z",
+  "generated_ts": 1797660090,
+  "next_check": "2026-12-19T09:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,8 +21,8 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 52.0,
-  "searches_24h": 36,
+  "credits": 51.6,
+  "searches_24h": 37,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
    {
@@ -44,6 +44,17 @@
     "latest_price": 79018,
     "min_seen": 79018,
     "checked": "2026-12-19 03:47 UTC",
+    "change": 0.0,
+    "target": null
+   },
+   {
+    "origin": "DEL",
+    "date": "2026-12-28",
+    "watch_id": "pw_e078c1bc935637d1",
+    "first_reading": 86150,
+    "latest_price": 86150,
+    "min_seen": 86150,
+    "checked": "2026-12-19 03:48 UTC",
     "change": 0.0,
     "target": null
    }
@@ -71,6 +82,20 @@
     "at": "2026-12-19T04:35:42Z",
     "note": "manual DEL 27 refresh + enrichment after Claude comparison",
     "credits": 52.0
+   },
+   {
+    "at": "2026-12-19T06:00:48Z",
+    "origin": "DEL",
+    "date": "2026-12-28",
+    "price": 86150,
+    "change": 0.0,
+    "note": "baseline"
+   },
+   {
+    "at": "2026-12-19T06:00:48Z",
+    "origin": "BLR",
+    "date": "2026-12-29",
+    "note": "fresh search ok"
    }
   ]
  },
@@ -3540,10 +3565,10 @@
    "eligible_soft": true
   },
   {
-   "id": "wo_2c3a1a238f3a|BLR|2026-12-29",
-   "offer_id": "wo_2c3a1a238f3a",
-   "search_id": "ws_a59b00d7a4eb4084",
-   "price": 105828,
+   "id": "wo_9445a7372bae|BLR|2026-12-29",
+   "offer_id": "wo_9445a7372bae",
+   "search_id": "ws_bba4efe72eb04af0",
+   "price": 105869,
    "origin": "BLR",
    "origin_city": "Bengaluru",
    "date": "2026-12-29",
@@ -3571,7 +3596,7 @@
     "KL2396"
    ],
    "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_a59b00d7a4eb4084&offer=wo_2c3a1a238f3a&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bba4efe72eb04af0&offer=wo_9445a7372bae&cur=INR&via=mcp",
    "first_us_port": null,
    "first_us_layover_min": null,
    "us_connection_ok": true,
@@ -3580,13 +3605,8 @@
    "bags_confirmed": false,
    "airport_changes": [],
    "airport_change": false,
-   "airport_sequence": [
-    "BLR",
-    "BOM",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
+   "airport_sequence": [],
+   "page_verified": false,
    "details_verified": false,
    "self_transfer": false,
    "reliability": [],
@@ -3594,22 +3614,26 @@
    "flags": [
     {
      "level": "warn",
-     "text": "Over ₹1L by ₹5,828"
+     "text": "Over ₹1L by ₹5,869"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": "2026-12-18T19:53:43Z",
-   "search_price": 105828,
-   "page_price": 105828,
-   "score": 105828,
+   "checked_at": null,
+   "search_price": 105869,
+   "page_price": null,
+   "score": 105869,
    "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
   },
   {
-   "id": "wo_6d0770b83d8d|BLR|2026-12-29",
-   "offer_id": "wo_6d0770b83d8d",
-   "search_id": "ws_a59b00d7a4eb4084",
-   "price": 105828,
+   "id": "wo_edd6e077df99|BLR|2026-12-29",
+   "offer_id": "wo_edd6e077df99",
+   "search_id": "ws_bba4efe72eb04af0",
+   "price": 105869,
    "origin": "BLR",
    "origin_city": "Bengaluru",
    "date": "2026-12-29",
@@ -3637,7 +3661,7 @@
     "KL2396"
    ],
    "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_a59b00d7a4eb4084&offer=wo_6d0770b83d8d&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bba4efe72eb04af0&offer=wo_edd6e077df99&cur=INR&via=mcp",
    "first_us_port": null,
    "first_us_layover_min": null,
    "us_connection_ok": true,
@@ -3655,7 +3679,7 @@
    "flags": [
     {
      "level": "warn",
-     "text": "Over ₹1L by ₹5,828"
+     "text": "Over ₹1L by ₹5,869"
     },
     {
      "level": "warn",
@@ -3667,9 +3691,9 @@
     }
    ],
    "checked_at": null,
-   "search_price": 105828,
+   "search_price": 105869,
    "page_price": null,
-   "score": 106078,
+   "score": 106119,
    "score_reasons": [
     "+long-layover penalty for 8h 10m stop"
    ],
@@ -3732,72 +3756,6 @@
    "search_price": 105230,
    "page_price": null,
    "score": 106230,
-   "score_reasons": [],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_03b47fb17f55|BLR|2026-12-29",
-   "offer_id": "wo_03b47fb17f55",
-   "search_id": "ws_a59b00d7a4eb4084",
-   "price": 106274,
-   "origin": "BLR",
-   "origin_city": "Bengaluru",
-   "date": "2026-12-29",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1635,
-   "duration": "27h 15m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 220
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T23:30:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 23:30",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "KL4711",
-    "KL2465",
-    "KL2396"
-   ],
-   "fare": "LIGHT",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_a59b00d7a4eb4084&offer=wo_03b47fb17f55&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 220,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "BLR",
-    "BOM",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹6,274"
-    }
-   ],
-   "checked_at": "2026-12-18T19:53:49Z",
-   "search_price": 106274,
-   "page_price": 106274,
-   "score": 106274,
    "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
@@ -3900,6 +3858,71 @@
    ],
    "eligible_best": true,
    "eligible_soft": true
+  },
+  {
+   "id": "wo_029e43987390|BLR|2026-12-29",
+   "offer_id": "wo_029e43987390",
+   "search_id": "ws_bba4efe72eb04af0",
+   "price": 106326,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2026-12-29",
+   "airline": "KLM Royal Dutch",
+   "duration_min": 1635,
+   "duration": "27h 15m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 220
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T23:30:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 23:30",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "KL4711",
+    "KL2465",
+    "KL2396"
+   ],
+   "fare": "LIGHT",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bba4efe72eb04af0&offer=wo_029e43987390&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 220,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹6,326"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 106326,
+   "page_price": null,
+   "score": 106326,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
   },
   {
    "id": "wo_918423d00b37|BOM|2026-12-28",
@@ -17571,10 +17594,10 @@
    "eligible_soft": true
   },
   "BLR|2026-12-29": {
-   "id": "wo_2c3a1a238f3a|BLR|2026-12-29",
-   "offer_id": "wo_2c3a1a238f3a",
-   "search_id": "ws_a59b00d7a4eb4084",
-   "price": 105828,
+   "id": "wo_9445a7372bae|BLR|2026-12-29",
+   "offer_id": "wo_9445a7372bae",
+   "search_id": "ws_bba4efe72eb04af0",
+   "price": 105869,
    "origin": "BLR",
    "origin_city": "Bengaluru",
    "date": "2026-12-29",
@@ -17602,7 +17625,7 @@
     "KL2396"
    ],
    "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_a59b00d7a4eb4084&offer=wo_2c3a1a238f3a&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_bba4efe72eb04af0&offer=wo_9445a7372bae&cur=INR&via=mcp",
    "first_us_port": null,
    "first_us_layover_min": null,
    "us_connection_ok": true,
@@ -17611,13 +17634,8 @@
    "bags_confirmed": false,
    "airport_changes": [],
    "airport_change": false,
-   "airport_sequence": [
-    "BLR",
-    "BOM",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
+   "airport_sequence": [],
+   "page_verified": false,
    "details_verified": false,
    "self_transfer": false,
    "reliability": [],
@@ -17625,13 +17643,17 @@
    "flags": [
     {
      "level": "warn",
-     "text": "Over ₹1L by ₹5,828"
+     "text": "Over ₹1L by ₹5,869"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": "2026-12-18T19:53:43Z",
-   "search_price": 105828,
-   "page_price": 105828,
-   "score": 105828,
+   "checked_at": null,
+   "search_price": 105869,
+   "page_price": null,
+   "score": 105869,
    "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
@@ -20272,10 +20294,17 @@
    "cheapest_price": 78762,
    "watch": "DEL to RDU 2026-12-27, one way",
    "watch_price": 79018
+  },
+  {
+   "at": "2026-12-19T06:01:30Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "DEL to RDU 2026-12-28, one way",
+   "watch_price": 86150
   }
  ],
  "counts": {
-  "offers": 705,
+  "offers": 706,
   "under_budget": 68,
   "best_eligible": 6
  }
