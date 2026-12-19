@@ -550,7 +550,7 @@ function setMeta(){
 function toast(msg){
   const t = $("#toast"); if (!t) return; t.textContent = msg; t.classList.add("show"); clearTimeout(t._t); t._t = setTimeout(()=>t.classList.remove("show"), 2600);
 }
-const DATA_URL = "https://raw.githubusercontent.com/akash211/rdu-flight-radar/main/data.json";
+const DATA_URL = "https://cdn.jsdelivr.net/gh/akash211/rdu-flight-radar@main/data.json";
 async function loadData(manual){
   try {
     const r = await fetch(DATA_URL + "?ts=" + Date.now(), {cache:"no-store"});
