@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T00:02:06Z",
-  "generated_ts": 1797724926,
-  "next_check": "2026-12-20T03:00:00Z",
+  "generated_at": "2026-12-20T03:01:20Z",
+  "generated_ts": 1797735680,
+  "next_check": "2026-12-20T06:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,7 +21,7 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 56.0,
+  "credits": 60.0,
   "searches_24h": 4,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
@@ -123,19 +123,22 @@
     "checked": "2026-12-20 00:00 UTC",
     "change": 122.0,
     "target": null
+   },
+   {
+    "origin": "BOM",
+    "date": "2026-12-27",
+    "watch_id": "pw_801ba4eb8e214277",
+    "first_reading": 88762,
+    "latest_price": 86530,
+    "min_seen": 86530,
+    "checked": "2026-12-20 03:00 UTC",
+    "change": -2232.0,
+    "target": null
    }
   ],
   "bag_estimate": 11000,
   "deals_alerted": [],
   "last_scan_events": [
-   {
-    "at": "2026-12-19T06:00:48Z",
-    "origin": "DEL",
-    "date": "2026-12-28",
-    "price": 86150,
-    "change": 0.0,
-    "note": "baseline"
-   },
    {
     "at": "2026-12-19T06:00:48Z",
     "origin": "BLR",
@@ -201,6 +204,14 @@
     "origin": "HYD",
     "date": "2026-12-29",
     "note": "fresh search ok"
+   },
+   {
+    "at": "2026-12-20T03:00:49Z",
+    "origin": "BOM",
+    "date": "2026-12-27",
+    "price": 86530,
+    "change": -2232.0,
+    "note": "baseline"
    }
   ]
  },
@@ -20052,6 +20063,13 @@
    "cheapest_price": 78762,
    "watch": "CCU to RDU 2026-12-27, one way",
    "watch_price": 91149
+  },
+  {
+   "at": "2026-12-20T03:01:20Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "BOM to RDU 2026-12-27, one way",
+   "watch_price": 86530
   }
  ],
  "counts": {
