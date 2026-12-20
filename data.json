@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-19T21:00:54Z",
-  "generated_ts": 1797714054,
-  "next_check": "2026-12-20T00:00:00Z",
+  "generated_at": "2026-12-20T00:02:06Z",
+  "generated_ts": 1797724926,
+  "next_check": "2026-12-20T03:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,8 +21,8 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 60.0,
-  "searches_24h": 3,
+  "credits": 56.0,
+  "searches_24h": 4,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
    {
@@ -112,24 +112,22 @@
     "checked": "2026-12-19 03:47 UTC",
     "change": 0.0,
     "target": null
+   },
+   {
+    "origin": "CCU",
+    "date": "2026-12-27",
+    "watch_id": "pw_beb2b2abf5bdefa1",
+    "first_reading": 91027,
+    "latest_price": 91149,
+    "min_seen": 91027,
+    "checked": "2026-12-20 00:00 UTC",
+    "change": 122.0,
+    "target": null
    }
   ],
   "bag_estimate": 11000,
   "deals_alerted": [],
   "last_scan_events": [
-   {
-    "at": "2026-12-19T03:53:24Z",
-    "origin": "DEL",
-    "date": "2026-12-27",
-    "price": 79018,
-    "change": 0.0,
-    "note": "baseline"
-   },
-   {
-    "at": "2026-12-19T04:35:42Z",
-    "note": "manual DEL 27 refresh + enrichment after Claude comparison",
-    "credits": 52.0
-   },
    {
     "at": "2026-12-19T06:00:48Z",
     "origin": "DEL",
@@ -189,6 +187,20 @@
     "price": 93736,
     "change": 0.0,
     "note": "baseline"
+   },
+   {
+    "at": "2026-12-20T00:00:49Z",
+    "origin": "CCU",
+    "date": "2026-12-27",
+    "price": 91149,
+    "change": 122.0,
+    "note": "baseline"
+   },
+   {
+    "at": "2026-12-20T00:00:49Z",
+    "origin": "HYD",
+    "date": "2026-12-29",
+    "note": "fresh search ok"
    }
   ]
  },
@@ -3014,6 +3026,132 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_7a15a7d4e112|HYD|2026-12-29",
+   "offer_id": "wo_7a15a7d4e112",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 99953,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "Air France",
+   "duration_min": 1625,
+   "duration": "27h 05m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 220
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T23:40:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 23:40",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "AF3329",
+    "AF207",
+    "AF74"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_7a15a7d4e112&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 220,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 99953,
+   "page_price": null,
+   "score": 103953,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_9b6824d2ad35|HYD|2026-12-29",
+   "offer_id": "wo_9b6824d2ad35",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 99953,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "Air France",
+   "duration_min": 1725,
+   "duration": "28h 45m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 330
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T22:00:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 22:00",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "AF3338",
+    "AF207",
+    "AF74"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_9b6824d2ad35&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 330,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 99953,
+   "page_price": null,
+   "score": 103953,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_24ed6251c239|CCU|2026-12-28",
    "offer_id": "wo_24ed6251c239",
    "search_id": "ws_c8a56a8eb1054e8d",
@@ -3701,6 +3839,73 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_64df7ea5a090|HYD|2026-12-29",
+   "offer_id": "wo_64df7ea5a090",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 101125,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "Air India",
+   "duration_min": 1859,
+   "duration": "30h 59m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 325
+    },
+    {
+     "code": "JFK",
+     "layover_min": 305
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T17:20:00",
+   "arrive": "2026-12-30T13:49:00",
+   "depart_txt": "29 Dec, 17:20",
+   "arrive_txt": "30 Dec, 13:49",
+   "flights": [
+    "AI2447",
+    "AI119",
+    "DL5111"
+   ],
+   "fare": "ECOVALU",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_64df7ea5a090&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 305,
+   "us_connection_ok": true,
+   "max_layover_min": 325,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,125"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101125,
+   "page_price": null,
+   "score": 105125,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_3d10f41b683f|BLR|2026-12-28",
    "offer_id": "wo_3d10f41b683f",
    "search_id": "ws_39c1af1ae6414775",
@@ -3989,6 +4194,140 @@
    "eligible_soft": true
   },
   {
+   "id": "wo_5783e0826f8a|HYD|2026-12-29",
+   "offer_id": "wo_5783e0826f8a",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 101797,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "KLM Royal Dutch",
+   "duration_min": 1625,
+   "duration": "27h 05m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 220
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T23:40:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 23:40",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "KL4523",
+    "KL2465",
+    "KL2396"
+   ],
+   "fare": "LIGHT",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_5783e0826f8a&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 220,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,797"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101797,
+   "page_price": null,
+   "score": 105797,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_aea849699849|HYD|2026-12-29",
+   "offer_id": "wo_aea849699849",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 101797,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "KLM Royal Dutch",
+   "duration_min": 1725,
+   "duration": "28h 45m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 330
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T22:00:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 22:00",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "KL4328",
+    "KL2465",
+    "KL2396"
+   ],
+   "fare": "LIGHT",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_aea849699849&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 330,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,797"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101797,
+   "page_price": null,
+   "score": 105797,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_9445a7372bae|BLR|2026-12-29",
    "offer_id": "wo_9445a7372bae",
    "search_id": "ws_bba4efe72eb04af0",
@@ -4120,6 +4459,78 @@
    "score": 106119,
    "score_reasons": [
     "+long-layover penalty for 8h 10m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_bdde71bc96ba|HYD|2026-12-29",
+   "offer_id": "wo_bdde71bc96ba",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 101554,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "KLM Royal Dutch",
+   "duration_min": 1895,
+   "duration": "31h 35m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 505
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T19:10:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 19:10",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "KL4327",
+    "KL2465",
+    "KL2396"
+   ],
+   "fare": "PublishNDC",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_bdde71bc96ba&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 505,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,554"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 8h 25m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101554,
+   "page_price": null,
+   "score": 106179,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+long-layover penalty for 8h 25m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -4447,140 +4858,6 @@
    ],
    "eligible_best": false,
    "eligible_soft": true
-  },
-  {
-   "id": "wo_3d9ac3fd2bd6|HYD|2026-12-29",
-   "offer_id": "wo_3d9ac3fd2bd6",
-   "search_id": "ws_c83c4b095f4c4fb7",
-   "price": 102413,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-29",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1625,
-   "duration": "27h 05m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 220
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T23:40:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 23:40",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "KL4523",
-    "KL2465",
-    "KL2396"
-   ],
-   "fare": "LIGHT",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_c83c4b095f4c4fb7&offer=wo_3d9ac3fd2bd6&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 220,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,413"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102413,
-   "page_price": null,
-   "score": 106413,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_f76e2f1c8192|HYD|2026-12-29",
-   "offer_id": "wo_f76e2f1c8192",
-   "search_id": "ws_c83c4b095f4c4fb7",
-   "price": 102413,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-29",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1725,
-   "duration": "28h 45m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 330
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T22:00:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 22:00",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "KL4328",
-    "KL2465",
-    "KL2396"
-   ],
-   "fare": "LIGHT",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_c83c4b095f4c4fb7&offer=wo_f76e2f1c8192&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 330,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,413"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102413,
-   "page_price": null,
-   "score": 106413,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
   },
   {
    "id": "wo_6705475abfef|CCU|2026-12-29",
@@ -5650,6 +5927,78 @@
    "score": 107573,
    "score_reasons": [
     "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_371071b60bc3|HYD|2026-12-29",
+   "offer_id": "wo_371071b60bc3",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 101974,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "Air India",
+   "duration_min": 2074,
+   "duration": "34h 34m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 545
+    },
+    {
+     "code": "JFK",
+     "layover_min": 305
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T13:45:00",
+   "arrive": "2026-12-30T13:49:00",
+   "depart_txt": "29 Dec, 13:45",
+   "arrive_txt": "30 Dec, 13:49",
+   "flights": [
+    "AI2618",
+    "AI119",
+    "DL5111"
+   ],
+   "fare": "PublishNDC",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_371071b60bc3&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 305,
+   "us_connection_ok": true,
+   "max_layover_min": 545,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,974"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 9h 05m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101974,
+   "page_price": null,
+   "score": 107599,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+long-layover penalty for 9h 05m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -7031,6 +7380,73 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_f0c2129f23c2|HYD|2026-12-29",
+   "offer_id": "wo_f0c2129f23c2",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 105110,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "Air India",
+   "duration_min": 1725,
+   "duration": "28h 45m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 320
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T22:00:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 22:00",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "AI2699",
+    "AF207",
+    "AF74"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_f0c2129f23c2&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 320,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹5,110"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 105110,
+   "page_price": null,
+   "score": 109110,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_377c88b9ae80|HYD|2026-12-31",
    "offer_id": "wo_377c88b9ae80",
    "search_id": "ws_220a5fc2174a430f",
@@ -7715,73 +8131,6 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_1be36b6e52d8|HYD|2026-12-29",
-   "offer_id": "wo_1be36b6e52d8",
-   "search_id": "ws_c83c4b095f4c4fb7",
-   "price": 105718,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-29",
-   "airline": "Air India",
-   "duration_min": 1725,
-   "duration": "28h 45m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 320
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T22:00:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 22:00",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "AI2699",
-    "AF207",
-    "AF74"
-   ],
-   "fare": "Light",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_c83c4b095f4c4fb7&offer=wo_1be36b6e52d8&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 320,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹5,718"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 105718,
-   "page_price": null,
-   "score": 109718,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
    "id": "wo_45c935c70690|HYD|2026-12-28",
    "offer_id": "wo_45c935c70690",
    "search_id": "ws_6fec30d6c042465f",
@@ -8144,6 +8493,83 @@
    "score": 110374,
    "score_reasons": [
     "+3,000 borderline US entry connection"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_6ef17742f650|HYD|2026-12-29",
+   "offer_id": "wo_6ef17742f650",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 101979,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "Air India",
+   "duration_min": 2159,
+   "duration": "35h 59m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 325
+    },
+    {
+     "code": "JFK",
+     "layover_min": 599
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T17:20:00",
+   "arrive": "2026-12-30T18:49:00",
+   "depart_txt": "29 Dec, 17:20",
+   "arrive_txt": "30 Dec, 18:49",
+   "flights": [
+    "AI2447",
+    "AI119",
+    "DL5150"
+   ],
+   "fare": "ECOVALU",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_6ef17742f650&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 599,
+   "us_connection_ok": true,
+   "max_layover_min": 599,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,979"
+    },
+    {
+     "level": "warn",
+     "text": "35h 59m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 9h 59m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101979,
+   "page_price": null,
+   "score": 110429,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+1,475 for 1.0h beyond 35h",
+    "+long-layover penalty for 9h 59m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -11472,273 +11898,6 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_dca370a9ddf7|HYD|2026-12-29",
-   "offer_id": "wo_dca370a9ddf7",
-   "search_id": "ws_c83c4b095f4c4fb7",
-   "price": 111661,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-29",
-   "airline": "Air India",
-   "duration_min": 1859,
-   "duration": "30h 59m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 325
-    },
-    {
-     "code": "JFK",
-     "layover_min": 305
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T17:20:00",
-   "arrive": "2026-12-30T13:49:00",
-   "depart_txt": "29 Dec, 17:20",
-   "arrive_txt": "30 Dec, 13:49",
-   "flights": [
-    "AI2447",
-    "AI119",
-    "DL5111"
-   ],
-   "fare": "ECOVALU",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_c83c4b095f4c4fb7&offer=wo_dca370a9ddf7&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 305,
-   "us_connection_ok": true,
-   "max_layover_min": 325,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹11,661"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 111661,
-   "page_price": null,
-   "score": 115661,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_93ac28878b2c|HYD|2026-12-29",
-   "offer_id": "wo_93ac28878b2c",
-   "search_id": "ws_c83c4b095f4c4fb7",
-   "price": 100684,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-29",
-   "airline": "Air France",
-   "duration_min": 1625,
-   "duration": "27h 05m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 220
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T23:40:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 23:40",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "AF3329",
-    "AF207",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_c83c4b095f4c4fb7&offer=wo_93ac28878b2c&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 220,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "HYD",
-    "BOM",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "AF207",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 13,
-     "avg_delay": "+29",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "AF74",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹684"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: AF207 late 15m+ on 7/13 recent flights (+29m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:40:00Z",
-   "search_price": 100684,
-   "page_price": 100684,
-   "score": 115684,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_7978f25d09da|HYD|2026-12-29",
-   "offer_id": "wo_7978f25d09da",
-   "search_id": "ws_c83c4b095f4c4fb7",
-   "price": 100684,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-29",
-   "airline": "Air France",
-   "duration_min": 1725,
-   "duration": "28h 45m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 330
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T22:00:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 22:00",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "AF3338",
-    "AF207",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_c83c4b095f4c4fb7&offer=wo_7978f25d09da&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 330,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "HYD",
-    "BOM",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "AF207",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 13,
-     "avg_delay": "+29",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "AF74",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹684"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: AF207 late 15m+ on 7/13 recent flights (+29m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:40:06Z",
-   "search_price": 100684,
-   "page_price": 100684,
-   "score": 115684,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
    "id": "wo_baaf990c4b0f|HYD|2026-12-31",
    "offer_id": "wo_baaf990c4b0f",
    "search_id": "ws_220a5fc2174a430f",
@@ -12919,264 +13078,6 @@
     "+4,000 other-city preference penalty",
     "+11,000 estimated second checked bag"
    ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_f607abb06481|MAA|2026-12-29",
-   "offer_id": "wo_f607abb06481",
-   "search_id": "ws_de1e3ad597f54c04",
-   "price": 101818,
-   "origin": "MAA",
-   "origin_city": "Chennai",
-   "date": "2026-12-29",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1725,
-   "duration": "28h 45m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 305
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T22:00:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 22:00",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "KL4437",
-    "KL2465",
-    "KL2396"
-   ],
-   "fare": "LIGHT",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_de1e3ad597f54c04&offer=wo_f607abb06481&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 305,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "KL2465",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 13,
-     "avg_delay": "+29",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "KL2396",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs on time, arrives about 3 min early, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹1,818"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: KL2465 late 15m+ on 7/13 recent flights (+29m avg arrival) · KL2396 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": "2026-12-18T19:52:23Z",
-   "search_price": 101818,
-   "page_price": null,
-   "score": 116818,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_9c9850d0199a|BOM|2026-12-29",
-   "offer_id": "wo_9c9850d0199a",
-   "search_id": "ws_27f9f5d27aab4a34",
-   "price": 101838,
-   "origin": "BOM",
-   "origin_city": "Mumbai",
-   "date": "2026-12-29",
-   "airline": "Air France",
-   "duration_min": 1295,
-   "duration": "21h 35m",
-   "stops": [
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 1,
-   "depart": "2026-12-29T05:10:00",
-   "arrive": "2026-12-29T16:15:00",
-   "depart_txt": "29 Dec, 05:10",
-   "arrive_txt": "29 Dec, 16:15",
-   "flights": [
-    "AF207",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_27f9f5d27aab4a34&offer=wo_9c9850d0199a&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 145,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "AF207",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 13,
-     "avg_delay": "+29",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "AF74",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 22 min late, arrives about 29 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹1,838"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: AF207 late 15m+ on 7/13 recent flights (+29m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": "2026-12-18T19:52:29Z",
-   "search_price": 101838,
-   "page_price": null,
-   "score": 116838,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_368375a71071|CCU|2026-12-27",
-   "offer_id": "wo_368375a71071",
-   "search_id": "ws_975271cfae014c35",
-   "price": 113863,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1895,
-   "duration": "31h 35m",
-   "stops": [
-    {
-     "code": "BLR",
-     "layover_min": 395
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T19:10:00",
-   "arrive": "2026-12-28T16:15:00",
-   "depart_txt": "27 Dec, 19:10",
-   "arrive_txt": "28 Dec, 16:15",
-   "flights": [
-    "KL4485",
-    "KL2289",
-    "KL2396"
-   ],
-   "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_368375a71071&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 395,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹13,863"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 113863,
-   "page_price": null,
-   "score": 116863,
-   "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -17258,6 +17159,69 @@
    "eligible_best": false,
    "eligible_soft": false
   },
+  "HYD|2026-12-29": {
+   "id": "wo_7a15a7d4e112|HYD|2026-12-29",
+   "offer_id": "wo_7a15a7d4e112",
+   "search_id": "ws_5ab44eda3bb74082",
+   "price": 99953,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-29",
+   "airline": "Air France",
+   "duration_min": 1625,
+   "duration": "27h 05m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 220
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-29T23:40:00",
+   "arrive": "2026-12-30T16:15:00",
+   "depart_txt": "29 Dec, 23:40",
+   "arrive_txt": "30 Dec, 16:15",
+   "flights": [
+    "AF3329",
+    "AF207",
+    "AF74"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_5ab44eda3bb74082&offer=wo_7a15a7d4e112&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 220,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 99953,
+   "page_price": null,
+   "score": 103953,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
   "DEL|2026-12-30": {
    "id": "wo_caf6bb28e78a|DEL|2026-12-30",
    "offer_id": "wo_caf6bb28e78a",
@@ -17600,106 +17564,6 @@
    ],
    "eligible_best": false,
    "eligible_soft": true
-  },
-  "HYD|2026-12-29": {
-   "id": "wo_93ac28878b2c|HYD|2026-12-29",
-   "offer_id": "wo_93ac28878b2c",
-   "search_id": "ws_c83c4b095f4c4fb7",
-   "price": 100684,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-29",
-   "airline": "Air France",
-   "duration_min": 1625,
-   "duration": "27h 05m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 220
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T23:40:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 23:40",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "AF3329",
-    "AF207",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_c83c4b095f4c4fb7&offer=wo_93ac28878b2c&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 220,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "HYD",
-    "BOM",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "AF207",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 13,
-     "avg_delay": "+29",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "AF74",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹684"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: AF207 late 15m+ on 7/13 recent flights (+29m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:40:00Z",
-   "search_price": 100684,
-   "page_price": 100684,
-   "score": 115684,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
   },
   "AMD|2026-12-29": {
    "id": "wo_2f25220d6339|AMD|2026-12-29",
@@ -18145,7 +18009,8 @@
     "+11,000 estimated second checked bag"
    ],
    "eligible_best": false,
-   "eligible_soft": false
+   "eligible_soft": false,
+   "in_client_list": false
   },
   "COK|2026-12-27": {
    "id": "wo_b1193641dd4b|COK|2026-12-27",
@@ -20180,11 +20045,18 @@
    "cheapest_price": 78762,
    "watch": "HYD to RDU 2026-12-28, one way",
    "watch_price": 93736
+  },
+  {
+   "at": "2026-12-20T00:02:05Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "CCU to RDU 2026-12-27, one way",
+   "watch_price": 91149
   }
  ],
  "counts": {
   "offers": 706,
-  "under_budget": 68,
+  "under_budget": 70,
   "best_eligible": 6
  }
 }
