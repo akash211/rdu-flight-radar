@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-20T18:01:50Z",
-  "generated_ts": 1797789710,
-  "next_check": "2026-12-20T21:00:00Z",
+  "generated_at": "2026-12-20T21:01:06Z",
+  "generated_ts": 1797800466,
+  "next_check": "2026-12-21T00:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,7 +21,7 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 56.0,
+  "credits": 60.0,
   "searches_24h": 3,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
@@ -141,14 +141,6 @@
   "last_scan_events": [
    {
     "at": "2026-12-20T00:00:49Z",
-    "origin": "CCU",
-    "date": "2026-12-27",
-    "price": 91149,
-    "change": 122.0,
-    "note": "baseline"
-   },
-   {
-    "at": "2026-12-20T00:00:49Z",
     "origin": "HYD",
     "date": "2026-12-29",
     "note": "fresh search ok"
@@ -212,6 +204,14 @@
     "origin": "DEL",
     "date": "2026-12-30",
     "note": "fresh search ok"
+   },
+   {
+    "at": "2026-12-20T21:01:00Z",
+    "origin": "DEL",
+    "date": "2026-12-31",
+    "price": 116218,
+    "change": 0.0,
+    "note": "read"
    }
   ]
  },
@@ -19898,6 +19898,13 @@
    "cheapest_price": 78762,
    "watch": "DEL to RDU 2026-12-30, one way",
    "watch_price": 103027
+  },
+  {
+   "at": "2026-12-20T21:01:06Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "DEL to RDU 2026-12-31, one way",
+   "watch_price": 116218
   }
  ],
  "counts": {
