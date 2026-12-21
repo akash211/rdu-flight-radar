@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T18:01:16Z",
-  "generated_ts": 1797876076,
-  "next_check": "2026-12-21T21:00:00Z",
+  "generated_at": "2026-12-21T21:01:51Z",
+  "generated_ts": 1797886911,
+  "next_check": "2026-12-22T00:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,8 +21,8 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 60.0,
-  "searches_24h": 2,
+  "credits": 56.0,
+  "searches_24h": 3,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
    {
@@ -63,10 +63,10 @@
     "date": "2026-12-29",
     "watch_id": "pw_68b89666601cc095",
     "first_reading": 87858,
-    "latest_price": 86238,
+    "latest_price": 88820,
     "min_seen": 86238,
-    "checked": "2026-12-20 12:39 UTC",
-    "change": -1620.0,
+    "checked": "2026-12-21 12:39 UTC",
+    "change": 962.0,
     "target": null
    },
    {
@@ -140,20 +140,6 @@
   "deals_alerted": [],
   "last_scan_events": [
    {
-    "at": "2026-12-20T18:01:00Z",
-    "origin": "DEL",
-    "date": "2026-12-30",
-    "note": "fresh search ok"
-   },
-   {
-    "at": "2026-12-20T21:01:00Z",
-    "origin": "DEL",
-    "date": "2026-12-31",
-    "price": 116218,
-    "change": 0.0,
-    "note": "read"
-   },
-   {
     "at": "2026-12-21T00:01:00Z",
     "origin": "HYD",
     "date": "2026-12-27",
@@ -212,6 +198,20 @@
     "price": 86197,
     "change": 47.0,
     "note": "read"
+   },
+   {
+    "at": "2026-12-21T21:01:00Z",
+    "origin": "DEL",
+    "date": "2026-12-29",
+    "price": 88820,
+    "change": 962.0,
+    "note": "read"
+   },
+   {
+    "at": "2026-12-21T21:01:00Z",
+    "origin": "HYD",
+    "date": "2026-12-30",
+    "note": "fresh search ok"
    }
   ]
  },
@@ -18566,10 +18566,10 @@
    "in_client_list": false
   },
   "HYD|2026-12-30": {
-   "id": "wo_afca07768fd4|HYD|2026-12-30",
-   "offer_id": "wo_afca07768fd4",
-   "search_id": "ws_309fabcd1b4744dd",
-   "price": 117092,
+   "id": "wo_61da02627136|HYD|2026-12-30",
+   "offer_id": "wo_61da02627136",
+   "search_id": "ws_f9b19484cbec4d5e",
+   "price": 115794,
    "origin": "HYD",
    "origin_city": "Hyderabad",
    "date": "2026-12-30",
@@ -18597,7 +18597,7 @@
     "B62485"
    ],
    "fare": "Eco Value",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_309fabcd1b4744dd&offer=wo_afca07768fd4&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_f9b19484cbec4d5e&offer=wo_61da02627136&cur=INR&via=mcp",
    "first_us_port": "JFK",
    "first_us_layover_min": 449,
    "us_connection_ok": true,
@@ -18615,7 +18615,7 @@
    "flags": [
     {
      "level": "warn",
-     "text": "Over ₹1L by ₹17,092"
+     "text": "Over ₹1L by ₹15,794"
     },
     {
      "level": "warn",
@@ -18627,9 +18627,9 @@
     }
    ],
    "checked_at": null,
-   "search_price": 117092,
+   "search_price": 115794,
    "page_price": null,
-   "score": 121092,
+   "score": 119794,
    "score_reasons": [
     "+4,000 other-city preference penalty"
    ],
@@ -19909,6 +19909,13 @@
    "cheapest_price": 78762,
    "watch": "DEL to RDU 2026-12-28, one way",
    "watch_price": 86197
+  },
+  {
+   "at": "2026-12-21T21:01:51Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "DEL to RDU 2026-12-29, one way",
+   "watch_price": 88820
   }
  ],
  "counts": {
