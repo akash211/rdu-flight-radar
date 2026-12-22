@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T00:01:34Z",
-  "generated_ts": 1797897694,
-  "next_check": "2026-12-22T03:00:00Z",
+  "generated_at": "2026-12-22T03:01:30Z",
+  "generated_ts": 1797908490,
+  "next_check": "2026-12-22T06:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -85,10 +85,10 @@
     "date": "2026-12-31",
     "watch_id": "pw_16c669cbbbea98c0",
     "first_reading": 116218,
-    "latest_price": 116218,
-    "min_seen": 116218,
-    "checked": "2026-12-19 03:48 UTC",
-    "change": 0.0,
+    "latest_price": 107228,
+    "min_seen": 107228,
+    "checked": "2026-12-22 03:01 UTC",
+    "change": -8990.0,
     "target": null
    },
    {
@@ -139,14 +139,6 @@
   "bag_estimate": 11000,
   "deals_alerted": [],
   "last_scan_events": [
-   {
-    "at": "2026-12-21T03:01:00Z",
-    "origin": "HYD",
-    "date": "2026-12-28",
-    "price": 94090,
-    "change": 354.0,
-    "note": "read"
-   },
    {
     "at": "2026-12-21T03:01:00Z",
     "origin": "BLR",
@@ -211,6 +203,14 @@
     "date": "2026-12-30",
     "price": 101632,
     "change": 161.0,
+    "note": "read"
+   },
+   {
+    "at": "2026-12-22T03:01:00Z",
+    "origin": "DEL",
+    "date": "2026-12-31",
+    "price": 107228,
+    "change": -8990.0,
     "note": "read"
    }
   ]
@@ -19923,6 +19923,13 @@
    "cheapest_price": 78762,
    "watch": "DEL to RDU 2026-12-30, one way",
    "watch_price": 101632
+  },
+  {
+   "at": "2026-12-22T03:01:30Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "DEL to RDU 2026-12-31, one way",
+   "watch_price": 107228
   }
  ],
  "counts": {
