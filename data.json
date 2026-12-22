@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T06:02:37Z",
-  "generated_ts": 1797919357,
-  "next_check": "2026-12-22T09:00:00Z",
+  "generated_at": "2026-12-22T09:01:35Z",
+  "generated_ts": 1797930095,
+  "next_check": "2026-12-22T12:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,7 +21,7 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 56.0,
+  "credits": 60.0,
   "searches_24h": 3,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
@@ -107,10 +107,10 @@
     "date": "2026-12-28",
     "watch_id": "pw_d51e507ec82d07f2",
     "first_reading": 93736,
-    "latest_price": 94090,
-    "min_seen": 93736,
-    "checked": "2026-12-21 03:01 UTC",
-    "change": 354.0,
+    "latest_price": 88166,
+    "min_seen": 88166,
+    "checked": "2026-12-22 09:01 UTC",
+    "change": -5570.0,
     "target": null
    },
    {
@@ -139,14 +139,6 @@
   "bag_estimate": 11000,
   "deals_alerted": [],
   "last_scan_events": [
-   {
-    "at": "2026-12-21T12:01:00Z",
-    "origin": "BLR",
-    "date": "2026-12-28",
-    "price": 90933,
-    "change": -8107.0,
-    "note": "read"
-   },
    {
     "at": "2026-12-21T12:01:00Z",
     "origin": "CCU",
@@ -212,6 +204,14 @@
     "origin": "BOM",
     "date": "2026-12-30",
     "note": "fresh search ok"
+   },
+   {
+    "at": "2026-12-22T09:01:00Z",
+    "origin": "HYD",
+    "date": "2026-12-28",
+    "price": 88166,
+    "change": -5570.0,
+    "note": "read"
    }
   ]
  },
@@ -19841,6 +19841,13 @@
    "cheapest_price": 78762,
    "watch": "HYD to RDU 2026-12-27, one way",
    "watch_price": 86761
+  },
+  {
+   "at": "2026-12-22T09:01:35Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "HYD to RDU 2026-12-28, one way",
+   "watch_price": 88166
   }
  ],
  "counts": {
