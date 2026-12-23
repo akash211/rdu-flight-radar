@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T15:01:06Z",
-  "generated_ts": 1798038066,
-  "next_check": "2026-12-23T18:00:00Z",
+  "generated_at": "2026-12-23T18:01:45Z",
+  "generated_ts": 1798048905,
+  "next_check": "2026-12-23T21:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,7 +21,7 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 60.0,
+  "credits": 56.0,
   "searches_24h": 4,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
@@ -140,22 +140,6 @@
   "deals_alerted": [],
   "last_scan_events": [
    {
-    "at": "2026-12-22T18:01:00Z",
-    "origin": "BLR",
-    "date": "2026-12-28",
-    "price": 90933,
-    "change": -8107.0,
-    "note": "read"
-   },
-   {
-    "at": "2026-12-22T21:01:00Z",
-    "origin": "DEL",
-    "date": "2026-12-27",
-    "price": 89376,
-    "change": 10358.0,
-    "note": "read"
-   },
-   {
     "at": "2026-12-23T00:01:00Z",
     "origin": "DEL",
     "date": "2026-12-28",
@@ -214,21 +198,35 @@
     "price": 88166,
     "change": -5570.0,
     "note": "read"
+   },
+   {
+    "at": "2026-12-23T18:01:00Z",
+    "origin": "CCU",
+    "date": "2026-12-27",
+    "price": 96993,
+    "change": 5966.0,
+    "note": "read"
+   },
+   {
+    "at": "2026-12-23T18:01:00Z",
+    "origin": "HYD",
+    "date": "2026-12-28",
+    "note": "fresh search ok"
    }
   ]
  },
  "picks": {
   "best": {
-   "id": "wo_5b5b33fafe1b|HYD|2026-12-28",
-   "offer_id": "wo_5b5b33fafe1b",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 94855,
+   "id": "wo_b0303185ab6a|HYD|2026-12-27",
+   "offer_id": "wo_b0303185ab6a",
+   "search_id": "ws_d41ad51cb28a4504",
+   "price": 91876,
    "origin": "HYD",
    "origin_city": "Hyderabad",
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "airline": "Qatar Airways",
-   "duration_min": 1838,
-   "duration": "30h 38m",
+   "duration_min": 1852,
+   "duration": "30h 52m",
    "stops": [
     {
      "code": "DOH",
@@ -236,25 +234,25 @@
     },
     {
      "code": "JFK",
-     "layover_min": 330
+     "layover_min": 355
     }
    ],
    "n_stops": 2,
-   "depart": "2026-12-28T03:35:00",
-   "arrive": "2026-12-28T23:43:00",
-   "depart_txt": "28 Dec, 03:35",
-   "arrive_txt": "28 Dec, 23:43",
+   "depart": "2026-12-27T03:35:00",
+   "arrive": "2026-12-27T23:57:00",
+   "depart_txt": "27 Dec, 03:35",
+   "arrive_txt": "27 Dec, 23:57",
    "flights": [
     "QR4775",
     "QR701",
-    "QR7953"
+    "QR3926"
    ],
    "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_5b5b33fafe1b&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_d41ad51cb28a4504&offer=wo_b0303185ab6a&cur=INR&via=mcp",
    "first_us_port": "JFK",
-   "first_us_layover_min": 330,
+   "first_us_layover_min": 355,
    "us_connection_ok": true,
-   "max_layover_min": 330,
+   "max_layover_min": 355,
    "bags_included": 2,
    "bags_confirmed": true,
    "airport_changes": [],
@@ -279,6 +277,17 @@
      "avg_delay": "+32",
      "late": true,
      "disruption": true
+    },
+    {
+     "flight": "QR3926",
+     "flights": 9,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +37m on average, arrives +25m, 0% cancelled. Delayed 15m+ (or worse) on 4 of its last 9 flights.",
+     "cancel_pct": 0,
+     "delayed": 4,
+     "delayed_of": 9,
+     "avg_delay": "+25",
+     "late": true,
+     "disruption": true
     }
    ],
    "on_time_summary": "departs about 13 min late, arrives about 18 min late, none cancelled",
@@ -289,17 +298,17 @@
     },
     {
      "level": "warn",
-     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+32m avg arrival)"
+     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+32m avg arrival) · QR3926 late 15m+ on 4/9 recent flights (+25m avg arrival)"
     },
     {
      "level": "warn",
-     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
+     "text": "Lands 23:57 local — late arrival; book a room / confirm late check-in"
     }
    ],
-   "checked_at": "2026-12-18T19:19:43Z",
-   "search_price": 94855,
-   "page_price": 94855,
-   "score": 99855,
+   "checked_at": "2026-12-18T19:18:27Z",
+   "search_price": 91876,
+   "page_price": 91876,
+   "score": 98876,
    "score_reasons": [
     "+4,000 other-city preference penalty"
    ],
@@ -1694,6 +1703,73 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_d8a3a59cab1f|HYD|2026-12-28",
+   "offer_id": "wo_d8a3a59cab1f",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 87847,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 1828,
+   "duration": "30h 28m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 205
+    },
+    {
+     "code": "JFK",
+     "layover_min": 330
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T03:45:00",
+   "arrive": "2026-12-28T23:43:00",
+   "depart_txt": "28 Dec, 03:45",
+   "arrive_txt": "28 Dec, 23:43",
+   "flights": [
+    "QR501",
+    "QR701",
+    "QR7953"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_d8a3a59cab1f&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 330,
+   "us_connection_ok": true,
+   "max_layover_min": 330,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 87847,
+   "page_price": null,
+   "score": 92847,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_afd10deae46f|DEL|2026-12-31",
    "offer_id": "wo_afd10deae46f",
    "search_id": "ws_22ec1347a3244218",
@@ -2369,92 +2445,77 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_5b5b33fafe1b|HYD|2026-12-28",
-   "offer_id": "wo_5b5b33fafe1b",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 94855,
+   "id": "wo_e04b49de4b97|HYD|2026-12-28",
+   "offer_id": "wo_e04b49de4b97",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 90341,
    "origin": "HYD",
    "origin_city": "Hyderabad",
    "date": "2026-12-28",
    "airline": "Qatar Airways",
-   "duration_min": 1838,
-   "duration": "30h 38m",
+   "duration_min": 2220,
+   "duration": "37h 00m",
    "stops": [
     {
      "code": "DOH",
-     "layover_min": 220
+     "layover_min": 420
     },
     {
      "code": "JFK",
-     "layover_min": 330
+     "layover_min": 529
     }
    ],
    "n_stops": 2,
-   "depart": "2026-12-28T03:35:00",
-   "arrive": "2026-12-28T23:43:00",
-   "depart_txt": "28 Dec, 03:35",
-   "arrive_txt": "28 Dec, 23:43",
+   "depart": "2026-12-28T16:25:00",
+   "arrive": "2026-12-29T18:55:00",
+   "depart_txt": "28 Dec, 16:25",
+   "arrive_txt": "29 Dec, 18:55",
    "flights": [
-    "QR4775",
-    "QR701",
-    "QR7953"
+    "QR4777",
+    "QR703",
+    "QR3938"
    ],
    "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_5b5b33fafe1b&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_e04b49de4b97&cur=INR&via=mcp",
    "first_us_port": "JFK",
-   "first_us_layover_min": 330,
+   "first_us_layover_min": 529,
    "us_connection_ok": true,
-   "max_layover_min": 330,
-   "bags_included": 2,
-   "bags_confirmed": true,
+   "max_layover_min": 529,
+   "bags_included": null,
+   "bags_confirmed": false,
    "airport_changes": [],
    "airport_change": false,
-   "airport_sequence": [
-    "HYD",
-    "DOH",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
    "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR701",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +32m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 10,
-     "delayed_of": 14,
-     "avg_delay": "+32",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 13 min late, arrives about 18 min late, none cancelled",
+   "reliability": [],
+   "on_time_summary": null,
    "flags": [
     {
-     "level": "good",
-     "text": "2 checked bags included"
+     "level": "warn",
+     "text": "37h 00m — over 35h"
     },
     {
      "level": "warn",
-     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+32m avg arrival)"
+     "text": "Long layover 8h 49m"
     },
     {
-     "level": "warn",
-     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": "2026-12-18T19:19:43Z",
-   "search_price": 94855,
-   "page_price": 94855,
-   "score": 99855,
+   "checked_at": null,
+   "search_price": 90341,
+   "page_price": null,
+   "score": 99566,
    "score_reasons": [
-    "+4,000 other-city preference penalty"
+    "+4,000 other-city preference penalty",
+    "+3,000 for 2.0h beyond 35h",
+    "+long-layover penalty for 8h 49m stop"
    ],
-   "eligible_best": true,
-   "eligible_soft": true
+   "eligible_best": false,
+   "eligible_soft": false
   },
   {
    "id": "wo_8ef1de2f6a7a|DEL|2026-12-27",
@@ -3106,6 +3167,79 @@
    "page_price": null,
    "score": 101240,
    "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_3fcdf4640cee|HYD|2026-12-28",
+   "offer_id": "wo_3fcdf4640cee",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 90341,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 2264,
+   "duration": "37h 44m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 420
+    },
+    {
+     "code": "JFK",
+     "layover_min": 559
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T16:25:00",
+   "arrive": "2026-12-29T19:39:00",
+   "depart_txt": "28 Dec, 16:25",
+   "arrive_txt": "29 Dec, 19:39",
+   "flights": [
+    "QR4777",
+    "QR703",
+    "QR2947"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_3fcdf4640cee&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 559,
+   "us_connection_ok": true,
+   "max_layover_min": 559,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "37h 44m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 9h 19m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 90341,
+   "page_price": null,
+   "score": 101416,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+4,100 for 2.7h beyond 35h",
+    "+long-layover penalty for 9h 19m stop"
+   ],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -4309,6 +4443,132 @@
    "page_price": null,
    "score": 104041,
    "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_5a77d5a70bb8|HYD|2026-12-28",
+   "offer_id": "wo_5a77d5a70bb8",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 99314,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "American Airlines",
+   "duration_min": 1915,
+   "duration": "31h 55m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 230
+    },
+    {
+     "code": "JFK",
+     "layover_min": 421
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T17:50:00",
+   "arrive": "2026-12-29T15:15:00",
+   "depart_txt": "28 Dec, 17:50",
+   "arrive_txt": "29 Dec, 15:15",
+   "flights": [
+    "AA9214",
+    "AA293",
+    "AA4497"
+   ],
+   "fare": "Main Cabin",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_5a77d5a70bb8&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 421,
+   "us_connection_ok": true,
+   "max_layover_min": 421,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 99314,
+   "page_price": null,
+   "score": 104314,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_5db7492d5988|HYD|2026-12-28",
+   "offer_id": "wo_5db7492d5988",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 99314,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "American Airlines",
+   "duration_min": 1995,
+   "duration": "33h 15m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 305
+    },
+    {
+     "code": "JFK",
+     "layover_min": 421
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T16:30:00",
+   "arrive": "2026-12-29T15:15:00",
+   "depart_txt": "28 Dec, 16:30",
+   "arrive_txt": "29 Dec, 15:15",
+   "flights": [
+    "AA9195",
+    "AA293",
+    "AA4497"
+   ],
+   "fare": "Main Cabin",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_5db7492d5988&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 421,
+   "us_connection_ok": true,
+   "max_layover_min": 421,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 99314,
+   "page_price": null,
+   "score": 104314,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -7601,207 +7861,6 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_b6d4fb820c55|HYD|2026-12-28",
-   "offer_id": "wo_b6d4fb820c55",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 102749,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-28",
-   "airline": "American Airlines",
-   "duration_min": 1799,
-   "duration": "29h 59m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 305
-    },
-    {
-     "code": "JFK",
-     "layover_min": 206
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T16:30:00",
-   "arrive": "2026-12-29T11:59:00",
-   "depart_txt": "28 Dec, 16:30",
-   "arrive_txt": "29 Dec, 11:59",
-   "flights": [
-    "AA9195",
-    "AA293",
-    "AA4378"
-   ],
-   "fare": "Main Cabin",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_b6d4fb820c55&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 206,
-   "us_connection_ok": true,
-   "max_layover_min": 305,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,749"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102749,
-   "page_price": null,
-   "score": 107749,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_97e4f5e4257f|HYD|2026-12-28",
-   "offer_id": "wo_97e4f5e4257f",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 102749,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-28",
-   "airline": "American Airlines",
-   "duration_min": 1915,
-   "duration": "31h 55m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 230
-    },
-    {
-     "code": "JFK",
-     "layover_min": 421
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T17:50:00",
-   "arrive": "2026-12-29T15:15:00",
-   "depart_txt": "28 Dec, 17:50",
-   "arrive_txt": "29 Dec, 15:15",
-   "flights": [
-    "AA9214",
-    "AA293",
-    "AA4497"
-   ],
-   "fare": "Main Cabin",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_97e4f5e4257f&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 421,
-   "us_connection_ok": true,
-   "max_layover_min": 421,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,749"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102749,
-   "page_price": null,
-   "score": 107749,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_1d26983c1f2f|HYD|2026-12-28",
-   "offer_id": "wo_1d26983c1f2f",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 102749,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-28",
-   "airline": "American Airlines",
-   "duration_min": 1995,
-   "duration": "33h 15m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 305
-    },
-    {
-     "code": "JFK",
-     "layover_min": 421
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T16:30:00",
-   "arrive": "2026-12-29T15:15:00",
-   "depart_txt": "28 Dec, 16:30",
-   "arrive_txt": "29 Dec, 15:15",
-   "flights": [
-    "AA9195",
-    "AA293",
-    "AA4497"
-   ],
-   "fare": "Main Cabin",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_1d26983c1f2f&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 421,
-   "us_connection_ok": true,
-   "max_layover_min": 421,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,749"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102749,
-   "page_price": null,
-   "score": 107749,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
    "id": "wo_6b277af9e8cb|BOM|2026-12-28",
    "offer_id": "wo_6b277af9e8cb",
    "search_id": "ws_24806b84b28c492c",
@@ -8052,73 +8111,6 @@
    "page_price": null,
    "score": 107855,
    "score_reasons": [],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_13cd511dcf0e|HYD|2026-12-28",
-   "offer_id": "wo_13cd511dcf0e",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 103274,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-28",
-   "airline": "Air France",
-   "duration_min": 1430,
-   "duration": "23h 50m",
-   "stops": [
-    {
-     "code": "AMS",
-     "layover_min": 90
-    },
-    {
-     "code": "CDG",
-     "layover_min": 80
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T02:55:00",
-   "arrive": "2026-12-28T16:15:00",
-   "depart_txt": "28 Dec, 02:55",
-   "arrive_txt": "28 Dec, 16:15",
-   "flights": [
-    "AF6689",
-    "AF1341",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_13cd511dcf0e&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 90,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹3,274"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 103274,
-   "page_price": null,
-   "score": 108274,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -9115,6 +9107,79 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_955bf8db5303|HYD|2026-12-28",
+   "offer_id": "wo_955bf8db5303",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 99314,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "American Airlines",
+   "duration_min": 2148,
+   "duration": "35h 48m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 230
+    },
+    {
+     "code": "JFK",
+     "layover_min": 645
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T17:50:00",
+   "arrive": "2026-12-29T19:08:00",
+   "depart_txt": "28 Dec, 17:50",
+   "arrive_txt": "29 Dec, 19:08",
+   "flights": [
+    "AA9214",
+    "AA293",
+    "AA4502"
+   ],
+   "fare": "Main Cabin",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_955bf8db5303&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 645,
+   "us_connection_ok": true,
+   "max_layover_min": 645,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "35h 48m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 10h 45m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 99314,
+   "page_price": null,
+   "score": 109639,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+1,200 for 0.8h beyond 35h",
+    "+long-layover penalty for 10h 45m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_2a06c63113ed|AMD|2026-12-29",
    "offer_id": "wo_2a06c63113ed",
    "search_id": "ws_7ba9c8cc75cb4c1f",
@@ -9175,73 +9240,6 @@
    "search_price": 105691,
    "page_price": null,
    "score": 109691,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_45c935c70690|HYD|2026-12-28",
-   "offer_id": "wo_45c935c70690",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 104721,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-28",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1430,
-   "duration": "23h 50m",
-   "stops": [
-    {
-     "code": "AMS",
-     "layover_min": 90
-    },
-    {
-     "code": "CDG",
-     "layover_min": 80
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T02:55:00",
-   "arrive": "2026-12-28T16:15:00",
-   "depart_txt": "28 Dec, 02:55",
-   "arrive_txt": "28 Dec, 16:15",
-   "flights": [
-    "KL874",
-    "KL2007",
-    "KL2396"
-   ],
-   "fare": "LIGHT",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_45c935c70690&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 90,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹4,721"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 104721,
-   "page_price": null,
-   "score": 109721,
    "score_reasons": [
     "+4,000 other-city preference penalty"
    ],
@@ -10149,6 +10147,79 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_d83e0139393b|HYD|2026-12-28",
+   "offer_id": "wo_d83e0139393b",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 99314,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "American Airlines",
+   "duration_min": 2179,
+   "duration": "36h 19m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 230
+    },
+    {
+     "code": "JFK",
+     "layover_min": 675
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T17:50:00",
+   "arrive": "2026-12-29T19:39:00",
+   "depart_txt": "28 Dec, 17:50",
+   "arrive_txt": "29 Dec, 19:39",
+   "flights": [
+    "AA9214",
+    "AA293",
+    "AA4573"
+   ],
+   "fare": "Main Cabin",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_d83e0139393b&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 675,
+   "us_connection_ok": true,
+   "max_layover_min": 675,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "36h 19m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 11h 15m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 99314,
+   "page_price": null,
+   "score": 111164,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+1,975 for 1.3h beyond 35h",
+    "+long-layover penalty for 11h 15m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_e038c7bb05d1|DEL|2026-12-28",
    "offer_id": "wo_e038c7bb05d1",
    "search_id": "ws_ea9eb508743e48c7",
@@ -10366,6 +10437,156 @@
    "score": 111509,
    "score_reasons": [
     "+long-layover penalty for 11h 15m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_56e26bbe3cf1|HYD|2026-12-28",
+   "offer_id": "wo_56e26bbe3cf1",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 90341,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 2508,
+   "duration": "41h 48m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 420
+    },
+    {
+     "code": "JFK",
+     "layover_min": 805
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T16:25:00",
+   "arrive": "2026-12-29T23:43:00",
+   "depart_txt": "28 Dec, 16:25",
+   "arrive_txt": "29 Dec, 23:43",
+   "flights": [
+    "QR4777",
+    "QR703",
+    "QR7953"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_56e26bbe3cf1&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 805,
+   "us_connection_ok": true,
+   "max_layover_min": 805,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "41h 48m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 13h 25m"
+    },
+    {
+     "level": "warn",
+     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 90341,
+   "page_price": null,
+   "score": 111541,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+10,200 for 6.8h beyond 35h",
+    "+long-layover penalty for 13h 25m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_703241667b73|HYD|2026-12-28",
+   "offer_id": "wo_703241667b73",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 99314,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "American Airlines",
+   "duration_min": 2228,
+   "duration": "37h 08m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 305
+    },
+    {
+     "code": "JFK",
+     "layover_min": 645
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T16:30:00",
+   "arrive": "2026-12-29T19:08:00",
+   "depart_txt": "28 Dec, 16:30",
+   "arrive_txt": "29 Dec, 19:08",
+   "flights": [
+    "AA9195",
+    "AA293",
+    "AA4502"
+   ],
+   "fare": "Main Cabin",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_703241667b73&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 645,
+   "us_connection_ok": true,
+   "max_layover_min": 645,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "37h 08m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 10h 45m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 99314,
+   "page_price": null,
+   "score": 111639,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+3,200 for 2.1h beyond 35h",
+    "+long-layover penalty for 10h 45m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -10833,6 +11054,74 @@
    "score_reasons": [
     "+1,500 for 1.0h beyond 35h",
     "+long-layover penalty for 8h 10m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_f364558e851a|HYD|2026-12-28",
+   "offer_id": "wo_f364558e851a",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 87847,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 1585,
+   "duration": "26h 25m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 205
+    },
+    {
+     "code": "JFK",
+     "layover_min": 85
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T03:45:00",
+   "arrive": "2026-12-28T19:40:00",
+   "depart_txt": "28 Dec, 03:45",
+   "arrive_txt": "28 Dec, 19:40",
+   "flights": [
+    "QR501",
+    "QR701",
+    "QR2947"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_f364558e851a&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 85,
+   "us_connection_ok": false,
+   "max_layover_min": 205,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "danger",
+     "text": "Tight US entry connection at JFK (1h 25m)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 87847,
+   "page_price": null,
+   "score": 112847,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+20,000 too-tight US entry connection"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -12216,183 +12505,6 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_e2e7c1214768|MAA|2026-12-29",
-   "offer_id": "wo_e2e7c1214768",
-   "search_id": "ws_de1e3ad597f54c04",
-   "price": 100092,
-   "origin": "MAA",
-   "origin_city": "Chennai",
-   "date": "2026-12-29",
-   "airline": "Air France",
-   "duration_min": 1725,
-   "duration": "28h 45m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 305
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T22:00:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 22:00",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "AF6480",
-    "AF207",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_de1e3ad597f54c04&offer=wo_e2e7c1214768&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 305,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "MAA",
-    "BOM",
-    "CDG",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "AF207",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +22m on average, arrives +29m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 13,
-     "avg_delay": "+29",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "AF74",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹92"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: AF207 late 15m+ on 7/13 recent flights (+29m avg arrival) · AF74 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:39:34Z",
-   "search_price": 100092,
-   "page_price": 100092,
-   "score": 115092,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_d3f39d57eaf5|LKO|2026-12-28",
-   "offer_id": "wo_d3f39d57eaf5",
-   "search_id": "ws_4cbd47fd94934b38",
-   "price": 105559,
-   "origin": "LKO",
-   "origin_city": "Lucknow",
-   "date": "2026-12-28",
-   "airline": "American Airlines",
-   "duration_min": 2128,
-   "duration": "35h 28m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 265
-    },
-    {
-     "code": "JFK",
-     "layover_min": 645
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T18:10:00",
-   "arrive": "2026-12-29T19:08:00",
-   "depart_txt": "28 Dec, 18:10",
-   "arrive_txt": "29 Dec, 19:08",
-   "flights": [
-    "AA9202",
-    "AA293",
-    "AA4502"
-   ],
-   "fare": "Main Cabin",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_4cbd47fd94934b38&offer=wo_d3f39d57eaf5&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 645,
-   "us_connection_ok": true,
-   "max_layover_min": 645,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹5,559"
-    },
-    {
-     "level": "warn",
-     "text": "35h 28m — over 35h"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 10h 45m"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 105559,
-   "page_price": null,
-   "score": 115384,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+700 for 0.5h beyond 35h",
-    "+long-layover penalty for 10h 45m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
    "id": "wo_0414174808c6|DEL|2026-12-31",
    "offer_id": "wo_0414174808c6",
    "search_id": "ws_22ec1347a3244218",
@@ -12460,71 +12572,6 @@
    "score_reasons": [
     "+20,000 too-tight US entry connection"
    ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_1845d71923dd|CCU|2026-12-27",
-   "offer_id": "wo_1845d71923dd",
-   "search_id": "ws_975271cfae014c35",
-   "price": 112588,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "Air France",
-   "duration_min": 1755,
-   "duration": "29h 15m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 275
-    },
-    {
-     "code": "CDG",
-     "layover_min": 140
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T21:30:00",
-   "arrive": "2026-12-28T16:15:00",
-   "depart_txt": "27 Dec, 21:30",
-   "arrive_txt": "28 Dec, 16:15",
-   "flights": [
-    "AF6051",
-    "AF207",
-    "AF74"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_1845d71923dd&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 275,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹12,588"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 112588,
-   "page_price": null,
-   "score": 115588,
-   "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -12666,101 +12713,6 @@
    ],
    "eligible_best": false,
    "eligible_soft": false
-  },
-  {
-   "id": "wo_69b5c7b01670|HYD|2026-12-28",
-   "offer_id": "wo_69b5c7b01670",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 95094,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-28",
-   "airline": "Air India",
-   "duration_min": 2199,
-   "duration": "36h 39m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 245
-    },
-    {
-     "code": "JFK",
-     "layover_min": 635
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T19:25:00",
-   "arrive": "2026-12-29T21:34:00",
-   "depart_txt": "28 Dec, 19:25",
-   "arrive_txt": "29 Dec, 21:34",
-   "flights": [
-    "AI2520",
-    "AI101",
-    "DL5103"
-   ],
-   "fare": "ECOVALU",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_69b5c7b01670&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 635,
-   "us_connection_ok": true,
-   "max_layover_min": 635,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "HYD",
-    "DEL",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "DL5103",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +56m on average, arrives +49m, 8% cancelled. Delayed 15m+ (or worse) on 5 of its last 13 flights.",
-     "cancel_pct": 8,
-     "delayed": 5,
-     "delayed_of": 13,
-     "avg_delay": "+49",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 5 min early, arrives about 5 min early, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "36h 39m — over 35h"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 10h 35m"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: DL5103 late 15m+ on 5/13 recent flights (+49m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:19:55Z",
-   "search_price": 95094,
-   "page_price": 95094,
-   "score": 117444,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+11,000 estimated second checked bag",
-    "+2,475 for 1.6h beyond 35h",
-    "+long-layover penalty for 10h 35m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": true
   },
   {
    "id": "wo_4c7f5d74f347|COK|2026-12-27",
@@ -12936,6 +12888,147 @@
    ],
    "eligible_best": false,
    "eligible_soft": true
+  },
+  {
+   "id": "wo_b27bda622e51|HYD|2026-12-28",
+   "offer_id": "wo_b27bda622e51",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 93895,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 1804,
+   "duration": "30h 04m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 420
+    },
+    {
+     "code": "JFK",
+     "layover_min": 90
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T16:25:00",
+   "arrive": "2026-12-29T11:59:00",
+   "depart_txt": "28 Dec, 16:25",
+   "arrive_txt": "29 Dec, 11:59",
+   "flights": [
+    "QR4777",
+    "QR703",
+    "QR9434"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_b27bda622e51&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 90,
+   "us_connection_ok": false,
+   "max_layover_min": 420,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "danger",
+     "text": "Tight US entry connection at JFK (1h 30m)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 93895,
+   "page_price": null,
+   "score": 118895,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+20,000 too-tight US entry connection"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_7821b6c1b2c9|HYD|2026-12-28",
+   "offer_id": "wo_7821b6c1b2c9",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 96709,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 2564,
+   "duration": "42h 44m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 205
+    },
+    {
+     "code": "JFK",
+     "layover_min": 1055
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T03:45:00",
+   "arrive": "2026-12-29T11:59:00",
+   "depart_txt": "28 Dec, 03:45",
+   "arrive_txt": "29 Dec, 11:59",
+   "flights": [
+    "QR501",
+    "QR701",
+    "QR9434"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_7821b6c1b2c9&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 1055,
+   "us_connection_ok": true,
+   "max_layover_min": 1055,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "42h 44m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 17h 35m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 96709,
+   "page_price": null,
+   "score": 119309,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+11,600 for 7.7h beyond 35h",
+    "+long-layover penalty for 17h 35m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
   },
   {
    "id": "wo_6630d51aa928|DEL|2026-12-27",
@@ -13334,6 +13427,79 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_cc7686284dfb|HYD|2026-12-28",
+   "offer_id": "wo_cc7686284dfb",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 90599,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 2990,
+   "duration": "49h 50m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 1185
+    },
+    {
+     "code": "JFK",
+     "layover_min": 529
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T03:35:00",
+   "arrive": "2026-12-29T18:55:00",
+   "depart_txt": "28 Dec, 03:35",
+   "arrive_txt": "29 Dec, 18:55",
+   "flights": [
+    "QR4775",
+    "QR703",
+    "QR3938"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_cc7686284dfb&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 529,
+   "us_connection_ok": true,
+   "max_layover_min": 1185,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "49h 50m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 19h 45m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 90599,
+   "page_price": null,
+   "score": 123849,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+22,250 for 14.8h beyond 35h",
+    "+long-layover penalty for 19h 45m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_c7699f36cde3|DEL|2026-12-29",
    "offer_id": "wo_c7699f36cde3",
    "search_id": "ws_eb3242c624c74e2f",
@@ -13405,6 +13571,79 @@
    ],
    "eligible_best": false,
    "eligible_soft": true
+  },
+  {
+   "id": "wo_6600ba8420a2|HYD|2026-12-28",
+   "offer_id": "wo_6600ba8420a2",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 90599,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 3024,
+   "duration": "50h 24m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 1170
+    },
+    {
+     "code": "JFK",
+     "layover_min": 559
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T03:45:00",
+   "arrive": "2026-12-29T19:39:00",
+   "depart_txt": "28 Dec, 03:45",
+   "arrive_txt": "29 Dec, 19:39",
+   "flights": [
+    "QR501",
+    "QR703",
+    "QR2947"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_6600ba8420a2&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 559,
+   "us_connection_ok": true,
+   "max_layover_min": 1170,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "50h 24m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 19h 30m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 90599,
+   "page_price": null,
+   "score": 124699,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+23,100 for 15.4h beyond 35h",
+    "+long-layover penalty for 19h 30m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
   },
   {
    "id": "wo_81dd3adf8516|CCU|2026-12-28",
@@ -13832,6 +14071,83 @@
    "score_reasons": [
     "+22,500 for 15.0h beyond 35h",
     "+long-layover penalty for 18h 45m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_a85bc58275e4|HYD|2026-12-28",
+   "offer_id": "wo_a85bc58275e4",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 90599,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 3268,
+   "duration": "54h 28m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 1170
+    },
+    {
+     "code": "JFK",
+     "layover_min": 805
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T03:45:00",
+   "arrive": "2026-12-29T23:43:00",
+   "depart_txt": "28 Dec, 03:45",
+   "arrive_txt": "29 Dec, 23:43",
+   "flights": [
+    "QR501",
+    "QR703",
+    "QR7953"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_a85bc58275e4&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 805,
+   "us_connection_ok": true,
+   "max_layover_min": 1170,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "54h 28m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 19h 30m"
+    },
+    {
+     "level": "warn",
+     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 90599,
+   "page_price": null,
+   "score": 130799,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+29,200 for 19.5h beyond 35h",
+    "+long-layover penalty for 19h 30m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -15003,6 +15319,74 @@
    "eligible_best": false,
    "eligible_soft": false
   },
+  "HYD|2026-12-28": {
+   "id": "wo_f364558e851a|HYD|2026-12-28",
+   "offer_id": "wo_f364558e851a",
+   "search_id": "ws_fd1f119d2acd4546",
+   "price": 87847,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-28",
+   "airline": "Qatar Airways",
+   "duration_min": 1585,
+   "duration": "26h 25m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 205
+    },
+    {
+     "code": "JFK",
+     "layover_min": 85
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-28T03:45:00",
+   "arrive": "2026-12-28T19:40:00",
+   "depart_txt": "28 Dec, 03:45",
+   "arrive_txt": "28 Dec, 19:40",
+   "flights": [
+    "QR501",
+    "QR701",
+    "QR2947"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_fd1f119d2acd4546&offer=wo_f364558e851a&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 85,
+   "us_connection_ok": false,
+   "max_layover_min": 205,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "danger",
+     "text": "Tight US entry connection at JFK (1h 25m)"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 87847,
+   "page_price": null,
+   "score": 112847,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+20,000 too-tight US entry connection"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
   "DEL|2026-12-31": {
    "id": "wo_0414174808c6|DEL|2026-12-31",
    "offer_id": "wo_0414174808c6",
@@ -15330,94 +15714,6 @@
    ],
    "eligible_best": false,
    "eligible_soft": false
-  },
-  "HYD|2026-12-28": {
-   "id": "wo_5b5b33fafe1b|HYD|2026-12-28",
-   "offer_id": "wo_5b5b33fafe1b",
-   "search_id": "ws_6fec30d6c042465f",
-   "price": 94855,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-28",
-   "airline": "Qatar Airways",
-   "duration_min": 1838,
-   "duration": "30h 38m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 220
-    },
-    {
-     "code": "JFK",
-     "layover_min": 330
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-28T03:35:00",
-   "arrive": "2026-12-28T23:43:00",
-   "depart_txt": "28 Dec, 03:35",
-   "arrive_txt": "28 Dec, 23:43",
-   "flights": [
-    "QR4775",
-    "QR701",
-    "QR7953"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_6fec30d6c042465f&offer=wo_5b5b33fafe1b&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 330,
-   "us_connection_ok": true,
-   "max_layover_min": 330,
-   "bags_included": 2,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "HYD",
-    "DOH",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR701",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +32m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 10,
-     "delayed_of": 14,
-     "avg_delay": "+32",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 13 min late, arrives about 18 min late, none cancelled",
-   "flags": [
-    {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+32m avg arrival)"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
-    }
-   ],
-   "checked_at": "2026-12-18T19:19:43Z",
-   "search_price": 94855,
-   "page_price": 94855,
-   "score": 99855,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": true,
-   "eligible_soft": true
   },
   "BOM|2026-12-27": {
    "id": "wo_918423d00b37|BOM|2026-12-27",
@@ -18614,11 +18910,18 @@
    "cheapest_price": 78762,
    "watch": "HYD to RDU 2026-12-28, one way",
    "watch_price": 88166
+  },
+  {
+   "at": "2026-12-23T18:01:45Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "CCU to RDU 2026-12-27, one way",
+   "watch_price": 96993
   }
  ],
  "counts": {
   "offers": 691,
-  "under_budget": 72,
-  "best_eligible": 6
+  "under_budget": 85,
+  "best_eligible": 5
  }
 }
