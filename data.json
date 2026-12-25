@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T03:01:31Z",
-  "generated_ts": 1798167691,
-  "next_check": "2026-12-25T06:00:00Z",
+  "generated_at": "2026-12-25T06:02:21Z",
+  "generated_ts": 1798178541,
+  "next_check": "2026-12-25T09:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -21,7 +21,7 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 60.0,
+  "credits": 56.0,
   "searches_24h": 3,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
@@ -30,10 +30,10 @@
     "date": "2026-12-28",
     "watch_id": "pw_f64831f4e5e7209d",
     "first_reading": 99040,
-    "latest_price": 81859,
+    "latest_price": 99339,
     "min_seen": 81859,
-    "checked": "2026-12-24 00:01 UTC",
-    "change": -17181.0,
+    "checked": "2026-12-25 06:01 UTC",
+    "change": 299.0,
     "target": null
    },
    {
@@ -140,22 +140,6 @@
   "deals_alerted": [],
   "last_scan_events": [
    {
-    "at": "2026-12-24T06:01:01Z",
-    "origin": "DEL",
-    "date": "2026-12-28",
-    "price": 86475,
-    "change": 325.0,
-    "note": "read"
-   },
-   {
-    "at": "2026-12-24T09:01:00Z",
-    "origin": "DEL",
-    "date": "2026-12-29",
-    "price": 90438,
-    "change": 2580.0,
-    "note": "read"
-   },
-   {
     "at": "2026-12-24T12:01:00Z",
     "origin": "DEL",
     "date": "2026-12-30",
@@ -214,6 +198,20 @@
     "price": 86350,
     "change": -2412.0,
     "note": "read"
+   },
+   {
+    "at": "2026-12-25T06:01:01Z",
+    "origin": "BLR",
+    "date": "2026-12-28",
+    "price": 99339,
+    "change": 299.0,
+    "note": "read"
+   },
+   {
+    "at": "2026-12-25T06:01:01Z",
+    "origin": "CCU",
+    "date": "2026-12-27",
+    "note": "fresh search ok"
    }
   ]
  },
@@ -516,50 +514,50 @@
    "eligible_soft": true
   },
   "best_preferred_city": {
-   "id": "wo_bedd7cad697e|CCU|2026-12-27",
-   "offer_id": "wo_bedd7cad697e",
-   "search_id": "ws_975271cfae014c35",
-   "price": 98978,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 1862,
-   "duration": "31h 02m",
+   "id": "wo_149af2ae880e|DEL|2026-12-29",
+   "offer_id": "wo_149af2ae880e",
+   "search_id": "ws_eb3242c624c74e2f",
+   "price": 99859,
+   "origin": "DEL",
+   "origin_city": "Delhi",
+   "date": "2026-12-29",
+   "airline": "Japan Airlines",
+   "duration_min": 1826,
+   "duration": "30h 26m",
    "stops": [
     {
-     "code": "DOH",
-     "layover_min": 160
+     "code": "HND",
+     "layover_min": 400
     },
     {
-     "code": "JFK",
-     "layover_min": 355
+     "code": "ORD",
+     "layover_min": 150
     }
    ],
    "n_stops": 2,
-   "depart": "2026-12-27T03:25:00",
-   "arrive": "2026-12-27T23:57:00",
-   "depart_txt": "27 Dec, 03:25",
-   "arrive_txt": "27 Dec, 23:57",
+   "depart": "2026-12-29T19:55:00",
+   "arrive": "2026-12-30T15:51:00",
+   "depart_txt": "29 Dec, 19:55",
+   "arrive_txt": "30 Dec, 15:51",
    "flights": [
-    "QR541",
-    "QR701",
-    "QR3926"
+    "JL30",
+    "JL10",
+    "JL7414"
    ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_bedd7cad697e&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 355,
-   "us_connection_ok": true,
-   "max_layover_min": 355,
+   "fare": "Economy Special",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_eb3242c624c74e2f&offer=wo_149af2ae880e&cur=INR&via=mcp",
+   "first_us_port": "ORD",
+   "first_us_layover_min": 150,
+   "us_connection_ok": false,
+   "max_layover_min": 400,
    "bags_included": 2,
    "bags_confirmed": true,
    "airport_changes": [],
    "airport_change": false,
    "airport_sequence": [
-    "CCU",
-    "DOH",
-    "JFK",
+    "DEL",
+    "HND",
+    "ORD",
     "RDU"
    ],
    "page_verified": true,
@@ -567,29 +565,29 @@
    "self_transfer": false,
    "reliability": [
     {
-     "flight": "QR701",
+     "flight": "JL30",
      "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +33m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +30m on average, arrives +13m, 0% cancelled. Delayed 15m+ (or worse) on 4 of its last 14 flights.",
      "cancel_pct": 0,
-     "delayed": 10,
+     "delayed": 4,
      "delayed_of": 14,
-     "avg_delay": "+33",
+     "avg_delay": "+13",
      "late": true,
      "disruption": true
     },
     {
-     "flight": "QR3926",
-     "flights": 9,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +37m on average, arrives +25m, 0% cancelled. Delayed 15m+ (or worse) on 4 of its last 9 flights.",
+     "flight": "JL10",
+     "flights": 14,
+     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +55m on average, arrives +44m, 0% cancelled. Delayed 15m+ (or worse) on 6 of its last 14 flights.",
      "cancel_pct": 0,
-     "delayed": 4,
-     "delayed_of": 9,
-     "avg_delay": "+25",
+     "delayed": 6,
+     "delayed_of": 14,
+     "avg_delay": "+44",
      "late": true,
      "disruption": true
     }
    ],
-   "on_time_summary": "departs about 6 min early, arrives about 7 min early, none cancelled",
+   "on_time_summary": "departs about 30 min late, arrives about 13 min late, none cancelled",
    "flags": [
     {
      "level": "good",
@@ -597,18 +595,20 @@
     },
     {
      "level": "warn",
-     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+33m avg arrival) · QR3926 late 15m+ on 4/9 recent flights (+25m avg arrival)"
+     "text": "Borderline US entry connection at ORD (2h 30m)"
     },
     {
      "level": "warn",
-     "text": "Lands 23:57 local — late arrival; book a room / confirm late check-in"
+     "text": "Reliability: JL30 late 15m+ on 4/14 recent flights (+13m avg arrival) · JL10 late 15m+ on 6/14 recent flights (+44m avg arrival)"
     }
    ],
-   "checked_at": "2026-12-18T19:37:48Z",
-   "search_price": 98978,
-   "page_price": 98978,
-   "score": 101978,
-   "score_reasons": [],
+   "checked_at": "2026-12-18T19:38:44Z",
+   "search_price": 99859,
+   "page_price": 99859,
+   "score": 102859,
+   "score_reasons": [
+    "+3,000 borderline US entry connection"
+   ],
    "eligible_best": true,
    "eligible_soft": true
   },
@@ -3018,6 +3018,71 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_2db26f59929f|CCU|2026-12-27",
+   "offer_id": "wo_2db26f59929f",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 97913,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "Qatar Airways",
+   "duration_min": 1851,
+   "duration": "30h 51m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 60
+    },
+    {
+     "code": "BOS",
+     "layover_min": 445
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T03:25:00",
+   "arrive": "2026-12-27T23:46:00",
+   "depart_txt": "27 Dec, 03:25",
+   "arrive_txt": "27 Dec, 23:46",
+   "flights": [
+    "QR541",
+    "QR743",
+    "B6783"
+   ],
+   "fare": "ECLASSIC",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_2db26f59929f&cur=INR&via=mcp",
+   "first_us_port": "BOS",
+   "first_us_layover_min": 445,
+   "us_connection_ok": true,
+   "max_layover_min": 445,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Lands 23:46 local — late arrival; book a room / confirm late check-in"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 97913,
+   "page_price": null,
+   "score": 100913,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_6286709e4b55|BLR|2026-12-28",
    "offer_id": "wo_6286709e4b55",
    "search_id": "ws_53738f66f54a49be",
@@ -3738,103 +3803,6 @@
    ],
    "eligible_best": false,
    "eligible_soft": false
-  },
-  {
-   "id": "wo_bedd7cad697e|CCU|2026-12-27",
-   "offer_id": "wo_bedd7cad697e",
-   "search_id": "ws_975271cfae014c35",
-   "price": 98978,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 1862,
-   "duration": "31h 02m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 160
-    },
-    {
-     "code": "JFK",
-     "layover_min": 355
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T03:25:00",
-   "arrive": "2026-12-27T23:57:00",
-   "depart_txt": "27 Dec, 03:25",
-   "arrive_txt": "27 Dec, 23:57",
-   "flights": [
-    "QR541",
-    "QR701",
-    "QR3926"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_bedd7cad697e&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 355,
-   "us_connection_ok": true,
-   "max_layover_min": 355,
-   "bags_included": 2,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "CCU",
-    "DOH",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR701",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +33m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 10,
-     "delayed_of": 14,
-     "avg_delay": "+33",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "QR3926",
-     "flights": 9,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +37m on average, arrives +25m, 0% cancelled. Delayed 15m+ (or worse) on 4 of its last 9 flights.",
-     "cancel_pct": 0,
-     "delayed": 4,
-     "delayed_of": 9,
-     "avg_delay": "+25",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 6 min early, arrives about 7 min early, none cancelled",
-   "flags": [
-    {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+33m avg arrival) · QR3926 late 15m+ on 4/9 recent flights (+25m avg arrival)"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:57 local — late arrival; book a room / confirm late check-in"
-    }
-   ],
-   "checked_at": "2026-12-18T19:37:48Z",
-   "search_price": 98978,
-   "page_price": 98978,
-   "score": 101978,
-   "score_reasons": [],
-   "eligible_best": true,
-   "eligible_soft": true
   },
   {
    "id": "wo_cc3c71a7c595|DEL|2026-12-29",
@@ -4599,6 +4567,75 @@
    "score_reasons": [
     "+long-layover penalty for 8h 20m stop"
    ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_ec39228eae0d|CCU|2026-12-27",
+   "offer_id": "wo_ec39228eae0d",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 100594,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "Qatar Airways",
+   "duration_min": 1851,
+   "duration": "30h 51m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 60
+    },
+    {
+     "code": "BOS",
+     "layover_min": 445
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T03:25:00",
+   "arrive": "2026-12-27T23:46:00",
+   "depart_txt": "27 Dec, 03:25",
+   "arrive_txt": "27 Dec, 23:46",
+   "flights": [
+    "QR541",
+    "QR743",
+    "QR3828"
+   ],
+   "fare": "Economy Classic",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_ec39228eae0d&cur=INR&via=mcp",
+   "first_us_port": "BOS",
+   "first_us_layover_min": 445,
+   "us_connection_ok": true,
+   "max_layover_min": 445,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹594"
+    },
+    {
+     "level": "warn",
+     "text": "Lands 23:46 local — late arrival; book a room / confirm late check-in"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 100594,
+   "page_price": null,
+   "score": 103594,
+   "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -6076,6 +6113,526 @@
    "score_reasons": [
     "+long-layover penalty for 12h 30m stop"
    ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_9fe12342e0fc|CCU|2026-12-27",
+   "offer_id": "wo_9fe12342e0fc",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 101874,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "Air France",
+   "duration_min": 1755,
+   "duration": "29h 15m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 275
+    },
+    {
+     "code": "CDG",
+     "layover_min": 140
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T21:30:00",
+   "arrive": "2026-12-28T16:15:00",
+   "depart_txt": "27 Dec, 21:30",
+   "arrive_txt": "28 Dec, 16:15",
+   "flights": [
+    "AF6051",
+    "AF207",
+    "AF74"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_9fe12342e0fc&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 275,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,874"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101874,
+   "page_price": null,
+   "score": 104874,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_579e876c8ceb|CCU|2026-12-27",
+   "offer_id": "wo_579e876c8ceb",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 101874,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "Air France",
+   "duration_min": 1910,
+   "duration": "31h 50m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 240
+    },
+    {
+     "code": "CDG",
+     "layover_min": 325
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T18:55:00",
+   "arrive": "2026-12-28T16:15:00",
+   "depart_txt": "27 Dec, 18:55",
+   "arrive_txt": "28 Dec, 16:15",
+   "flights": [
+    "AF3354",
+    "AF217",
+    "AF74"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_579e876c8ceb&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 325,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,874"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101874,
+   "page_price": null,
+   "score": 104874,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_da9cf1271518|CCU|2026-12-27",
+   "offer_id": "wo_da9cf1271518",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 101987,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "KLM",
+   "duration_min": 1700,
+   "duration": "28h 20m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 250
+    },
+    {
+     "code": "CDG",
+     "layover_min": 170
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T22:25:00",
+   "arrive": "2026-12-28T16:15:00",
+   "depart_txt": "27 Dec, 22:25",
+   "arrive_txt": "28 Dec, 16:15",
+   "flights": [
+    "KL4337",
+    "KL3606",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_da9cf1271518&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 250,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,987"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101987,
+   "page_price": null,
+   "score": 104987,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_a189b1fc4094|CCU|2026-12-27",
+   "offer_id": "wo_a189b1fc4094",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 101987,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "KLM",
+   "duration_min": 1755,
+   "duration": "29h 15m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 275
+    },
+    {
+     "code": "CDG",
+     "layover_min": 140
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T21:30:00",
+   "arrive": "2026-12-28T16:15:00",
+   "depart_txt": "27 Dec, 21:30",
+   "arrive_txt": "28 Dec, 16:15",
+   "flights": [
+    "KL4708",
+    "KL2465",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_a189b1fc4094&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 275,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,987"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101987,
+   "page_price": null,
+   "score": 104987,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_918ea2d6ddd8|CCU|2026-12-27",
+   "offer_id": "wo_918ea2d6ddd8",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 101987,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "KLM",
+   "duration_min": 1780,
+   "duration": "29h 40m",
+   "stops": [
+    {
+     "code": "BLR",
+     "layover_min": 275
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T21:05:00",
+   "arrive": "2026-12-28T16:15:00",
+   "depart_txt": "27 Dec, 21:05",
+   "arrive_txt": "28 Dec, 16:15",
+   "flights": [
+    "KL4381",
+    "KL2289",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_918ea2d6ddd8&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 275,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,987"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101987,
+   "page_price": null,
+   "score": 104987,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_a4548e5e33c2|CCU|2026-12-27",
+   "offer_id": "wo_a4548e5e33c2",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 101987,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "KLM",
+   "duration_min": 1830,
+   "duration": "30h 30m",
+   "stops": [
+    {
+     "code": "DEL",
+     "layover_min": 385
+    },
+    {
+     "code": "CDG",
+     "layover_min": 170
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T20:15:00",
+   "arrive": "2026-12-28T16:15:00",
+   "depart_txt": "27 Dec, 20:15",
+   "arrive_txt": "28 Dec, 16:15",
+   "flights": [
+    "KL4339",
+    "KL3606",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_a4548e5e33c2&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 385,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,987"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101987,
+   "page_price": null,
+   "score": 104987,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_b253c06f35c9|CCU|2026-12-27",
+   "offer_id": "wo_b253c06f35c9",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 101987,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "KLM",
+   "duration_min": 1910,
+   "duration": "31h 50m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 240
+    },
+    {
+     "code": "CDG",
+     "layover_min": 325
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T18:55:00",
+   "arrive": "2026-12-28T16:15:00",
+   "depart_txt": "27 Dec, 18:55",
+   "arrive_txt": "28 Dec, 16:15",
+   "flights": [
+    "KL4383",
+    "KL2165",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_b253c06f35c9&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 325,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,987"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101987,
+   "page_price": null,
+   "score": 104987,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_1b7e0211ca7b|CCU|2026-12-27",
+   "offer_id": "wo_1b7e0211ca7b",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 101987,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "KLM",
+   "duration_min": 1895,
+   "duration": "31h 35m",
+   "stops": [
+    {
+     "code": "BLR",
+     "layover_min": 395
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T19:10:00",
+   "arrive": "2026-12-28T16:15:00",
+   "depart_txt": "27 Dec, 19:10",
+   "arrive_txt": "28 Dec, 16:15",
+   "flights": [
+    "KL4485",
+    "KL2289",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_1b7e0211ca7b&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 395,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,987"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101987,
+   "page_price": null,
+   "score": 104987,
+   "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -7848,75 +8405,6 @@
    "eligible_soft": true
   },
   {
-   "id": "wo_e24026e53303|CCU|2026-12-27",
-   "offer_id": "wo_e24026e53303",
-   "search_id": "ws_975271cfae014c35",
-   "price": 103763,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 1862,
-   "duration": "31h 02m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 160
-    },
-    {
-     "code": "JFK",
-     "layover_min": 355
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T03:25:00",
-   "arrive": "2026-12-27T23:57:00",
-   "depart_txt": "27 Dec, 03:25",
-   "arrive_txt": "27 Dec, 23:57",
-   "flights": [
-    "QR541",
-    "QR701",
-    "B61185"
-   ],
-   "fare": "ECLASSIC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_e24026e53303&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 355,
-   "us_connection_ok": true,
-   "max_layover_min": 355,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹3,763"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:57 local — late arrival; book a room / confirm late check-in"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 103763,
-   "page_price": null,
-   "score": 106763,
-   "score_reasons": [],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
    "id": "wo_f6b55704aaee|DEL|2026-12-31",
    "offer_id": "wo_f6b55704aaee",
    "search_id": "ws_22ec1347a3244218",
@@ -9269,71 +9757,6 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_8b8708a7ffad|CCU|2026-12-27",
-   "offer_id": "wo_8b8708a7ffad",
-   "search_id": "ws_975271cfae014c35",
-   "price": 105828,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "Air India",
-   "duration_min": 1665,
-   "duration": "27h 45m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 185
-    },
-    {
-     "code": "CDG",
-     "layover_min": 140
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T23:00:00",
-   "arrive": "2026-12-28T16:15:00",
-   "depart_txt": "27 Dec, 23:00",
-   "arrive_txt": "28 Dec, 16:15",
-   "flights": [
-    "AI2410",
-    "AF207",
-    "AF74"
-   ],
-   "fare": "LIGHTBAG",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_8b8708a7ffad&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 185,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹5,828"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 105828,
-   "page_price": null,
-   "score": 108828,
-   "score_reasons": [],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
    "id": "wo_ae0b5d9e4580|CCU|2026-12-28",
    "offer_id": "wo_ae0b5d9e4580",
    "search_id": "ws_f0ca9167d4894876",
@@ -9548,75 +9971,6 @@
    "score_reasons": [
     "+4,000 other-city preference penalty"
    ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_da6f59b6cb94|CCU|2026-12-27",
-   "offer_id": "wo_da6f59b6cb94",
-   "search_id": "ws_975271cfae014c35",
-   "price": 106286,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 1851,
-   "duration": "30h 51m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 60
-    },
-    {
-     "code": "BOS",
-     "layover_min": 460
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T03:25:00",
-   "arrive": "2026-12-27T23:46:00",
-   "depart_txt": "27 Dec, 03:25",
-   "arrive_txt": "27 Dec, 23:46",
-   "flights": [
-    "QR541",
-    "QR743",
-    "B6783"
-   ],
-   "fare": "ECLASSIC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_da6f59b6cb94&cur=INR&via=mcp",
-   "first_us_port": "BOS",
-   "first_us_layover_min": 460,
-   "us_connection_ok": true,
-   "max_layover_min": 460,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹6,286"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:46 local — late arrival; book a room / confirm late check-in"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 106286,
-   "page_price": null,
-   "score": 109286,
-   "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -11494,473 +11848,6 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_9997c382379b|DEL|2026-12-29",
-   "offer_id": "wo_9997c382379b",
-   "search_id": "ws_eb3242c624c74e2f",
-   "price": 100792,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-29",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1295,
-   "duration": "21h 35m",
-   "stops": [
-    {
-     "code": "CDG",
-     "layover_min": 170
-    }
-   ],
-   "n_stops": 1,
-   "depart": "2026-12-29T05:10:00",
-   "arrive": "2026-12-29T16:15:00",
-   "depart_txt": "29 Dec, 05:10",
-   "arrive_txt": "29 Dec, 16:15",
-   "flights": [
-    "KL3606",
-    "KL2396"
-   ],
-   "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_eb3242c624c74e2f&offer=wo_9997c382379b&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 170,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "KL3606",
-     "flights": 13,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +44m on average, arrives +50m, 0% cancelled. Delayed 15m+ (or worse) on 3 of its last 13 flights.",
-     "cancel_pct": 0,
-     "delayed": 3,
-     "delayed_of": 13,
-     "avg_delay": "+50",
-     "late": true,
-     "disruption": true
-    },
-    {
-     "flight": "KL2396",
-     "flights": 12,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +21m on average, arrives +24m, 0% cancelled. Delayed 15m+ (or worse) on 7 of its last 12 flights.",
-     "cancel_pct": 0,
-     "delayed": 7,
-     "delayed_of": 12,
-     "avg_delay": "+24",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 44 min late, arrives about 50 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹792"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: KL3606 late 15m+ on 3/13 recent flights (+50m avg arrival) · KL2396 late 15m+ on 7/12 recent flights (+24m avg arrival)"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": "2026-12-18T19:49:48Z",
-   "search_price": 100792,
-   "page_price": null,
-   "score": 111792,
-   "score_reasons": [
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_5fe2d9646b4e|DEL|2026-12-30",
-   "offer_id": "wo_5fe2d9646b4e",
-   "search_id": "ws_fdbe3ee6b17843fa",
-   "price": 107254,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-30",
-   "airline": "American Airlines",
-   "duration_min": 2068,
-   "duration": "34h 28m",
-   "stops": [
-    {
-     "code": "JFK",
-     "layover_min": 675
-    },
-    {
-     "code": "CLT",
-     "layover_min": 199
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-30T23:55:00",
-   "arrive": "2026-12-31T23:53:00",
-   "depart_txt": "30 Dec, 23:55",
-   "arrive_txt": "31 Dec, 23:53",
-   "flights": [
-    "AA293",
-    "AA1084",
-    "AA1481"
-   ],
-   "fare": "MAIN",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_fdbe3ee6b17843fa&offer=wo_5fe2d9646b4e&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 675,
-   "us_connection_ok": true,
-   "max_layover_min": 675,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹7,254"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 11h 15m"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:53 local — late arrival; book a room / confirm late check-in"
-    },
-    {
-     "level": "warn",
-     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 107254,
-   "page_price": null,
-   "score": 112129,
-   "score_reasons": [
-    "+long-layover penalty for 11h 15m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_4db3d9402a3e|BLR|2026-12-27",
-   "offer_id": "wo_4db3d9402a3e",
-   "search_id": "ws_7f21c2808a0c42c1",
-   "price": 102175,
-   "origin": "BLR",
-   "origin_city": "Bengaluru",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 2243,
-   "duration": "37h 23m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 620
-    },
-    {
-     "code": "JFK",
-     "layover_min": 330
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T20:50:00",
-   "arrive": "2026-12-28T23:43:00",
-   "depart_txt": "27 Dec, 20:50",
-   "arrive_txt": "28 Dec, 23:43",
-   "flights": [
-    "QR4787",
-    "QR701",
-    "QR7953"
-   ],
-   "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_7f21c2808a0c42c1&offer=wo_4db3d9402a3e&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 330,
-   "us_connection_ok": true,
-   "max_layover_min": 620,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,175"
-    },
-    {
-     "level": "warn",
-     "text": "37h 23m — over 35h"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 10h 20m"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 102175,
-   "page_price": null,
-   "score": 112250,
-   "score_reasons": [
-    "+3,575 for 2.4h beyond 35h",
-    "+long-layover penalty for 10h 20m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_b0a47bdcad98|CCU|2026-12-29",
-   "offer_id": "wo_b0a47bdcad98",
-   "search_id": "ws_09182889de414c10",
-   "price": 112293,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-29",
-   "airline": "American Airlines",
-   "duration_min": 1689,
-   "duration": "28h 09m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 185
-    },
-    {
-     "code": "JFK",
-     "layover_min": 206
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T18:20:00",
-   "arrive": "2026-12-30T11:59:00",
-   "depart_txt": "29 Dec, 18:20",
-   "arrive_txt": "30 Dec, 11:59",
-   "flights": [
-    "AA9172",
-    "AA293",
-    "AA4378"
-   ],
-   "fare": "Main Cabin",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_09182889de414c10&offer=wo_b0a47bdcad98&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 206,
-   "us_connection_ok": true,
-   "max_layover_min": 206,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹12,293"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 112293,
-   "page_price": null,
-   "score": 112293,
-   "score_reasons": [],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_e3813c7b8f68|DEL|2026-12-29",
-   "offer_id": "wo_e3813c7b8f68",
-   "search_id": "ws_eb3242c624c74e2f",
-   "price": 101421,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-29",
-   "airline": "Lufthansa",
-   "duration_min": 1725,
-   "duration": "28h 45m",
-   "stops": [
-    {
-     "code": "FCO",
-     "layover_min": 135
-    },
-    {
-     "code": "EWR",
-     "layover_min": 362
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T03:45:00",
-   "arrive": "2026-12-29T22:00:00",
-   "depart_txt": "29 Dec, 03:45",
-   "arrive_txt": "29 Dec, 22:00",
-   "flights": [
-    "LH5227",
-    "LH7617",
-    "LH7710"
-   ],
-   "fare": "NDC-Economy Comfort",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_eb3242c624c74e2f&offer=wo_e3813c7b8f68&cur=INR&via=mcp",
-   "first_us_port": "EWR",
-   "first_us_layover_min": 362,
-   "us_connection_ok": true,
-   "max_layover_min": 362,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": "departs about 8 min late, arrives about 8 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹1,421"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 22:00 local — late arrival; book a room / confirm late check-in"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": "2026-12-18T19:51:20Z",
-   "search_price": 101421,
-   "page_price": null,
-   "score": 112421,
-   "score_reasons": [
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_36a6ade049c2|DEL|2026-12-29",
-   "offer_id": "wo_36a6ade049c2",
-   "search_id": "ws_eb3242c624c74e2f",
-   "price": 101421,
-   "origin": "DEL",
-   "origin_city": "Delhi",
-   "date": "2026-12-29",
-   "airline": "Lufthansa",
-   "duration_min": 1829,
-   "duration": "30h 29m",
-   "stops": [
-    {
-     "code": "FCO",
-     "layover_min": 165
-    },
-    {
-     "code": "IAD",
-     "layover_min": 421
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T03:45:00",
-   "arrive": "2026-12-29T23:44:00",
-   "depart_txt": "29 Dec, 03:45",
-   "arrive_txt": "29 Dec, 23:44",
-   "flights": [
-    "LH5227",
-    "LH9362",
-    "LH9176"
-   ],
-   "fare": "NDC-Economy Comfort",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_eb3242c624c74e2f&offer=wo_36a6ade049c2&cur=INR&via=mcp",
-   "first_us_port": "IAD",
-   "first_us_layover_min": 421,
-   "us_connection_ok": true,
-   "max_layover_min": 421,
-   "bags_included": 1,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": "departs about 8 min late, arrives about 8 min late, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹1,421"
-    },
-    {
-     "level": "warn",
-     "text": "Only 1 checked bag included"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:44 local — late arrival; book a room / confirm late check-in"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": "2026-12-18T19:51:31Z",
-   "search_price": 101421,
-   "page_price": null,
-   "score": 112421,
-   "score_reasons": [
-    "+11,000 estimated second checked bag"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
    "id": "wo_f364558e851a|HYD|2026-12-28",
    "offer_id": "wo_f364558e851a",
    "search_id": "ws_fd1f119d2acd4546",
@@ -12369,6 +12256,78 @@
    "score_reasons": [
     "+10,925 for 7.3h beyond 35h",
     "+long-layover penalty for 22h 35m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_eef69788fd3d|CCU|2026-12-27",
+   "offer_id": "wo_eef69788fd3d",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 97913,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "Qatar Airways",
+   "duration_min": 2498,
+   "duration": "41h 38m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 60
+    },
+    {
+     "code": "BOS",
+     "layover_min": 1090
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T03:25:00",
+   "arrive": "2026-12-28T10:33:00",
+   "depart_txt": "27 Dec, 03:25",
+   "arrive_txt": "28 Dec, 10:33",
+   "flights": [
+    "QR541",
+    "QR743",
+    "B61883"
+   ],
+   "fare": "ECLASSIC",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_eef69788fd3d&cur=INR&via=mcp",
+   "first_us_port": "BOS",
+   "first_us_layover_min": 1090,
+   "us_connection_ok": true,
+   "max_layover_min": 1090,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "41h 38m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 18h 10m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 97913,
+   "page_price": null,
+   "score": 116863,
+   "score_reasons": [
+    "+9,950 for 6.6h beyond 35h",
+    "+long-layover penalty for 18h 10m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -13617,10 +13576,10 @@
    "eligible_soft": false
   },
   {
-   "id": "wo_dbc858aa79ad|CCU|2026-12-27",
-   "offer_id": "wo_dbc858aa79ad",
-   "search_id": "ws_975271cfae014c35",
-   "price": 99238,
+   "id": "wo_970255990bdb|CCU|2026-12-27",
+   "offer_id": "wo_970255990bdb",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 98604,
    "origin": "CCU",
    "origin_city": "Kolkata",
    "date": "2026-12-27",
@@ -13648,60 +13607,39 @@
     "QR3938"
    ],
    "fare": "",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_dbc858aa79ad&cur=INR&via=mcp",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_970255990bdb&cur=INR&via=mcp",
    "first_us_port": "JFK",
    "first_us_layover_min": 529,
    "us_connection_ok": true,
    "max_layover_min": 1125,
-   "bags_included": 2,
-   "bags_confirmed": true,
+   "bags_included": null,
+   "bags_confirmed": false,
    "airport_changes": [],
    "airport_change": false,
-   "airport_sequence": [
-    "CCU",
-    "DOH",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
    "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR703",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +16m on average, arrives +23m, 0% cancelled. Delayed 15m+ (or worse) on 9 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 9,
-     "delayed_of": 14,
-     "avg_delay": "+23",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 6 min early, arrives about 7 min early, none cancelled",
+   "reliability": [],
+   "on_time_summary": null,
    "flags": [
     {
      "level": "warn",
      "text": "50h 00m — over 35h"
     },
     {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
      "level": "warn",
      "text": "Long layover 18h 45m"
     },
     {
-     "level": "warn",
-     "text": "Reliability: QR703 late 15m+ on 9/14 recent flights (+23m avg arrival)"
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": "2026-12-18T19:37:54Z",
-   "search_price": 99238,
-   "page_price": 99238,
-   "score": 130738,
+   "checked_at": null,
+   "search_price": 98604,
+   "page_price": null,
+   "score": 130104,
    "score_reasons": [
     "+22,500 for 15.0h beyond 35h",
     "+long-layover penalty for 18h 45m stop"
@@ -13883,6 +13821,78 @@
    ],
    "eligible_best": false,
    "eligible_soft": true
+  },
+  {
+   "id": "wo_a13675ce78b1|CCU|2026-12-27",
+   "offer_id": "wo_a13675ce78b1",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 98604,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "Qatar Airways",
+   "duration_min": 3045,
+   "duration": "50h 45m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 1125
+    },
+    {
+     "code": "JFK",
+     "layover_min": 560
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T03:25:00",
+   "arrive": "2026-12-28T19:40:00",
+   "depart_txt": "27 Dec, 03:25",
+   "arrive_txt": "28 Dec, 19:40",
+   "flights": [
+    "QR541",
+    "QR703",
+    "QR2947"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_a13675ce78b1&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 560,
+   "us_connection_ok": true,
+   "max_layover_min": 1125,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "50h 45m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 18h 45m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 98604,
+   "page_price": null,
+   "score": 131229,
+   "score_reasons": [
+    "+23,625 for 15.8h beyond 35h",
+    "+long-layover penalty for 18h 45m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
   },
   {
    "id": "wo_a75f53623f4e|BOM|2026-12-28",
@@ -14150,103 +14160,6 @@
     "+4,000 other-city preference penalty",
     "+28,575 for 19.1h beyond 35h",
     "+long-layover penalty for 20h 00m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_c7f6f611ffdb|CCU|2026-12-27",
-   "offer_id": "wo_c7f6f611ffdb",
-   "search_id": "ws_975271cfae014c35",
-   "price": 94790,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 3288,
-   "duration": "54h 48m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 1125
-    },
-    {
-     "code": "JFK",
-     "layover_min": 805
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T03:25:00",
-   "arrive": "2026-12-28T23:43:00",
-   "depart_txt": "27 Dec, 03:25",
-   "arrive_txt": "28 Dec, 23:43",
-   "flights": [
-    "QR541",
-    "QR703",
-    "QR7953"
-   ],
-   "fare": "ECLASSIC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_c7f6f611ffdb&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 805,
-   "us_connection_ok": true,
-   "max_layover_min": 1125,
-   "bags_included": 2,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [
-    "CCU",
-    "DOH",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR703",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +16m on average, arrives +23m, 0% cancelled. Delayed 15m+ (or worse) on 9 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 9,
-     "delayed_of": 14,
-     "avg_delay": "+23",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 7 min early, arrives about 7 min early, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "54h 48m — over 35h"
-    },
-    {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 18h 45m"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: QR703 late 15m+ on 9/14 recent flights (+23m avg arrival)"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
-    }
-   ],
-   "checked_at": "2026-12-18T19:19:36Z",
-   "search_price": 94790,
-   "page_price": 94790,
-   "score": 133490,
-   "score_reasons": [
-    "+29,700 for 19.8h beyond 35h",
-    "+long-layover penalty for 18h 45m stop"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -14596,6 +14509,83 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_dd3b8a6fb3f0|CCU|2026-12-27",
+   "offer_id": "wo_dd3b8a6fb3f0",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 98604,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2026-12-27",
+   "airline": "Qatar Airways",
+   "duration_min": 2584,
+   "duration": "43h 04m",
+   "stops": [
+    {
+     "code": "DOH",
+     "layover_min": 1125
+    },
+    {
+     "code": "JFK",
+     "layover_min": 90
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-27T03:25:00",
+   "arrive": "2026-12-28T11:59:00",
+   "depart_txt": "27 Dec, 03:25",
+   "arrive_txt": "28 Dec, 11:59",
+   "flights": [
+    "QR541",
+    "QR703",
+    "QR9434"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_dd3b8a6fb3f0&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 90,
+   "us_connection_ok": false,
+   "max_layover_min": 1125,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "43h 04m — over 35h"
+    },
+    {
+     "level": "danger",
+     "text": "Tight US entry connection at JFK (1h 30m)"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 18h 45m"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 98604,
+   "page_price": null,
+   "score": 139704,
+   "score_reasons": [
+    "+12,100 for 8.1h beyond 35h",
+    "+long-layover penalty for 18h 45m stop",
+    "+20,000 too-tight US entry connection"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_5432ced1878f|DEL|2026-12-29",
    "offer_id": "wo_5432ced1878f",
    "search_id": "ws_eb3242c624c74e2f",
@@ -14686,107 +14676,6 @@
    "score": 148710,
    "score_reasons": [
     "+11,000 estimated second checked bag",
-    "+50,000 airport change"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_45e125d6235c|CCU|2026-12-27",
-   "offer_id": "wo_45e125d6235c",
-   "search_id": "ws_975271cfae014c35",
-   "price": 95077,
-   "origin": "CCU",
-   "origin_city": "Kolkata",
-   "date": "2026-12-27",
-   "airline": "Qatar Airways",
-   "duration_min": 2386,
-   "duration": "39h 46m",
-   "stops": [
-    {
-     "code": "DOH",
-     "layover_min": 160
-    },
-    {
-     "code": "JFK",
-     "layover_min": 894
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T03:25:00",
-   "arrive": "2026-12-28T08:41:00",
-   "depart_txt": "27 Dec, 03:25",
-   "arrive_txt": "28 Dec, 08:41",
-   "flights": [
-    "QR541",
-    "QR701",
-    "AA3271"
-   ],
-   "fare": "ECLASSIC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_45e125d6235c&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 894,
-   "us_connection_ok": true,
-   "max_layover_min": 894,
-   "bags_included": 2,
-   "bags_confirmed": true,
-   "airport_changes": [
-    "JFK → LGA"
-   ],
-   "airport_change": true,
-   "airport_sequence": [
-    "CCU",
-    "DOH",
-    "JFK",
-    "LGA",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR701",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +20m on average, arrives +32m, 0% cancelled. Delayed 15m+ (or worse) on 10 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 10,
-     "delayed_of": 14,
-     "avg_delay": "+32",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 6 min early, arrives about 7 min early, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "39h 46m — over 35h"
-    },
-    {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "danger",
-     "text": "Airport change: JFK → LGA"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 14h 54m"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: QR701 late 15m+ on 10/14 recent flights (+32m avg arrival)"
-    }
-   ],
-   "checked_at": "2026-12-18T19:19:49Z",
-   "search_price": 95077,
-   "page_price": 95077,
-   "score": 161227,
-   "score_reasons": [
-    "+7,150 for 4.8h beyond 35h",
-    "+long-layover penalty for 14h 54m stop",
     "+50,000 airport change"
    ],
    "eligible_best": false,
@@ -15622,99 +15511,67 @@
    "eligible_soft": false
   },
   "CCU|2026-12-27": {
-   "id": "wo_c7f6f611ffdb|CCU|2026-12-27",
-   "offer_id": "wo_c7f6f611ffdb",
-   "search_id": "ws_975271cfae014c35",
-   "price": 94790,
+   "id": "wo_2db26f59929f|CCU|2026-12-27",
+   "offer_id": "wo_2db26f59929f",
+   "search_id": "ws_ad9220e97c50476c",
+   "price": 97913,
    "origin": "CCU",
    "origin_city": "Kolkata",
    "date": "2026-12-27",
    "airline": "Qatar Airways",
-   "duration_min": 3288,
-   "duration": "54h 48m",
+   "duration_min": 1851,
+   "duration": "30h 51m",
    "stops": [
     {
      "code": "DOH",
-     "layover_min": 1125
+     "layover_min": 60
     },
     {
-     "code": "JFK",
-     "layover_min": 805
+     "code": "BOS",
+     "layover_min": 445
     }
    ],
    "n_stops": 2,
    "depart": "2026-12-27T03:25:00",
-   "arrive": "2026-12-28T23:43:00",
+   "arrive": "2026-12-27T23:46:00",
    "depart_txt": "27 Dec, 03:25",
-   "arrive_txt": "28 Dec, 23:43",
+   "arrive_txt": "27 Dec, 23:46",
    "flights": [
     "QR541",
-    "QR703",
-    "QR7953"
+    "QR743",
+    "B6783"
    ],
    "fare": "ECLASSIC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_975271cfae014c35&offer=wo_c7f6f611ffdb&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 805,
+   "link": "https://letsfg.co/en?stage=results&sid=ws_ad9220e97c50476c&offer=wo_2db26f59929f&cur=INR&via=mcp",
+   "first_us_port": "BOS",
+   "first_us_layover_min": 445,
    "us_connection_ok": true,
-   "max_layover_min": 1125,
-   "bags_included": 2,
-   "bags_confirmed": true,
+   "max_layover_min": 445,
+   "bags_included": null,
+   "bags_confirmed": false,
    "airport_changes": [],
    "airport_change": false,
-   "airport_sequence": [
-    "CCU",
-    "DOH",
-    "JFK",
-    "RDU"
-   ],
-   "page_verified": true,
-   "details_verified": true,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
    "self_transfer": false,
-   "reliability": [
-    {
-     "flight": "QR703",
-     "flights": 14,
-     "text": "This flight has a real history of disruption, cancellations, diversions, or significant delays. Departs +16m on average, arrives +23m, 0% cancelled. Delayed 15m+ (or worse) on 9 of its last 14 flights.",
-     "cancel_pct": 0,
-     "delayed": 9,
-     "delayed_of": 14,
-     "avg_delay": "+23",
-     "late": true,
-     "disruption": true
-    }
-   ],
-   "on_time_summary": "departs about 7 min early, arrives about 7 min early, none cancelled",
+   "reliability": [],
+   "on_time_summary": null,
    "flags": [
     {
      "level": "warn",
-     "text": "54h 48m — over 35h"
+     "text": "Lands 23:46 local — late arrival; book a room / confirm late check-in"
     },
     {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 18h 45m"
-    },
-    {
-     "level": "warn",
-     "text": "Reliability: QR703 late 15m+ on 9/14 recent flights (+23m avg arrival)"
-    },
-    {
-     "level": "warn",
-     "text": "Lands 23:43 local — late arrival; book a room / confirm late check-in"
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
     }
    ],
-   "checked_at": "2026-12-18T19:19:36Z",
-   "search_price": 94790,
-   "page_price": 94790,
-   "score": 133490,
-   "score_reasons": [
-    "+29,700 for 19.8h beyond 35h",
-    "+long-layover penalty for 18h 45m stop"
-   ],
+   "checked_at": null,
+   "search_price": 97913,
+   "page_price": null,
+   "score": 100913,
+   "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -18712,11 +18569,18 @@
    "cheapest_price": 78762,
    "watch": "BOM to RDU 2026-12-27, one way",
    "watch_price": 86350
+  },
+  {
+   "at": "2026-12-25T06:02:21Z",
+   "best_price": 91876,
+   "cheapest_price": 78762,
+   "watch": "BLR to RDU 2026-12-28, one way",
+   "watch_price": 99339
   }
  ],
  "counts": {
   "offers": 707,
-  "under_budget": 95,
-  "best_eligible": 5
+  "under_budget": 96,
+  "best_eligible": 4
  }
 }
