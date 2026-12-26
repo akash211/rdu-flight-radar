@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T12:01:00Z",
-  "generated_ts": 1798286460,
-  "next_check": "2026-12-26T15:00:00Z",
+  "generated_at": "2026-12-26T15:01:09Z",
+  "generated_ts": 1798297269,
+  "next_check": "2026-12-26T18:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -29,8 +29,8 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 60.0,
-  "searches_24h": 4,
+  "credits": 56.0,
+  "searches_24h": 5,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
    {
@@ -148,22 +148,6 @@
   "deals_alerted": [],
   "last_scan_events": [
    {
-    "at": "2026-12-25T18:01:00Z",
-    "origin": "DEL",
-    "date": "2026-12-30",
-    "price": 101146,
-    "change": -325.0,
-    "note": "read"
-   },
-   {
-    "at": "2026-12-25T21:19:08Z",
-    "origin": "DEL",
-    "date": "2026-12-31",
-    "price": 90011,
-    "change": -26207.0,
-    "note": "read"
-   },
-   {
     "at": "2026-12-25T21:19:27Z",
     "origin": "HYD",
     "date": "2026-12-27",
@@ -222,6 +206,20 @@
     "price": 92571,
     "change": 13553.0,
     "note": "read"
+   },
+   {
+    "at": "2026-12-26T15:00:25Z",
+    "origin": "DEL",
+    "date": "2026-12-28",
+    "price": 85537,
+    "change": -613.0,
+    "note": "read"
+   },
+   {
+    "at": "2026-12-26T15:00:25Z",
+    "origin": "BLR",
+    "date": "2026-12-31",
+    "note": "fresh search ok"
    }
   ]
  },
@@ -2554,6 +2552,75 @@
    "search_price": 90865,
    "page_price": null,
    "score": 93865,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_29856cf4175b|BLR|2026-12-31",
+   "offer_id": "wo_29856cf4175b",
+   "search_id": "ws_66dda93ae7ea44bf",
+   "price": 90933,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2026-12-31",
+   "airline": "Japan Airlines",
+   "duration_min": 1846,
+   "duration": "30h 46m",
+   "stops": [
+    {
+     "code": "NRT",
+     "layover_min": 240
+    },
+    {
+     "code": "LAX",
+     "layover_min": 250
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-31T02:55:00",
+   "arrive": "2026-12-31T23:11:00",
+   "depart_txt": "31 Dec, 02:55",
+   "arrive_txt": "31 Dec, 23:11",
+   "flights": [
+    "JL754",
+    "JL7018",
+    "JL7810"
+   ],
+   "fare": "Economy Special",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_66dda93ae7ea44bf&offer=wo_29856cf4175b&cur=INR&via=mcp",
+   "first_us_port": "LAX",
+   "first_us_layover_min": 250,
+   "us_connection_ok": true,
+   "max_layover_min": 250,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Lands 23:11 local — late arrival; book a room / confirm late check-in"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 90933,
+   "page_price": null,
+   "score": 93933,
    "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
@@ -5395,6 +5462,70 @@
    "search_price": 103041,
    "page_price": null,
    "score": 104041,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_2bd003b1f209|BLR|2026-12-31",
+   "offer_id": "wo_2bd003b1f209",
+   "search_id": "ws_66dda93ae7ea44bf",
+   "price": 101042,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2026-12-31",
+   "airline": "Delta Air Lines",
+   "duration_min": 1340,
+   "duration": "22h 20m",
+   "stops": [
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2026-12-31T04:25:00",
+   "arrive": "2026-12-31T16:15:00",
+   "depart_txt": "31 Dec, 04:25",
+   "arrive_txt": "31 Dec, 16:15",
+   "flights": [
+    "DL8471",
+    "DL8704"
+   ],
+   "fare": "MAINBASIC",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_66dda93ae7ea44bf&offer=wo_2bd003b1f209&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 145,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,042"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101042,
+   "page_price": null,
+   "score": 104042,
    "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
@@ -9397,6 +9528,70 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_9519402b6a1d|BLR|2026-12-31",
+   "offer_id": "wo_9519402b6a1d",
+   "search_id": "ws_66dda93ae7ea44bf",
+   "price": 105371,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2026-12-31",
+   "airline": "Air France",
+   "duration_min": 1340,
+   "duration": "22h 20m",
+   "stops": [
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2026-12-31T04:25:00",
+   "arrive": "2026-12-31T16:15:00",
+   "depart_txt": "31 Dec, 04:25",
+   "arrive_txt": "31 Dec, 16:15",
+   "flights": [
+    "AF191",
+    "AF74"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_66dda93ae7ea44bf&offer=wo_9519402b6a1d&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 145,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹5,371"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 105371,
+   "page_price": null,
+   "score": 108371,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_fc1e34cd5837|BOM|2026-12-28",
    "offer_id": "wo_fc1e34cd5837",
    "search_id": "ws_016737352a204429",
@@ -9661,6 +9856,139 @@
    "score_reasons": [
     "+4,000 other-city preference penalty"
    ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_9f3f7d572e9c|BLR|2026-12-31",
+   "offer_id": "wo_9f3f7d572e9c",
+   "search_id": "ws_66dda93ae7ea44bf",
+   "price": 105485,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2026-12-31",
+   "airline": "KLM",
+   "duration_min": 1340,
+   "duration": "22h 20m",
+   "stops": [
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2026-12-31T04:25:00",
+   "arrive": "2026-12-31T16:15:00",
+   "depart_txt": "31 Dec, 04:25",
+   "arrive_txt": "31 Dec, 16:15",
+   "flights": [
+    "KL2289",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_66dda93ae7ea44bf&offer=wo_9f3f7d572e9c&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 145,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹5,485"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 105485,
+   "page_price": null,
+   "score": 108485,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
+   "id": "wo_1e30a2a2d6f5|BLR|2026-12-31",
+   "offer_id": "wo_1e30a2a2d6f5",
+   "search_id": "ws_66dda93ae7ea44bf",
+   "price": 105485,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2026-12-31",
+   "airline": "KLM",
+   "duration_min": 1545,
+   "duration": "25h 45m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 135
+    },
+    {
+     "code": "CDG",
+     "layover_min": 140
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-31T01:00:00",
+   "arrive": "2026-12-31T16:15:00",
+   "depart_txt": "31 Dec, 01:00",
+   "arrive_txt": "31 Dec, 16:15",
+   "flights": [
+    "KL4713",
+    "KL2465",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_66dda93ae7ea44bf&offer=wo_1e30a2a2d6f5&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 140,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹5,485"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 105485,
+   "page_price": null,
+   "score": 108485,
+   "score_reasons": [],
    "eligible_best": false,
    "eligible_soft": false
   },
@@ -11081,230 +11409,6 @@
     "+4,000 other-city preference penalty",
     "+1,325 for 0.9h beyond 35h",
     "+long-layover penalty for 13h 25m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_e9304015105f|HYD|2026-12-31",
-   "offer_id": "wo_e9304015105f",
-   "search_id": "ws_220a5fc2174a430f",
-   "price": 103128,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-31",
-   "airline": "Air India",
-   "duration_min": 1978,
-   "duration": "32h 58m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 140
-    },
-    {
-     "code": "JFK",
-     "layover_min": 510
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-31T21:30:00",
-   "arrive": "2027-01-01T19:58:00",
-   "depart_txt": "31 Dec, 21:30",
-   "arrive_txt": "01 Jan, 19:58",
-   "flights": [
-    "AI2870",
-    "AI101",
-    "DL5103"
-   ],
-   "fare": "ECOVALU",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_220a5fc2174a430f&offer=wo_e9304015105f&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 510,
-   "us_connection_ok": true,
-   "max_layover_min": 510,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹3,128"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 8h 30m"
-    },
-    {
-     "level": "warn",
-     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 103128,
-   "page_price": null,
-   "score": 110878,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+long-layover penalty for 8h 30m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_8a9d1c338d81|HYD|2026-12-31",
-   "offer_id": "wo_8a9d1c338d81",
-   "search_id": "ws_220a5fc2174a430f",
-   "price": 103128,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-31",
-   "airline": "Air India",
-   "duration_min": 2103,
-   "duration": "35h 03m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 260
-    },
-    {
-     "code": "JFK",
-     "layover_min": 510
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-31T19:25:00",
-   "arrive": "2027-01-01T19:58:00",
-   "depart_txt": "31 Dec, 19:25",
-   "arrive_txt": "01 Jan, 19:58",
-   "flights": [
-    "AI2520",
-    "AI101",
-    "DL5103"
-   ],
-   "fare": "ECOVALU",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_220a5fc2174a430f&offer=wo_8a9d1c338d81&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 510,
-   "us_connection_ok": true,
-   "max_layover_min": 510,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹3,128"
-    },
-    {
-     "level": "warn",
-     "text": "35h 03m — over 35h"
-    },
-    {
-     "level": "warn",
-     "text": "Long layover 8h 30m"
-    },
-    {
-     "level": "warn",
-     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 103128,
-   "page_price": null,
-   "score": 110953,
-   "score_reasons": [
-    "+4,000 other-city preference penalty",
-    "+75 for 0.1h beyond 35h",
-    "+long-layover penalty for 8h 30m stop"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_40fe0da5c2da|LKO|2026-12-29",
-   "offer_id": "wo_40fe0da5c2da",
-   "search_id": "ws_86c7e6763a944b5a",
-   "price": 107093,
-   "origin": "LKO",
-   "origin_city": "Lucknow",
-   "date": "2026-12-29",
-   "airline": "KLM Royal Dutch",
-   "duration_min": 1800,
-   "duration": "30h 00m",
-   "stops": [
-    {
-     "code": "BOM",
-     "layover_min": 365
-    },
-    {
-     "code": "CDG",
-     "layover_min": 145
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-29T20:45:00",
-   "arrive": "2026-12-30T16:15:00",
-   "depart_txt": "29 Dec, 20:45",
-   "arrive_txt": "30 Dec, 16:15",
-   "flights": [
-    "KL4431",
-    "KL2465",
-    "KL2396"
-   ],
-   "fare": "PublishNDC",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_86c7e6763a944b5a&offer=wo_40fe0da5c2da&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 365,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹7,093"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 107093,
-   "page_price": null,
-   "score": 111093,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
    ],
    "eligible_best": false,
    "eligible_soft": false
@@ -15057,6 +15161,75 @@
    "eligible_best": false,
    "eligible_soft": false
   },
+  "BLR|2026-12-31": {
+   "id": "wo_29856cf4175b|BLR|2026-12-31",
+   "offer_id": "wo_29856cf4175b",
+   "search_id": "ws_66dda93ae7ea44bf",
+   "price": 90933,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2026-12-31",
+   "airline": "Japan Airlines",
+   "duration_min": 1846,
+   "duration": "30h 46m",
+   "stops": [
+    {
+     "code": "NRT",
+     "layover_min": 240
+    },
+    {
+     "code": "LAX",
+     "layover_min": 250
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-31T02:55:00",
+   "arrive": "2026-12-31T23:11:00",
+   "depart_txt": "31 Dec, 02:55",
+   "arrive_txt": "31 Dec, 23:11",
+   "flights": [
+    "JL754",
+    "JL7018",
+    "JL7810"
+   ],
+   "fare": "Economy Special",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_66dda93ae7ea44bf&offer=wo_29856cf4175b&cur=INR&via=mcp",
+   "first_us_port": "LAX",
+   "first_us_layover_min": 250,
+   "us_connection_ok": true,
+   "max_layover_min": 250,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Lands 23:11 local — late arrival; book a room / confirm late check-in"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 90933,
+   "page_price": null,
+   "score": 93933,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
   "BOM|2026-12-28": {
    "id": "wo_2b6f351d759c|BOM|2026-12-28",
    "offer_id": "wo_2b6f351d759c",
@@ -16428,7 +16601,8 @@
     "+4,000 other-city preference penalty"
    ],
    "eligible_best": false,
-   "eligible_soft": false
+   "eligible_soft": false,
+   "in_client_list": false
   },
   "GOI|2026-12-27": {
    "id": "wo_d1d75d363960|GOI|2026-12-27",
@@ -17467,76 +17641,6 @@
    "eligible_best": false,
    "eligible_soft": false
   },
-  "BLR|2026-12-31": {
-   "id": "wo_0ab8da431161|BLR|2026-12-31",
-   "offer_id": "wo_0ab8da431161",
-   "search_id": "ws_46bfae4c90e442ac",
-   "price": 126959,
-   "origin": "BLR",
-   "origin_city": "Bengaluru",
-   "date": "2026-12-31",
-   "airline": "Lufthansa",
-   "duration_min": 1558,
-   "duration": "25h 58m",
-   "stops": [
-    {
-     "code": "FRA",
-     "layover_min": 140
-    },
-    {
-     "code": "IAD",
-     "layover_min": 185
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-31T03:30:00",
-   "arrive": "2026-12-31T18:58:00",
-   "depart_txt": "31 Dec, 03:30",
-   "arrive_txt": "31 Dec, 18:58",
-   "flights": [
-    "LH755",
-    "LH9290",
-    "UA6161"
-   ],
-   "fare": "ECONOMY COMFORT",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_46bfae4c90e442ac&offer=wo_0ab8da431161&cur=INR&via=mcp",
-   "first_us_port": "IAD",
-   "first_us_layover_min": 185,
-   "us_connection_ok": true,
-   "max_layover_min": 185,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹26,959"
-    },
-    {
-     "level": "warn",
-     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 126959,
-   "page_price": null,
-   "score": 129959,
-   "score_reasons": [],
-   "eligible_best": false,
-   "eligible_soft": false,
-   "in_client_list": false
-  },
   "MAA|2026-12-30": {
    "id": "wo_b9064359a3cb|MAA|2026-12-30",
    "offer_id": "wo_b9064359a3cb",
@@ -18471,11 +18575,18 @@
    "cheapest_price": 82055,
    "watch": "DEL to RDU 2026-12-27, one way",
    "watch_price": 92571
+  },
+  {
+   "at": "2026-12-26T15:01:09Z",
+   "best_price": 99859,
+   "cheapest_price": 82055,
+   "watch": "DEL to RDU 2026-12-28, one way",
+   "watch_price": 85537
   }
  ],
  "counts": {
   "offers": 707,
-  "under_budget": 107,
+  "under_budget": 108,
   "best_eligible": 1
  }
 }
