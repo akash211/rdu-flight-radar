@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-27T06:00:53Z",
-  "generated_ts": 1798351253,
-  "next_check": "2026-12-27T09:00:00Z",
+  "generated_at": "2026-12-27T09:01:12Z",
+  "generated_ts": 1798362072,
+  "next_check": "2026-12-27T12:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -29,7 +29,7 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 60.0,
+  "credits": 56.0,
   "searches_24h": 3,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
@@ -148,12 +148,6 @@
   "deals_alerted": [],
   "last_scan_events": [
    {
-    "at": "2026-12-26T06:00:31Z",
-    "origin": "DEL",
-    "date": "2026-12-31",
-    "note": "fresh search ok"
-   },
-   {
     "at": "2026-12-26T09:00:25Z",
     "origin": "BLR",
     "date": "2026-12-28",
@@ -220,6 +214,12 @@
     "price": 88052,
     "change": -5684.0,
     "note": "read"
+   },
+   {
+    "at": "2026-12-27T09:00:25Z",
+    "origin": "HYD",
+    "date": "2026-12-31",
+    "note": "fresh search ok"
    }
   ]
  },
@@ -9789,6 +9789,77 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_bd420a48b68a|HYD|2026-12-31",
+   "offer_id": "wo_bd420a48b68a",
+   "search_id": "ws_8062211e771e410f",
+   "price": 101471,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-31",
+   "airline": "KLM",
+   "duration_min": 1725,
+   "duration": "28h 45m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 330
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-31T22:00:00",
+   "arrive": "2027-01-01T16:15:00",
+   "depart_txt": "31 Dec, 22:00",
+   "arrive_txt": "01 Jan, 16:15",
+   "flights": [
+    "KL4328",
+    "KL2465",
+    "KL2396"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_8062211e771e410f&offer=wo_bd420a48b68a&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 330,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,471"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101471,
+   "page_price": null,
+   "score": 108471,
+   "score_reasons": [
+    "+4,000 other-city preference penalty"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_fd8d135cf4cf|HYD|2026-12-27",
    "offer_id": "wo_fd8d135cf4cf",
    "search_id": "ws_937b74a888dd467f",
@@ -10656,81 +10727,6 @@
    "search_price": 105110,
    "page_price": null,
    "score": 109110,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_377c88b9ae80|HYD|2026-12-31",
-   "offer_id": "wo_377c88b9ae80",
-   "search_id": "ws_220a5fc2174a430f",
-   "price": 102227,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-31",
-   "airline": "Air India",
-   "duration_min": 2040,
-   "duration": "34h 00m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 260
-    },
-    {
-     "code": "JFK",
-     "layover_min": 449
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-31T19:25:00",
-   "arrive": "2027-01-01T18:55:00",
-   "depart_txt": "31 Dec, 19:25",
-   "arrive_txt": "01 Jan, 18:55",
-   "flights": [
-    "AI2520",
-    "AI101",
-    "B62485"
-   ],
-   "fare": "Eco Value",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_220a5fc2174a430f&offer=wo_377c88b9ae80&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 449,
-   "us_connection_ok": true,
-   "max_layover_min": 449,
-   "bags_included": 2,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": "departs about 5 min early, arrives about 5 min early, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,227"
-    },
-    {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "warn",
-     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": "2026-12-19T04:34:31Z",
-   "search_price": 102227,
-   "page_price": null,
-   "score": 109227,
    "score_reasons": [
     "+4,000 other-city preference penalty"
    ],
@@ -16138,6 +16134,88 @@
    "eligible_best": false,
    "eligible_soft": false
   },
+  "HYD|2026-12-31": {
+   "id": "wo_20e36569212a|HYD|2026-12-31",
+   "offer_id": "wo_20e36569212a",
+   "search_id": "ws_8062211e771e410f",
+   "price": 101247,
+   "origin": "HYD",
+   "origin_city": "Hyderabad",
+   "date": "2026-12-31",
+   "airline": "KLM Royal Dutch",
+   "duration_min": 2195,
+   "duration": "36h 35m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 795
+    },
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2026-12-31T14:10:00",
+   "arrive": "2027-01-01T16:15:00",
+   "depart_txt": "31 Dec, 14:10",
+   "arrive_txt": "01 Jan, 16:15",
+   "flights": [
+    "KL4520",
+    "KL2465",
+    "KL2396"
+   ],
+   "fare": "PublishNDC",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_8062211e771e410f&offer=wo_20e36569212a&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 795,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹1,247"
+    },
+    {
+     "level": "warn",
+     "text": "36h 35m — over 35h"
+    },
+    {
+     "level": "warn",
+     "text": "Long layover 13h 15m"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 101247,
+   "page_price": null,
+   "score": 116622,
+   "score_reasons": [
+    "+4,000 other-city preference penalty",
+    "+2,375 for 1.6h beyond 35h",
+    "+long-layover penalty for 13h 15m stop"
+   ],
+   "eligible_best": false,
+   "eligible_soft": false,
+   "in_client_list": false
+  },
   "MAA|2026-12-29": {
    "id": "wo_0ed5bfa24bc9|MAA|2026-12-29",
    "offer_id": "wo_0ed5bfa24bc9",
@@ -16238,81 +16316,6 @@
    "eligible_best": false,
    "eligible_soft": false,
    "in_client_list": false
-  },
-  "HYD|2026-12-31": {
-   "id": "wo_377c88b9ae80|HYD|2026-12-31",
-   "offer_id": "wo_377c88b9ae80",
-   "search_id": "ws_220a5fc2174a430f",
-   "price": 102227,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-31",
-   "airline": "Air India",
-   "duration_min": 2040,
-   "duration": "34h 00m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 260
-    },
-    {
-     "code": "JFK",
-     "layover_min": 449
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-31T19:25:00",
-   "arrive": "2027-01-01T18:55:00",
-   "depart_txt": "31 Dec, 19:25",
-   "arrive_txt": "01 Jan, 18:55",
-   "flights": [
-    "AI2520",
-    "AI101",
-    "B62485"
-   ],
-   "fare": "Eco Value",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_220a5fc2174a430f&offer=wo_377c88b9ae80&cur=INR&via=mcp",
-   "first_us_port": "JFK",
-   "first_us_layover_min": 449,
-   "us_connection_ok": true,
-   "max_layover_min": 449,
-   "bags_included": 2,
-   "bags_confirmed": true,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": true,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": "departs about 5 min early, arrives about 5 min early, none cancelled",
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹2,227"
-    },
-    {
-     "level": "good",
-     "text": "2 checked bags included"
-    },
-    {
-     "level": "warn",
-     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": "2026-12-19T04:34:31Z",
-   "search_price": 102227,
-   "page_price": null,
-   "score": 109227,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
   },
   "LKO|2026-12-29": {
    "id": "wo_40fe0da5c2da|LKO|2026-12-29",
