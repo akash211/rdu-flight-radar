@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T15:00:18Z",
-  "generated_ts": 1798470018,
-  "next_check": "2026-12-28T18:00:00Z",
+  "generated_at": "2026-12-28T18:00:16Z",
+  "generated_ts": 1798480816,
+  "next_check": "2026-12-28T21:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
