@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T09:00:16Z",
-  "generated_ts": 1798448416,
-  "next_check": "2026-12-28T12:00:00Z",
+  "generated_at": "2026-12-28T12:00:58Z",
+  "generated_ts": 1798459258,
+  "next_check": "2026-12-28T15:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -29,7 +29,7 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 60.0,
+  "credits": 59.0,
   "searches_24h": 3,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
@@ -212,6 +212,12 @@
     "price": 86221,
     "change": -29997.0,
     "note": "read"
+   },
+   {
+    "at": "2026-12-28T12:00:10Z",
+    "origin": "BLR",
+    "date": "2027-01-01",
+    "note": "fresh search ok"
    }
   ]
  },
@@ -10098,6 +10104,70 @@
    "eligible_soft": false
   },
   {
+   "id": "wo_ead6a4b72fa4|BLR|2027-01-01",
+   "offer_id": "wo_ead6a4b72fa4",
+   "search_id": "ws_54d70b3d611e4f82",
+   "price": 108015,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2027-01-01",
+   "airline": "Air France",
+   "duration_min": 1340,
+   "duration": "22h 20m",
+   "stops": [
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2027-01-01T04:25:00",
+   "arrive": "2027-01-01T16:15:00",
+   "depart_txt": "01 Jan, 04:25",
+   "arrive_txt": "01 Jan, 16:15",
+   "flights": [
+    "AF191",
+    "AF74"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_54d70b3d611e4f82&offer=wo_ead6a4b72fa4&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 145,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹8,015"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 108015,
+   "page_price": null,
+   "score": 108015,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
+  {
    "id": "wo_f0841d68b5a0|HYD|2026-12-27",
    "offer_id": "wo_f0841d68b5a0",
    "search_id": "ws_937b74a888dd467f",
@@ -11003,73 +11073,6 @@
    "first_us_layover_min": null,
    "us_connection_ok": true,
    "max_layover_min": 330,
-   "bags_included": null,
-   "bags_confirmed": false,
-   "airport_changes": [],
-   "airport_change": false,
-   "airport_sequence": [],
-   "page_verified": false,
-   "details_verified": false,
-   "self_transfer": false,
-   "reliability": [],
-   "on_time_summary": null,
-   "flags": [
-    {
-     "level": "warn",
-     "text": "Over ₹1L by ₹1,589"
-    },
-    {
-     "level": "info",
-     "text": "Itinerary not yet page-verified"
-    }
-   ],
-   "checked_at": null,
-   "search_price": 101589,
-   "page_price": null,
-   "score": 108589,
-   "score_reasons": [
-    "+4,000 other-city preference penalty"
-   ],
-   "eligible_best": false,
-   "eligible_soft": false
-  },
-  {
-   "id": "wo_beb10278c7cf|HYD|2026-12-27",
-   "offer_id": "wo_beb10278c7cf",
-   "search_id": "ws_937b74a888dd467f",
-   "price": 101589,
-   "origin": "HYD",
-   "origin_city": "Hyderabad",
-   "date": "2026-12-27",
-   "airline": "KLM",
-   "duration_min": 1775,
-   "duration": "29h 35m",
-   "stops": [
-    {
-     "code": "DEL",
-     "layover_min": 345
-    },
-    {
-     "code": "CDG",
-     "layover_min": 170
-    }
-   ],
-   "n_stops": 2,
-   "depart": "2026-12-27T21:10:00",
-   "arrive": "2026-12-28T16:15:00",
-   "depart_txt": "27 Dec, 21:10",
-   "arrive_txt": "28 Dec, 16:15",
-   "flights": [
-    "KL4317",
-    "KL3606",
-    "KL2396"
-   ],
-   "fare": "Light",
-   "link": "https://letsfg.co/en?stage=results&sid=ws_937b74a888dd467f&offer=wo_beb10278c7cf&cur=INR&via=mcp",
-   "first_us_port": null,
-   "first_us_layover_min": null,
-   "us_connection_ok": true,
-   "max_layover_min": 345,
    "bags_included": null,
    "bags_confirmed": false,
    "airport_changes": [],
@@ -16289,6 +16292,70 @@
    "eligible_best": false,
    "eligible_soft": false
   },
+  "BLR|2027-01-01": {
+   "id": "wo_ead6a4b72fa4|BLR|2027-01-01",
+   "offer_id": "wo_ead6a4b72fa4",
+   "search_id": "ws_54d70b3d611e4f82",
+   "price": 108015,
+   "origin": "BLR",
+   "origin_city": "Bengaluru",
+   "date": "2027-01-01",
+   "airline": "Air France",
+   "duration_min": 1340,
+   "duration": "22h 20m",
+   "stops": [
+    {
+     "code": "CDG",
+     "layover_min": 145
+    }
+   ],
+   "n_stops": 1,
+   "depart": "2027-01-01T04:25:00",
+   "arrive": "2027-01-01T16:15:00",
+   "depart_txt": "01 Jan, 04:25",
+   "arrive_txt": "01 Jan, 16:15",
+   "flights": [
+    "AF191",
+    "AF74"
+   ],
+   "fare": "Light",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_54d70b3d611e4f82&offer=wo_ead6a4b72fa4&cur=INR&via=mcp",
+   "first_us_port": null,
+   "first_us_layover_min": null,
+   "us_connection_ok": true,
+   "max_layover_min": 145,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹8,015"
+    },
+    {
+     "level": "warn",
+     "text": "Arrives on New Year's Eve/Day — offices and many desks are shut"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 108015,
+   "page_price": null,
+   "score": 108015,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false
+  },
   "HYD|2026-12-31": {
    "id": "wo_20e36569212a|HYD|2026-12-31",
    "offer_id": "wo_20e36569212a",
@@ -18583,7 +18650,7 @@
   }
  ],
  "counts": {
-  "offers": 723,
+  "offers": 738,
   "under_budget": 108,
   "best_eligible": 1
  }
