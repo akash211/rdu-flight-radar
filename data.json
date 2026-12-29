@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T18:00:16Z",
-  "generated_ts": 1798480816,
-  "next_check": "2026-12-28T21:00:00Z",
+  "generated_at": "2026-12-29T07:18:49Z",
+  "generated_ts": 1798528729,
+  "next_check": "2026-12-29T09:00:00Z",
   "cadence_hours": 3,
   "currency": "INR",
   "pax": "1 adult, one-way",
@@ -29,8 +29,8 @@
    "2026-12-30"
   ],
   "source": "LetsFG MCP (live flight search)",
-  "credits": 60.0,
-  "searches_24h": 3,
+  "credits": 59.0,
+  "searches_24h": 2,
   "scan_note": "Watching 10 priority city-dates via LetsFG watch_price/check_price; one watch per 3h, full verification search only on a real drop.",
   "watches": [
    {
@@ -208,6 +208,12 @@
    {
     "at": "2026-12-28T12:00:10Z",
     "origin": "BLR",
+    "date": "2027-01-01",
+    "note": "fresh search ok"
+   },
+   {
+    "at": "2026-12-29T07:18:15Z",
+    "origin": "CCU",
     "date": "2027-01-01",
     "note": "fresh search ok"
    }
@@ -18140,6 +18146,72 @@
    "eligible_best": false,
    "eligible_soft": false,
    "in_client_list": false
+  },
+  "CCU|2027-01-01": {
+   "id": "wo_0609e817da31|CCU|2027-01-01",
+   "offer_id": "wo_0609e817da31",
+   "search_id": "ws_eda8dcdfa3144272",
+   "price": 191080,
+   "origin": "CCU",
+   "origin_city": "Kolkata",
+   "date": "2027-01-01",
+   "airline": "Air India",
+   "duration_min": 1844,
+   "duration": "30h 44m",
+   "stops": [
+    {
+     "code": "BOM",
+     "layover_min": 205
+    },
+    {
+     "code": "JFK",
+     "layover_min": 305
+    }
+   ],
+   "n_stops": 2,
+   "depart": "2027-01-01T17:35:00",
+   "arrive": "2027-01-02T13:49:00",
+   "depart_txt": "01 Jan, 17:35",
+   "arrive_txt": "02 Jan, 13:49",
+   "flights": [
+    "AI2774",
+    "AI119",
+    "DL5111"
+   ],
+   "fare": "",
+   "link": "https://letsfg.co/en?stage=results&sid=ws_eda8dcdfa3144272&offer=wo_0609e817da31&cur=INR&via=mcp",
+   "first_us_port": "JFK",
+   "first_us_layover_min": 305,
+   "us_connection_ok": true,
+   "max_layover_min": 305,
+   "bags_included": null,
+   "bags_confirmed": false,
+   "airport_changes": [],
+   "airport_change": false,
+   "airport_sequence": [],
+   "page_verified": false,
+   "details_verified": false,
+   "self_transfer": false,
+   "reliability": [],
+   "on_time_summary": null,
+   "flags": [
+    {
+     "level": "warn",
+     "text": "Over ₹1L by ₹91,080"
+    },
+    {
+     "level": "info",
+     "text": "Itinerary not yet page-verified"
+    }
+   ],
+   "checked_at": null,
+   "search_price": 191080,
+   "page_price": null,
+   "score": 191080,
+   "score_reasons": [],
+   "eligible_best": false,
+   "eligible_soft": false,
+   "in_client_list": false
   }
  },
  "history": [
@@ -18642,7 +18714,7 @@
   }
  ],
  "counts": {
-  "offers": 738,
+  "offers": 753,
   "under_budget": 108,
   "best_eligible": 1
  }
